@@ -1,0 +1,2170 @@
+WEBVTT
+
+1
+00:00:03.620 --> 00:00:04.839
+Ирина Баксанова: Let's jump in.
+
+2
+00:00:05.050 --> 00:00:06.150
+Renata: Yeah.
+
+3
+00:00:10.070 --> 00:00:11.070
+Cargo Integrator: Temprivate.
+
+4
+00:00:11.700 --> 00:00:12.500
+Renata: abbreviate.
+
+5
+00:00:18.680 --> 00:00:19.800
+Renata: Rasovatri.
+
+6
+00:00:19.800 --> 00:00:21.430
+Cargo Integrator: Absorciut.
+
+7
+00:00:28.930 --> 00:00:31.590
+Ирина Баксанова: Jafonam.
+
+8
+00:00:32.030 --> 00:00:33.180
+Cargo Integrator: Okay.
+
+9
+00:01:22.970 --> 00:01:23.919
+Виталий Калькопф: Yeah, I'm previous.
+
+10
+00:01:25.070 --> 00:01:25.790
+vivo X Fold3 Pro: Hello?
+
+11
+00:01:25.790 --> 00:01:26.230
+Renata: Agreed.
+
+12
+00:01:26.230 --> 00:01:27.050
+Виталий Калькопф: Oh…
+
+13
+00:01:28.460 --> 00:01:29.020
+vivo X Fold3 Pro: Hello?
+
+14
+00:01:30.570 --> 00:01:32.110
+vivo X Fold3 Pro: Please wait a moment.
+
+15
+00:01:33.330 --> 00:01:34.060
+Виталий Калькопф: Okay.
+
+16
+00:01:49.410 --> 00:01:52.040
+vivo X Fold3 Pro: Hello?
+
+17
+00:01:55.210 --> 00:01:56.850
+vivo X Fold3 Pro: Hello, nice to meet you.
+
+18
+00:01:57.110 --> 00:01:58.090
+Виталий Калькопф: Nice to meet you.
+
+19
+00:01:59.010 --> 00:02:00.020
+Виталий Калькопф: I already…
+
+20
+00:02:01.870 --> 00:02:02.990
+vivo X Fold3 Pro: Yeah, I'm ready.
+
+21
+00:02:04.410 --> 00:02:05.230
+Виталий Калькопф: Nice.
+
+22
+00:02:07.800 --> 00:02:11.910
+Cargo Integrator: I can start? Yeah, okay. Hello, everyone? Hello, Wendy?
+
+23
+00:02:12.040 --> 00:02:13.589
+Виталий Калькопф: We're waiting for us to burn.
+
+24
+00:02:13.590 --> 00:02:14.330
+vivo X Fold3 Pro: Wendy.
+
+25
+00:02:15.540 --> 00:02:17.070
+Cargo Integrator: Yes, we're waiting for Stepan.
+
+26
+00:02:30.710 --> 00:02:31.750
+Cargo Integrator: I'm checking.
+
+27
+00:03:24.010 --> 00:03:28.930
+Виталий Калькопф: Oh, guys, let's start. I think Stephan… Connects.
+
+28
+00:03:29.250 --> 00:03:30.040
+Виталий Калькопф: Wait.
+
+29
+00:03:32.490 --> 00:03:37.059
+Cargo Integrator: So, let me, briefly introduce our Cargo Integrator team.
+
+30
+00:03:37.270 --> 00:03:39.500
+Cargo Integrator: Wendy, I'm Anna.
+
+31
+00:03:39.900 --> 00:03:46.480
+Cargo Integrator: CPO, Chief Product Officer, so I'm responsible for product vision of all the platform.
+
+32
+00:03:47.000 --> 00:03:55.389
+Cargo Integrator: Today, we have our business development team on call, Renata, Irina, and, Stepan.
+
+33
+00:03:55.790 --> 00:04:02.110
+Cargo Integrator: He will join us later, a little bit. So, guys, we'll ask you additional questions.
+
+34
+00:04:02.280 --> 00:04:09.890
+Cargo Integrator: And, walk you through a live demo of the platform. I hope you will enjoy it. So,
+
+35
+00:04:10.110 --> 00:04:18.830
+Cargo Integrator: Of course, today we have our Chief Operation Officer, Vitaly. He's responsible for all strategic development of our business.
+
+36
+00:04:19.450 --> 00:04:29.820
+Cargo Integrator: And also, I just want to add one thing, that today our goal is to understand your logistics workflows.
+
+37
+00:04:30.050 --> 00:04:36.729
+Cargo Integrator: And, show you how a cargo integrator can support or optimize them, okay?
+
+38
+00:04:36.880 --> 00:04:37.800
+Cargo Integrator: So…
+
+39
+00:04:38.170 --> 00:04:41.420
+vivo X Fold3 Pro: Okay. Okay, if everything is clear…
+
+40
+00:04:41.970 --> 00:04:42.600
+Cargo Integrator: Okay.
+
+41
+00:04:42.600 --> 00:04:43.130
+vivo X Fold3 Pro: Yes.
+
+42
+00:04:43.610 --> 00:04:47.219
+Cargo Integrator: If you don't mind, we can start, I think, yes?
+
+43
+00:04:48.340 --> 00:04:49.020
+vivo X Fold3 Pro: Yeah.
+
+44
+00:04:49.410 --> 00:04:50.270
+Cargo Integrator: Okay.
+
+45
+00:04:51.060 --> 00:04:52.280
+Cargo Integrator: Renata?
+
+46
+00:04:53.170 --> 00:04:53.730
+Renata: Yep.
+
+47
+00:04:54.100 --> 00:05:04.329
+Renata: Thanks a lot, Anna, for this warm introduction. Wendy, my pleasure to meet you. Thanks a lot for joining, for finding your time. Basically, before we begin, we would like to
+
+48
+00:05:04.370 --> 00:05:18.840
+Renata: congratulate you on the upcoming Chinese New Year. We hope that the upcoming 12 months will definitely bring multiple more trusted partners, big contracts, and growing cash flow. So please accept our congratulations on the upcoming event.
+
+49
+00:05:20.080 --> 00:05:32.210
+Renata: And when we, say, we're getting prepared to the session, we've definitely investigated the current business of your company, just to dive deeper into the main values, and…
+
+50
+00:05:32.210 --> 00:05:50.100
+Renata: the main slogan, bring the service to every corner of the world, echoes our own values, so that's why we're having this session, to clarify our main needs and deliver the most valuable service and solutions to our team. Vendi, within the upcoming couple of minutes, I'll be clarifying a couple of questions related to your business.
+
+51
+00:05:50.110 --> 00:06:04.950
+Renata: I suppose some of them cannot be probably approached by you, and if not, we are okay to get back to these questions a bit later, maybe attracting your teammates, or maybe giving you them, I mean, these questions into some additional form.
+
+52
+00:06:05.030 --> 00:06:11.500
+Renata: So I hope it's not a problem. And in case you don't get anything, feel free to interrupt me and just…
+
+53
+00:06:11.840 --> 00:06:14.130
+Renata: We ask, I will rephrase it in a voice.
+
+54
+00:06:14.210 --> 00:06:32.210
+Renata: So, Vendi, if I'm not mistaken, by the way, at the moment, Multiwell is headquartered in Shenzhen, China, right? And you were founded in 2001 with different multiple subsidiaries in Hong Kong, and you are really having a big global agent network.
+
+55
+00:06:32.210 --> 00:06:49.989
+Renata: When it comes to the current business, what are the company's plans for expansion to other sales regions besides China and besides your current global network represented on different continents? Maybe you know something from the current strategy of the company on this.
+
+56
+00:06:52.090 --> 00:06:52.900
+vivo X Fold3 Pro: Hmm.
+
+57
+00:06:53.080 --> 00:07:05.230
+vivo X Fold3 Pro: Our main… our company's main business is from, China, from China, or cities, or… or ports, or… or stations, to… to…
+
+58
+00:07:05.290 --> 00:07:13.790
+vivo X Fold3 Pro: other countries around the world. So, the Middle East source we needed is mainly in China.
+
+59
+00:07:13.810 --> 00:07:26.880
+vivo X Fold3 Pro: Yeah, by sea, by, by all carriers, or local logistics company, or by rail, by real company, or by truck. So, the main villages…
+
+60
+00:07:27.100 --> 00:07:30.229
+vivo X Fold3 Pro: depends on the resource in China.
+
+61
+00:07:30.870 --> 00:07:33.169
+vivo X Fold3 Pro: So, wait…
+
+62
+00:07:33.490 --> 00:07:42.650
+vivo X Fold3 Pro: We… if we need the logistic information on the other country, we… we also need to find one partner.
+
+63
+00:07:42.660 --> 00:07:53.719
+vivo X Fold3 Pro: Yeah, and maybe funded lots of forwarding companies to compare the information, and then get the… get the…
+
+64
+00:07:53.990 --> 00:07:57.410
+vivo X Fold3 Pro: Okay, to the… precise engineering phone.
+
+65
+00:07:58.280 --> 00:07:59.789
+Renata: Don't you understand me?
+
+66
+00:08:00.030 --> 00:08:01.250
+vivo X Fold3 Pro: Yeah. Yeah.
+
+67
+00:08:05.260 --> 00:08:06.000
+vivo X Fold3 Pro: Please.
+
+68
+00:08:06.000 --> 00:08:06.860
+Renata: Go ahead.
+
+69
+00:08:07.920 --> 00:08:18.599
+vivo X Fold3 Pro: Yeah, so, the… you can… you can see how the… the shipments we arranged is mainly from China to…
+
+70
+00:08:18.600 --> 00:08:18.959
+Renata: Bye.
+
+71
+00:08:18.960 --> 00:08:21.959
+vivo X Fold3 Pro: Russia, or to Europe, or to Belarus, or to…
+
+72
+00:08:22.350 --> 00:08:26.199
+vivo X Fold3 Pro: other countries. And we can…
+
+73
+00:08:26.390 --> 00:08:36.220
+vivo X Fold3 Pro: We can arrange all the local service, about the tracking, the, you know, customers, clearance, and all…
+
+74
+00:08:36.549 --> 00:08:43.379
+vivo X Fold3 Pro: anything, warehouse, and all the, all the surveys in China, mainly in China.
+
+75
+00:08:43.429 --> 00:08:59.040
+vivo X Fold3 Pro: And when the cargoes were shipped out from China to the destination, and for example, to Russia, and our partner, like you, like your esteemed company, can do the
+
+76
+00:08:59.330 --> 00:09:01.370
+vivo X Fold3 Pro: local surveys in Russia.
+
+77
+00:09:01.560 --> 00:09:05.469
+vivo X Fold3 Pro: Yeah, so, all the PDLs are…
+
+78
+00:09:06.120 --> 00:09:15.119
+vivo X Fold3 Pro: By our company and your company to cooperation together to arrange the shipments well for the customer.
+
+79
+00:09:15.640 --> 00:09:17.169
+vivo X Fold3 Pro: Yeah, just an activities.
+
+80
+00:09:17.850 --> 00:09:35.939
+Renata: Thanks a lot for this detailed description. I've got the process itself and the idea of market expansion. If I'm not mistaken, Multival Own Update in 2022 stated that the company is quite big and counted around 500 employees.
+
+81
+00:09:36.200 --> 00:09:45.379
+Renata: Which states that, basically, you are growing your staff amount. When it comes to regular operations, how many people are involved
+
+82
+00:09:45.650 --> 00:09:56.699
+Renata: on your company side, in daily work with overseas forwarders. And if it's not a secret, what are their positions at your company?
+
+83
+00:09:58.480 --> 00:10:02.600
+vivo X Fold3 Pro: Giving our company, the staff amount?
+
+84
+00:10:03.640 --> 00:10:20.279
+Renata: Staff amount, we know. This is the open source information when it comes to servicing regular operations, deliveries, order placement, supporting, communication, and so on. How many people usually are involved?
+
+85
+00:10:20.360 --> 00:10:25.140
+Renata: into those daily processes, because I'm sure that not
+
+86
+00:10:25.230 --> 00:10:41.309
+Renata: all the 500 people of staff of the company are involved into this daily routine. Maybe you're also the part of this process. So, usually, how many people are working on servicing this process of delivery, shipment, and everything?
+
+87
+00:10:42.930 --> 00:10:49.409
+vivo X Fold3 Pro: Our company have many, different departments.
+
+88
+00:10:49.410 --> 00:10:50.050
+Renata: To chat.
+
+89
+00:10:50.050 --> 00:10:58.710
+vivo X Fold3 Pro: As a sales department, like, like me, yeah, we are the, we, we are mainly, Right.
+
+90
+00:10:58.930 --> 00:11:14.120
+vivo X Fold3 Pro: in contacting with Clarence for the business, for the business and the shipments, and another one department is operations department. They are mainly doing the document, document,
+
+91
+00:11:14.120 --> 00:11:28.940
+vivo X Fold3 Pro: Development, works. And, and, another one is, Mmm… How to see that… Hmm…
+
+92
+00:11:32.970 --> 00:11:52.549
+vivo X Fold3 Pro: logistics department, they, their, their work is mainly, collect all the information of different, transportations, to, to give us all the shipping information. And, so…
+
+93
+00:11:53.870 --> 00:12:02.560
+vivo X Fold3 Pro: for one… for one shipment from China to… to the destination, so… Our salesman to…
+
+94
+00:12:03.580 --> 00:12:21.300
+vivo X Fold3 Pro: to get the business, and then operate… operator to handling the process, and using the logistic department's information, yeah, and we, work together for one business. And,
+
+95
+00:12:22.120 --> 00:12:28.840
+vivo X Fold3 Pro: And, our opera… our operation department also divided into
+
+96
+00:12:28.960 --> 00:12:43.109
+vivo X Fold3 Pro: several smaller departments, one, for C, one for air, and one for real, and one for truck, and the one for LCL, or LTL, or…
+
+97
+00:12:43.170 --> 00:13:00.940
+vivo X Fold3 Pro: others. So, different, department, operator, department, just for one kind of business. So, in this way, there will be… there will be professional, yeah, and, for…
+
+98
+00:13:00.940 --> 00:13:10.979
+vivo X Fold3 Pro: The logistic department is also in this way, and we have a group, we have different groups, one for
+
+99
+00:13:10.980 --> 00:13:21.480
+vivo X Fold3 Pro: C, or one… and even for C, we have, also have divided to different countries, different ways. So, one for
+
+100
+00:13:23.240 --> 00:13:33.329
+vivo X Fold3 Pro: One for Russia, one for Europe, one for, USA, United States, and one for others. So, different…
+
+101
+00:13:33.620 --> 00:13:35.279
+vivo X Fold3 Pro: Have all… have all…
+
+102
+00:13:35.770 --> 00:13:46.589
+vivo X Fold3 Pro: Groups, people, to work together to offer us the more precise or more better the information.
+
+103
+00:13:48.320 --> 00:14:08.889
+Renata: Thanks a lot. Thanks a lot for those details. Sounds like a good and well-structured process of servicing your clients at the moment. And what I've got is, basically, you have a core team, which consists of sales, operations, and those who are collecting information on shipments.
+
+104
+00:14:08.940 --> 00:14:15.180
+Renata: When we are estimating, say, calculating, what's the total, amount of…
+
+105
+00:14:15.340 --> 00:14:23.450
+Renata: people working in this core team of sales, operations, and people collecting information on shipments. How many of them?
+
+106
+00:14:26.420 --> 00:14:32.640
+vivo X Fold3 Pro: Hmm… For sales department, Sales departments around the…
+
+107
+00:14:33.200 --> 00:14:39.540
+vivo X Fold3 Pro: around, 400 people, and for logistics department around the…
+
+108
+00:14:39.750 --> 00:14:45.569
+vivo X Fold3 Pro: around 300 people. And for operators around the…
+
+109
+00:14:46.250 --> 00:14:48.200
+vivo X Fold3 Pro: More than welcome to the people.
+
+110
+00:14:49.740 --> 00:14:57.860
+Renata: And all these people are your in-house workers, right? Or you also include global agents.
+
+111
+00:14:58.610 --> 00:15:00.410
+Renata: Or you're also…
+
+112
+00:15:00.410 --> 00:15:03.399
+vivo X Fold3 Pro: In Shenzhen, yeah, all in Shenzhen office.
+
+113
+00:15:04.260 --> 00:15:08.190
+vivo X Fold3 Pro: quite big. We have only one office in Shenzhen, yeah.
+
+114
+00:15:08.190 --> 00:15:23.390
+Renata: I see. Thanks a lot for this information. Why are we asking about that? Because, the system we are gonna present to you, today, or in the upcoming days, it will depend, basically.
+
+115
+00:15:23.390 --> 00:15:46.830
+Renata: is set to allow you to scale your processes without creating problems and challenges within this. So, the more users are utilizing, the less challenges you're facing when having these processes, some sort of automated, right, in order to regulate these costs that may increase when you are having a lot of orders, and so on and so forth.
+
+116
+00:15:46.980 --> 00:15:58.069
+Renata: When it comes to the process itself, Wendy, I've got that basically it's well-structured, you are having responsibilities distributed across your team members.
+
+117
+00:15:58.070 --> 00:16:12.460
+Renata: Yet I suppose a freight forwarder of your size likely dispatches dozens of containers and air consignments regularly. When it comes to reality, what is your
+
+118
+00:16:12.460 --> 00:16:17.230
+Renata: Say, approximate average monthly volume of shipments.
+
+119
+00:16:17.230 --> 00:16:20.699
+Renata: Or operations with oversea forwarders.
+
+120
+00:16:23.590 --> 00:16:24.940
+vivo X Fold3 Pro: Anthony Wallen?
+
+121
+00:16:25.050 --> 00:16:26.470
+vivo X Fold3 Pro: Human swollen.
+
+122
+00:16:26.990 --> 00:16:27.650
+Renata: Yeah.
+
+123
+00:16:30.900 --> 00:16:33.350
+vivo X Fold3 Pro: Oh, how to see that?
+
+124
+00:16:34.050 --> 00:16:34.700
+vivo X Fold3 Pro: Mmm…
+
+125
+00:16:36.610 --> 00:16:41.089
+Renata: We can divide them into air, truck.
+
+126
+00:16:41.280 --> 00:16:46.800
+Renata: sea shipment, so how it's better for you? Or you can just name the total.
+
+127
+00:16:47.070 --> 00:16:49.779
+Renata: Just to understand the operational volume.
+
+128
+00:16:51.330 --> 00:16:54.170
+vivo X Fold3 Pro: Hmm, I understand it.
+
+129
+00:16:54.270 --> 00:17:10.779
+vivo X Fold3 Pro: our sales department have 15, have 15 departments, so even me, I'm not, am not very well… low the… all the, the very precise
+
+130
+00:17:11.440 --> 00:17:15.250
+vivo X Fold3 Pro: data. So, I just, I just,
+
+131
+00:17:15.410 --> 00:17:21.109
+vivo X Fold3 Pro: can have a… Let me see…
+
+132
+00:17:24.940 --> 00:17:39.600
+Renata: Maybe you know the information, say, on your department, where you work, right? And you can name what's the average size of shipments to your department. And we will accept it as the average, say.
+
+133
+00:17:40.550 --> 00:17:41.100
+Renata: Poor…
+
+134
+00:17:41.100 --> 00:17:49.800
+vivo X Fold3 Pro: I can, I can only know the, the general term… Data are above all
+
+135
+00:17:50.180 --> 00:18:00.230
+vivo X Fold3 Pro: mainly service, sea, and, Rio, and, tracked, and those data, and those data is around,
+
+136
+00:18:00.420 --> 00:18:04.570
+vivo X Fold3 Pro: It's around the… Hmm.
+
+137
+00:18:12.040 --> 00:18:15.569
+vivo X Fold3 Pro: 72… 72872.
+
+138
+00:18:16.740 --> 00:18:17.900
+vivo X Fold3 Pro: Her mom's.
+
+139
+00:18:18.020 --> 00:18:19.019
+vivo X Fold3 Pro: all of them.
+
+140
+00:18:19.350 --> 00:18:21.280
+vivo X Fold3 Pro: All of them. See?
+
+141
+00:18:21.490 --> 00:18:23.710
+vivo X Fold3 Pro: Plus wheel, plus truck.
+
+142
+00:18:25.400 --> 00:18:31.169
+Renata: I beg your pardon, Wendy. I've lost you. Could you please repeat it? I've lost you due to…
+
+143
+00:18:31.770 --> 00:18:35.690
+Renata: the internet connection. Could you please repeat it?
+
+144
+00:18:36.060 --> 00:18:37.120
+Renata: the volume.
+
+145
+00:18:38.800 --> 00:18:43.900
+vivo X Fold3 Pro: Hmm… around the 7,000 Q.
+
+146
+00:18:44.460 --> 00:18:54.990
+vivo X Fold3 Pro: 7000, 72872. TU, one rail is 22, yeah, truck is 22.
+
+147
+00:18:55.130 --> 00:19:14.519
+Renata: Okay, I see. Now it's clear. Thanks a lot for this information. When you meet our system, CanCago Integrate the first time, you will see the full usability of the dashboards inside. Along with that, you'll be able to place different orders and control them.
+
+148
+00:19:14.520 --> 00:19:20.600
+Renata: When it comes to your current process, how do you usually receive an order?
+
+149
+00:19:20.790 --> 00:19:28.959
+Renata: At your company. And what steps are taken before entering this order into your current system?
+
+150
+00:19:39.330 --> 00:19:46.370
+vivo X Fold3 Pro: Every salespeople, is responsible for the clearance of his own.
+
+151
+00:19:47.350 --> 00:19:49.030
+Renata: Do you understand me?
+
+152
+00:19:49.050 --> 00:19:49.720
+vivo X Fold3 Pro: Yeah.
+
+153
+00:19:51.220 --> 00:20:09.859
+vivo X Fold3 Pro: salesmen like me, we are developing our own customer… customers by ourselves, and we will be… always be responsible for all the needs of… of our own clients. And,
+
+154
+00:20:11.190 --> 00:20:23.029
+vivo X Fold3 Pro: And when the factual humans arrangement, and the other people, such as our operator and the logistic people, will assist us. So…
+
+155
+00:20:24.930 --> 00:20:30.260
+Renata: I see. Let me give you an example. Imagine I'm your customer.
+
+156
+00:20:30.550 --> 00:20:38.379
+Renata: I wish you to help me, and we are creating an order with you, right?
+
+157
+00:20:38.770 --> 00:20:47.189
+Renata: What steps do you usually do in this stage when you are filling in this order?
+
+158
+00:20:47.460 --> 00:20:54.659
+Renata: Whether you are using any internal systems, CRM, ERP, or PA, so…
+
+159
+00:20:54.890 --> 00:21:03.290
+Renata: How does it work? In case I'm your customer, I wish you to solve me, and I wish to place an order.
+
+160
+00:21:03.710 --> 00:21:07.830
+Renata: Who does this order placement on your site? Whether it will be you.
+
+161
+00:21:08.690 --> 00:21:19.469
+Renata: Or any other person of your department, and what system do you use for this order placement? Or request placement? Call it ads, it's better for you.
+
+162
+00:21:21.860 --> 00:21:24.459
+vivo X Fold3 Pro: Sorry, I didn't understand it.
+
+163
+00:21:26.220 --> 00:21:31.169
+Renata: usual process about chip? No worries, I will… I will repeat it, Wendy.
+
+164
+00:21:31.620 --> 00:21:34.129
+Renata: Usual process of shipment.
+
+165
+00:21:34.320 --> 00:21:40.720
+Renata: starts with… An order. With a request. Incoming request, correct?
+
+166
+00:21:44.980 --> 00:21:45.640
+Renata: Yes.
+
+167
+00:21:45.820 --> 00:21:50.070
+Renata: So, do you currently use any systems?
+
+168
+00:21:50.510 --> 00:21:54.709
+Renata: To operate, and to solve your customers.
+
+169
+00:21:55.090 --> 00:22:00.779
+Renata: to control orders, shipments, and so on. Some program, correct?
+
+170
+00:22:08.040 --> 00:22:08.730
+vivo X Fold3 Pro: Hmm.
+
+171
+00:22:09.540 --> 00:22:11.210
+vivo X Fold3 Pro: Yes. Yes.
+
+172
+00:22:11.810 --> 00:22:20.490
+vivo X Fold3 Pro: Yes, I will be in charge of all… all the whole process of… obserment.
+
+173
+00:22:22.040 --> 00:22:30.749
+Renata: Okay. When you are in charge of all the process of shipments, what systems or programs
+
+174
+00:22:30.990 --> 00:22:35.049
+Renata: You are using… In your company at the moment.
+
+175
+00:22:36.950 --> 00:22:40.929
+Renata: For shipment control, for customer management, and so on.
+
+176
+00:22:42.630 --> 00:22:49.439
+Cargo Integrator: Do you have any IT solutions, or just use Excel, or something like that?
+
+177
+00:22:49.990 --> 00:22:54.730
+Cargo Integrator: programs, platforms, To cooperate with your customer.
+
+178
+00:22:56.540 --> 00:22:57.519
+Cargo Integrator: Or just email…
+
+179
+00:22:57.520 --> 00:23:04.250
+vivo X Fold3 Pro: didn't use the other public platform. Didn't use it.
+
+180
+00:23:08.960 --> 00:23:13.909
+Cargo Integrator: So you have just only email, chats, WeChat, or something like that?
+
+181
+00:23:14.060 --> 00:23:15.280
+Cargo Integrator: And mobile?
+
+182
+00:23:15.280 --> 00:23:16.040
+vivo X Fold3 Pro: Yes.
+
+183
+00:23:19.580 --> 00:23:28.020
+Renata: Okay, thanks a lot, Anna, for your help. Wendy, thanks a lot for this information. Okay, basically, it's clear.
+
+184
+00:23:28.520 --> 00:23:47.980
+Renata: Anna, basically, if I'm not mistaken, in our agenda, we are having a lot of questions related to the system. Maybe we should skip them at the moment, bearing in mind that the guys are not utilizing any IT systems, just WeChat and messengers and emailing. What do you think?
+
+185
+00:23:48.140 --> 00:23:50.230
+Cargo Integrator: Yes, of course.
+
+186
+00:23:50.230 --> 00:24:00.509
+Renata: Okay, I see. Okay, then it's great. So, Wendy, then do we get correctly that, basically, when it comes to
+
+187
+00:24:00.820 --> 00:24:11.369
+Renata: exchanging, sending photos, documents to your customers. You are using those charts, messengers, and emails, right?
+
+188
+00:24:12.670 --> 00:24:13.420
+vivo X Fold3 Pro: Yes.
+
+189
+00:24:14.410 --> 00:24:15.230
+Renata: Okay.
+
+190
+00:24:15.590 --> 00:24:16.740
+Renata: Thanks a lot.
+
+191
+00:24:16.880 --> 00:24:39.080
+Renata: Thanks a lot, thanks a lot. So, maybe at the moment of discussing these processes, everything is quite clear, and I'm sure that your owners should be thankful to your team for such a detailed and responsible process of servicing your customers, and I'm sure this is the part of the success of your company.
+
+192
+00:24:39.080 --> 00:24:44.330
+Renata: And, maybe you know, as a key account executive.
+
+193
+00:24:44.330 --> 00:24:49.269
+Renata: Usually, we mark and divide our…
+
+194
+00:24:49.930 --> 00:25:03.319
+Renata: clients into groups. Some ordinary customers and maybe special customers, also called VIP clients. Whether you use any marks
+
+195
+00:25:03.680 --> 00:25:20.700
+Renata: for, say, somehow mentioning or distributing your client's base across groups, say, VIP clients or order shipments, so how do you currently mark your clients, and whether you segment your client's base into special groups?
+
+196
+00:25:26.660 --> 00:25:27.690
+vivo X Fold3 Pro: I'm sorry.
+
+197
+00:25:30.360 --> 00:25:42.450
+Renata: I can repeat, do you use any segmentation of your clients into ordinary customers, maybe urgent shipments, or some VIP groups of clients?
+
+198
+00:25:42.750 --> 00:25:48.890
+Renata: Or every client is served Within your ordinary operation process.
+
+199
+00:25:56.020 --> 00:25:58.009
+vivo X Fold3 Pro: A story I didn't understand.
+
+200
+00:25:59.430 --> 00:26:08.259
+Renata: I see. Then maybe we could skip this question at the moment, and we can get back to this question a bit later.
+
+201
+00:26:08.470 --> 00:26:14.959
+Renata: When we are talking about the process, operation, process of communication with your customer, right?
+
+202
+00:26:15.250 --> 00:26:22.160
+Renata: We know that you are using messengers. You may use Excel files, right? You may use email.
+
+203
+00:26:22.490 --> 00:26:27.770
+Renata: Can you describe some usual challenges?
+
+204
+00:26:27.960 --> 00:26:33.269
+Renata: You're facing when walking with your overseas agents.
+
+205
+00:26:35.190 --> 00:26:38.600
+Renata: What are usual challenges you're facing in your work?
+
+206
+00:26:43.630 --> 00:26:44.710
+vivo X Fold3 Pro: badging.
+
+207
+00:26:45.370 --> 00:26:45.900
+Renata: Challenges.
+
+208
+00:26:46.780 --> 00:26:52.459
+Renata: Issues, challenges, problems. Are there any problems you are facing?
+
+209
+00:26:52.580 --> 00:26:58.559
+Renata: With your current processes of working with overseas agents.
+
+210
+00:27:00.610 --> 00:27:02.640
+Renata: Maybe communication problems.
+
+211
+00:27:03.360 --> 00:27:10.040
+Renata: Maybe delivery problems. Documentation exchange problems. Do you have some of them at the moment?
+
+212
+00:27:10.830 --> 00:27:11.960
+Renata: At your book.
+
+213
+00:27:15.480 --> 00:27:23.520
+vivo X Fold3 Pro: Besides the problems caused by the… caused by the…
+
+214
+00:27:24.790 --> 00:27:36.540
+vivo X Fold3 Pro: It's very hard to, to, to reply, because the, the, the, the question is… Hold for C.
+
+215
+00:27:38.620 --> 00:27:48.749
+vivo X Fold3 Pro: If the problem is caused by the carriers, or your company, or the border, or the, by anyone, objective.
+
+216
+00:27:50.440 --> 00:28:00.829
+vivo X Fold3 Pro: fact, reaching out of our control, that will be the problem to us. Besides that, since no… no…
+
+217
+00:28:01.440 --> 00:28:03.959
+vivo X Fold3 Pro: other bigger problems.
+
+218
+00:28:04.730 --> 00:28:06.260
+vivo X Fold3 Pro: Do you understand me?
+
+219
+00:28:07.300 --> 00:28:15.560
+Renata: Yes, so I see that basically the only challenges you're facing, those are problems related
+
+220
+00:28:15.780 --> 00:28:19.850
+Renata: to your abroad operations, right? And usually.
+
+221
+00:28:19.850 --> 00:28:20.740
+vivo X Fold3 Pro: Yes.
+
+222
+00:28:20.740 --> 00:28:22.950
+Renata: What are these problems?
+
+223
+00:28:23.230 --> 00:28:26.709
+Renata: Maybe you do not receive update statuses.
+
+224
+00:28:26.980 --> 00:28:33.749
+Renata: on time. Or maybe you have problems in getting the documentation back.
+
+225
+00:28:34.160 --> 00:28:35.720
+Renata: On your shipments.
+
+226
+00:28:36.090 --> 00:28:46.580
+Renata: What are and what can be these problems about? Could you describe some of them? Some examples of the problems you may face when servicing a shipment.
+
+227
+00:28:56.220 --> 00:29:06.989
+Renata: Wendy, if I type a question in our chat in Zoom, will it help you? Maybe when you read the question, it's easier for you to understand. What do you think?
+
+228
+00:29:09.650 --> 00:29:27.069
+vivo X Fold3 Pro: Yeah, it will be… it will be helpful if with very detailed questions to be put forward by the email, and then I can think… can think about it and reply more, maybe.
+
+229
+00:29:29.220 --> 00:29:30.110
+vivo X Fold3 Pro: Better.
+
+230
+00:29:31.060 --> 00:29:43.190
+Renata: I see. So, yep, some part of our questions, then, we will be able to send you over email, if our team doesn't mind. And right now, could you please check your Zoom chat?
+
+231
+00:29:43.470 --> 00:29:50.389
+Renata: I've just sent you one question to this Zoom chat. Could you open your chat in Zoom?
+
+232
+00:29:50.650 --> 00:29:53.680
+Renata: It's below, a button named Chat.
+
+233
+00:29:56.420 --> 00:29:58.609
+vivo X Fold3 Pro: I saw that.
+
+234
+00:29:59.110 --> 00:30:03.050
+Renata: Yep. So, right now, if it's better for you, you can even use.
+
+235
+00:30:03.050 --> 00:30:04.160
+vivo X Fold3 Pro: There's one more time.
+
+236
+00:30:04.160 --> 00:30:04.820
+Renata: Google Translate.
+
+237
+00:30:04.820 --> 00:30:06.820
+vivo X Fold3 Pro: Feel free.
+
+238
+00:30:06.820 --> 00:30:19.710
+Renata: to use Google Translate if it's easier for you to answer our question, so you can just copy and paste it and help me to understand how do you work with this question at the moment at your company.
+
+239
+00:30:22.690 --> 00:30:28.959
+vivo X Fold3 Pro: For the… for this question. You mean I… I reply here, or I typing?
+
+240
+00:30:30.940 --> 00:30:31.939
+vivo X Fold3 Pro: I replied here.
+
+241
+00:30:31.940 --> 00:30:41.210
+Renata: As you wish. Yep, you can reply if you wish. You can, you can type if easier for you.
+
+242
+00:30:41.560 --> 00:30:49.010
+Renata: So… You are not a native speaker, you are not a native English speaker, so don't worry about this. No, no problem.
+
+243
+00:30:55.160 --> 00:31:01.930
+vivo X Fold3 Pro: The main challenges to… to us, to the… to us will be… to…
+
+244
+00:31:19.790 --> 00:31:24.419
+Renata: Yeah, I suppose maybe you need some time to discuss, maybe, with your team, right?
+
+245
+00:31:25.030 --> 00:31:34.090
+Renata: The processes and main challenges. So, if you wish, we can leave this question for our email communication.
+
+246
+00:31:34.500 --> 00:31:39.519
+vivo X Fold3 Pro: Okay. I understand. Yeah, I understand. Hmm.
+
+247
+00:31:39.970 --> 00:31:46.990
+vivo X Fold3 Pro: Maybe in different, in different stages, there will be different, challenges.
+
+248
+00:31:55.700 --> 00:32:00.310
+Renata: Vendi, we can leave, we can send you this question over email.
+
+249
+00:32:00.420 --> 00:32:05.919
+Renata: If you need some more time to think of this question, okay?
+
+250
+00:32:08.030 --> 00:32:22.270
+Renata: Okay, we will send you this question over email then, so no worries about that, that's absolutely okay. So, Anna, I suppose at this stage, it will be easier
+
+251
+00:32:22.280 --> 00:32:33.150
+Renata: and WISA to send all the questions related to challenges and tools over email, so that Wendy Kurd Isa.
+
+252
+00:32:33.560 --> 00:32:37.850
+Renata: Answer them yourself, or maybe even attract your colleagues.
+
+253
+00:32:38.100 --> 00:32:49.889
+Renata: to help them describe these processes, and let us know better the current pain points. What do you think if we send those questions over email after this meeting?
+
+254
+00:32:50.100 --> 00:32:59.249
+Cargo Integrator: Yes, okay, we'll use email, yeah, or maybe WeChat if you want, and yeah, we will continue to ask your information, okay?
+
+255
+00:33:00.710 --> 00:33:01.470
+vivo X Fold3 Pro: Okay.
+
+256
+00:33:02.260 --> 00:33:05.220
+Renata: Wendy, thanks a lot. Thanks a lot for,
+
+257
+00:33:05.720 --> 00:33:14.259
+Renata: your help here. Say, yeah, basically, at the moment, I have no more questions related to the process.
+
+258
+00:33:15.630 --> 00:33:16.820
+Renata: itself?
+
+259
+00:33:17.040 --> 00:33:21.749
+Renata: Mainly, we know right now what's the core structure of the team.
+
+260
+00:33:21.750 --> 00:33:38.199
+Renata: on the multiple side was the operational markets, how do they work with customers, all the related questions to the challenges, processes, and exchange channels, so we will be able to clarify later on. Anna, I suppose the floor is yours. Maybe…
+
+261
+00:33:38.320 --> 00:33:41.640
+Renata: We'd like to proceed with the demonstration for today.
+
+262
+00:33:42.030 --> 00:33:43.550
+Renata: Whether we can do this today?
+
+263
+00:33:43.550 --> 00:33:50.669
+Cargo Integrator: Yes, we'll start, with Irina. We will show you our platform, and
+
+264
+00:33:50.940 --> 00:33:59.040
+Cargo Integrator: We can start. So, if you're ready… Let's start the demonstration.
+
+265
+00:33:59.370 --> 00:34:04.590
+Ирина Баксанова: Okay, hello Wendy! Nice to finally meet you in person.
+
+266
+00:34:04.600 --> 00:34:06.320
+vivo X Fold3 Pro: That's true. I can't.
+
+267
+00:34:06.440 --> 00:34:09.920
+Ирина Баксанова: We've been a correspondent by mail.
+
+268
+00:34:10.040 --> 00:34:15.340
+Ирина Баксанова: So, I'm glad we now have a chance to connect live.
+
+269
+00:34:15.880 --> 00:34:29.210
+Ирина Баксанова: I'll take about 10 or 15 minutes to walk you through our platform and show you how it works in this.
+
+270
+00:34:29.340 --> 00:34:45.209
+Ирина Баксанова: For your colleagues who couldn't join us today, we can also share a short video over of our platform, so they can review it later.
+
+271
+00:34:46.070 --> 00:34:50.079
+Ирина Баксанова: Does it, so okay for you?
+
+272
+00:34:51.449 --> 00:34:52.539
+vivo X Fold3 Pro: Okay.
+
+273
+00:34:53.040 --> 00:35:01.980
+Ирина Баксанова: Okay, I'll turn off the camera if you don't mind on the time of the demonstration.
+
+274
+00:35:02.360 --> 00:35:03.880
+Ирина Баксанова: Off my screen.
+
+275
+00:35:04.530 --> 00:35:05.930
+Ирина Баксанова: For one moment…
+
+276
+00:35:09.800 --> 00:35:14.829
+Ирина Баксанова: I show my screen… You'll see it.
+
+277
+00:35:17.120 --> 00:35:19.490
+vivo X Fold3 Pro: Yeah, yeah, I saw it.
+
+278
+00:35:20.290 --> 00:35:20.980
+Ирина Баксанова: Okay.
+
+279
+00:35:21.780 --> 00:35:22.590
+Ирина Баксанова: Whoa.
+
+280
+00:35:26.770 --> 00:35:34.640
+Ирина Баксанова: I'll start, not with the product, but with the situation we most often see.
+
+281
+00:35:34.640 --> 00:35:53.160
+Ирина Баксанова: In international logistics, companies. Information about, shipments and, clients' life, in different places. It's, email, WhatsApp, Telegram, WeChat, Excel, Multi.
+
+282
+00:35:53.160 --> 00:36:02.420
+Ирина Баксанова: International systems, As a result, management has, no single point of, true.
+
+283
+00:36:02.720 --> 00:36:12.090
+Ирина Баксанова: To understand, what is, actually happening, in the business, right now.
+
+284
+00:36:12.990 --> 00:36:21.400
+Ирина Баксанова: This is, management control, point to an operation for… Management.
+
+285
+00:36:21.560 --> 00:36:32.049
+Ирина Баксанова: You put, login and passport from our, person, and you connect, in our…
+
+286
+00:36:32.250 --> 00:36:34.229
+Ирина Баксанова: Program in browser.
+
+287
+00:36:36.320 --> 00:36:48.760
+Ирина Баксанова: When, information… When information is fragmented, the business starts, depending, on the male.
+
+288
+00:36:48.870 --> 00:36:50.799
+Ирина Баксанова: Not on the system.
+
+289
+00:36:50.970 --> 00:36:59.759
+Ирина Баксанова: Management has to manually check order status, clarify whether payments were.
+
+290
+00:37:00.020 --> 00:37:06.960
+Ирина Баксанова: Mate or not. And, keep to many operation details in their head.
+
+291
+00:37:07.420 --> 00:37:16.950
+Ирина Баксанова: Here you've seen the full history without, calls, or… Connect, who are different.
+
+292
+00:37:19.670 --> 00:37:25.729
+Ирина Баксанова: Our… of the biggest space in logistic, document.
+
+293
+00:37:26.930 --> 00:37:35.080
+Ирина Баксанова: They, live in a mails, chat, and, person folds, for employees.
+
+294
+00:37:35.330 --> 00:37:48.780
+Ирина Баксанова: Offer it, under, which, person is the letter, who sent it, who is, responsible for it, and, mistaken document.
+
+295
+00:37:49.730 --> 00:37:58.340
+Ирина Баксанова: It is, not just, an income basis, it's, financial and, legal risk.
+
+296
+00:37:59.430 --> 00:38:02.919
+Ирина Баксанова: In, Cargo Integrate,
+
+297
+00:38:03.130 --> 00:38:08.750
+Ирина Баксанова: Documents are part of the jail, not mail attachments.
+
+298
+00:38:09.620 --> 00:38:14.400
+Ирина Баксанова: You can, search these documents in our platform.
+
+299
+00:38:15.030 --> 00:38:24.820
+Ирина Баксанова: In, Cargo Integrator documents are part of the, DAIL, not mail attachments.
+
+300
+00:38:25.990 --> 00:38:36.840
+Ирина Баксанова: They, always, link it, to a particular order, and, disable to all participants of the process.
+
+301
+00:38:37.200 --> 00:38:40.940
+Ирина Баксанова: In a single window, all partners…
+
+302
+00:38:41.460 --> 00:38:52.620
+Ирина Баксанова: Work together the client, the agent, the operation team, and the employees, and the management.
+
+303
+00:38:52.720 --> 00:39:01.499
+Ирина Баксанова: This is a single window for the entrance deal, not just for one department.
+
+304
+00:39:02.770 --> 00:39:08.339
+Ирина Баксанова: Less risk, a few teaspoons, more control.
+
+305
+00:39:10.520 --> 00:39:15.109
+Ирина Баксанова: Also, we have, communication.
+
+306
+00:39:15.460 --> 00:39:18.400
+Ирина Баксанова: In our cargo integrator.
+
+307
+00:39:18.450 --> 00:39:36.969
+Ирина Баксанова: One of the, of the biggest, challenge in communication with agents, agents don't, want to log into a new system, especially in, for example, China, Turkey, or India, so, inside a…
+
+308
+00:39:37.320 --> 00:39:47.970
+Ирина Баксанова: For forcing agents to change their cabins, we, collect, all communication in our place.
+
+309
+00:39:48.910 --> 00:39:58.320
+Ирина Баксанова: Evan is the agent to use their usual channel. The information starts inside the system.
+
+310
+00:40:00.470 --> 00:40:07.700
+Ирина Баксанова: The next, pain point is, constant question from, clients.
+
+311
+00:40:08.610 --> 00:40:26.559
+Ирина Баксанова: Where is my cargo? Where is the status? Where is next, like, they don't, feel safe, and, don't, fully trust the logistics, provider. As,
+
+312
+00:40:27.070 --> 00:40:40.739
+Ирина Баксанова: Result? Managers spend time not on sales or growth, but on… in-lace status update with your clients.
+
+313
+00:40:41.640 --> 00:40:43.840
+Ирина Баксанова: clients, ca…
+
+314
+00:40:44.500 --> 00:40:58.120
+Ирина Баксанова: can see status, milestones, documents, and history themselves. This, clarity reduces introad's, request.
+
+315
+00:40:58.660 --> 00:41:03.319
+Ирина Баксанова: And, remove, pressure from your team.
+
+316
+00:41:04.820 --> 00:41:10.650
+Ирина Баксанова: Also, we have, mobile, application…
+
+317
+00:41:11.120 --> 00:41:22.390
+Ирина Баксанова: In logistics, not only information matters, speed of, reason doesn't, does as well.
+
+318
+00:41:22.760 --> 00:41:29.949
+Ирина Баксанова: We all work, all the time, and, need to stay connected.
+
+319
+00:41:30.160 --> 00:41:35.069
+Ирина Баксанова: Zy was clean and, excellent.
+
+320
+00:41:35.230 --> 00:41:38.480
+Ирина Баксанова: Have a mobile application.
+
+321
+00:41:39.650 --> 00:41:49.869
+Ирина Баксанова: At my… at the… at any moment, you can open your phone and, understand what happens with the shipments.
+
+322
+00:41:54.690 --> 00:42:04.200
+Ирина Баксанова: Next part, as a result, you operation team stop, being's information reels.
+
+323
+00:42:04.280 --> 00:42:15.540
+Ирина Баксанова: They know, need to manually collect, date and information, or guess which information is up to date.
+
+324
+00:42:16.050 --> 00:42:25.869
+Ирина Баксанова: on, time, can manage more orders with, interesting, headcount, and, with API.
+
+325
+00:42:27.930 --> 00:42:30.250
+Ирина Баксанова: Also,
+
+326
+00:42:33.730 --> 00:42:50.480
+Ирина Баксанова: Next part, for exchange, money is always a separated topic. When protests is fragmented, you often have to guess what is paid or not paid.
+
+327
+00:42:52.380 --> 00:42:55.889
+Ирина Баксанова: And, when's the money will arrive?
+
+328
+00:42:56.820 --> 00:43:10.250
+Ирина Баксанова: We move toward a model where payments, are part of a controlled process, not an extent file hour by accounting.
+
+329
+00:43:11.020 --> 00:43:16.280
+Ирина Баксанова: This, bring, precedent into cash flow.
+
+330
+00:43:17.780 --> 00:43:21.770
+Ирина Баксанова: In short, And then finally.
+
+331
+00:43:22.970 --> 00:43:29.380
+Ирина Баксанова: In short, Cargo Integrator is a tool for decision makers.
+
+332
+00:43:29.600 --> 00:43:43.340
+Ирина Баксанова: It, brings control back, reduce separation, logistics, and helps your, earn more without, in crisis, your team size.
+
+333
+00:43:43.910 --> 00:43:45.000
+Ирина Баксанова: Thank you.
+
+334
+00:43:45.420 --> 00:43:46.910
+Ирина Баксанова: I'm Zetzel.
+
+335
+00:43:53.240 --> 00:43:53.940
+vivo X Fold3 Pro: Who knows?
+
+336
+00:43:53.940 --> 00:43:58.079
+Cargo Integrator: We should have… Sorry, Irina, okay.
+
+337
+00:43:58.080 --> 00:44:01.240
+Ирина Баксанова: If you have questions, please tell me.
+
+338
+00:44:05.610 --> 00:44:06.240
+vivo X Fold3 Pro: Mmm…
+
+339
+00:44:12.220 --> 00:44:16.620
+vivo X Fold3 Pro: Yes, I have a little question, and
+
+340
+00:44:21.170 --> 00:44:21.840
+vivo X Fold3 Pro: Mmm…
+
+341
+00:44:25.330 --> 00:44:32.289
+vivo X Fold3 Pro: Who were using the… the… the platform, all the… all the…
+
+342
+00:44:33.560 --> 00:44:36.680
+vivo X Fold3 Pro: Different clients and all the partners.
+
+343
+00:44:36.800 --> 00:44:41.590
+vivo X Fold3 Pro: Or… Only the colleagues in your company.
+
+344
+00:44:48.280 --> 00:44:48.690
+vivo X Fold3 Pro: Sorry.
+
+345
+00:44:48.690 --> 00:45:01.019
+Cargo Integrator: You know, Wendy, Cargo Integrator is a workspace for global logistics networks, so, as we told you earlier, many companies today use different, communication channels.
+
+346
+00:45:01.140 --> 00:45:18.830
+Cargo Integrator: And we are trying to solve this problem. So, we made a cargo integrator, and you are able to work here with all your colleagues from your company, so you can be like a freight forwarder, or like an agent for your customer.
+
+347
+00:45:19.220 --> 00:45:30.750
+Cargo Integrator: You have different roles in Cargo Integrator, and you are able to create orders, or just to organize logistics and control your orders.
+
+348
+00:45:30.960 --> 00:45:50.130
+Cargo Integrator: So you can connect your agents, customers, and everybody, I don't know, maybe customer brokers or something like that, your bank accounts, details, your financial instruments, and use everything, in Cargo Integrator.
+
+349
+00:45:50.460 --> 00:45:51.940
+Cargo Integrator: For your workflows.
+
+350
+00:45:52.100 --> 00:45:52.780
+vivo X Fold3 Pro: Hmm.
+
+351
+00:45:53.330 --> 00:46:00.790
+vivo X Fold3 Pro: So, the platforms, the main, main, work is to let the
+
+352
+00:46:01.090 --> 00:46:06.569
+vivo X Fold3 Pro: Customers to know every process, every step of the shipment.
+
+353
+00:46:07.000 --> 00:46:14.959
+vivo X Fold3 Pro: To know more clear of every step of one shipment. So that is… that it is the main usage.
+
+354
+00:46:15.200 --> 00:46:20.669
+vivo X Fold3 Pro: Or there is an other… other… I love you, City.
+
+355
+00:46:22.000 --> 00:46:23.830
+vivo X Fold3 Pro: Do the clanchip.
+
+356
+00:46:25.110 --> 00:46:32.390
+Cargo Integrator: Yes, of course, so we are trying to, to make everything under control.
+
+357
+00:46:32.710 --> 00:46:35.430
+Cargo Integrator: For you, and for your customer.
+
+358
+00:46:35.540 --> 00:46:42.650
+Cargo Integrator: So, your customer, have, real-time information about his cargo.
+
+359
+00:46:43.180 --> 00:46:46.950
+Cargo Integrator: You have, just a second…
+
+360
+00:46:47.480 --> 00:46:49.520
+Cargo Integrator: I'll show you one more time, okay?
+
+361
+00:46:50.570 --> 00:46:51.390
+Cargo Integrator: Hmm…
+
+362
+00:46:54.890 --> 00:46:57.799
+Cargo Integrator: Just for example, this is your main dashboard.
+
+363
+00:46:57.820 --> 00:47:16.220
+Cargo Integrator: or dashboard for your agent, I don't know. Here is all your orders, and you can control them and see details about the transportation, for example, sea, air, cargo, or something like that, road cargo, LCL, LTL, everything will be here.
+
+364
+00:47:16.270 --> 00:47:24.240
+Cargo Integrator: Here you can find information about the agent, who is responsible for this cargo, and,
+
+365
+00:47:24.490 --> 00:47:33.219
+Cargo Integrator: here, this information about the road, for example, from Shanghai to Moscow, this one, yeah?
+
+366
+00:47:33.830 --> 00:47:44.799
+Cargo Integrator: So your customer and you will see all information about an order into this platform. Yes, you can control everything online.
+
+367
+00:47:47.640 --> 00:47:48.660
+vivo X Fold3 Pro: Understood.
+
+368
+00:47:53.390 --> 00:47:55.699
+vivo X Fold3 Pro: Yeah, understood. Thank you.
+
+369
+00:48:01.490 --> 00:48:14.700
+Renata: Bendy, what do you think, whether you and your team would like to test our platform? What do you think of testing our platform with your team?
+
+370
+00:48:15.260 --> 00:48:17.590
+Renata: If we give you free trial.
+
+371
+00:48:27.370 --> 00:48:28.150
+vivo X Fold3 Pro: Hmm.
+
+372
+00:48:30.520 --> 00:48:32.080
+vivo X Fold3 Pro: Who edify.
+
+373
+00:48:32.210 --> 00:48:35.000
+vivo X Fold3 Pro: All the information into the platform.
+
+374
+00:48:36.010 --> 00:48:37.540
+vivo X Fold3 Pro: by ourselves.
+
+375
+00:48:37.900 --> 00:48:41.670
+vivo X Fold3 Pro: Or… Bye.
+
+376
+00:48:42.970 --> 00:48:56.580
+vivo X Fold3 Pro: I, I, I know, the platform is just like, the tool to make, make everything very clear and more available, family.
+
+377
+00:48:57.000 --> 00:48:59.000
+vivo X Fold3 Pro: For the clearance, right?
+
+378
+00:49:00.080 --> 00:49:11.430
+vivo X Fold3 Pro: And to let clients and ourselves and our agent, our partners, to know more easily of all the, all the information, right?
+
+379
+00:49:12.060 --> 00:49:13.410
+vivo X Fold3 Pro: Right?
+
+380
+00:49:16.320 --> 00:49:16.980
+Renata: Right.
+
+381
+00:49:16.980 --> 00:49:21.600
+vivo X Fold3 Pro: Just like, yeah, it's like, a working system.
+
+382
+00:49:22.030 --> 00:49:22.570
+vivo X Fold3 Pro: Cool.
+
+383
+00:49:22.570 --> 00:49:23.360
+Renata: Yes.
+
+384
+00:49:23.360 --> 00:49:30.770
+vivo X Fold3 Pro: To put all our works under for every shipment details.
+
+385
+00:49:32.160 --> 00:49:32.940
+Renata: Yes.
+
+386
+00:49:34.080 --> 00:49:38.130
+vivo X Fold3 Pro: Yeah, yeah. Our company has a…
+
+387
+00:49:39.150 --> 00:49:50.380
+vivo X Fold3 Pro: the working system too, and it is necessary for one company to To control, to know
+
+388
+00:49:50.530 --> 00:49:58.660
+vivo X Fold3 Pro: all the details of the shipments and many lenses and ranging phones. So,
+
+389
+00:50:01.900 --> 00:50:10.969
+vivo X Fold3 Pro: So… The data system was edified by our operators for every shipment.
+
+390
+00:50:11.080 --> 00:50:13.050
+vivo X Fold3 Pro: So… Mmm.
+
+391
+00:50:13.560 --> 00:50:14.820
+vivo X Fold3 Pro: their watch.
+
+392
+00:50:18.010 --> 00:50:18.819
+vivo X Fold3 Pro: Excuse me.
+
+393
+00:50:24.510 --> 00:50:27.649
+vivo X Fold3 Pro: So, to your understanding me, there is a…
+
+394
+00:50:28.110 --> 00:50:38.380
+vivo X Fold3 Pro: already such a working system for our operators to work with and to type in. So,
+
+395
+00:50:39.420 --> 00:50:49.829
+vivo X Fold3 Pro: If we have to use this platform, we have to maybe hire another people to… to work with it.
+
+396
+00:50:49.980 --> 00:50:59.580
+vivo X Fold3 Pro: Do you understand me? And our present operators is, he's not, hmm…
+
+397
+00:51:02.090 --> 00:51:06.350
+vivo X Fold3 Pro: Living the con… we can work within one system, but,
+
+398
+00:51:06.470 --> 00:51:10.669
+vivo X Fold3 Pro: Not necessary to work by true system.
+
+399
+00:51:11.700 --> 00:51:12.130
+Renata: Mmm.
+
+400
+00:51:12.260 --> 00:51:13.330
+vivo X Fold3 Pro: Do you understand?
+
+401
+00:51:13.880 --> 00:51:14.490
+vivo X Fold3 Pro: Yeah.
+
+402
+00:51:14.940 --> 00:51:29.789
+Renata: Yeah, we understand you, Wendy. We also understood that you have working system at your company. You do not absolutely need to hire more people to work with our system.
+
+403
+00:51:30.150 --> 00:51:41.650
+Renata: Because we, We assume that there are some processes In your walk-in system.
+
+404
+00:51:42.070 --> 00:51:48.210
+Renata: That your current walk-in system cannot work well for.
+
+405
+00:51:48.720 --> 00:51:53.999
+Renata: And exactly for some processes, where your walk-in system
+
+406
+00:51:54.760 --> 00:52:02.879
+Renata: doesn't work well, we can suggest functionality of our carga integrator.
+
+407
+00:52:03.290 --> 00:52:05.180
+Renata: And in order.
+
+408
+00:52:05.280 --> 00:52:14.269
+Renata: To avoid hiring new people, you will be able to integrate Both systems, cargo integrator.
+
+409
+00:52:14.750 --> 00:52:31.770
+Renata: in your walk-in system. In this way, you will have one system that will close all processes correctly, and will help you to get more features, functionalities, and values.
+
+410
+00:52:31.880 --> 00:52:33.519
+Renata: To earn more money.
+
+411
+00:52:35.060 --> 00:52:36.959
+Renata: Having more automation.
+
+412
+00:52:37.120 --> 00:52:39.659
+Renata: And less cows and problems.
+
+413
+00:52:41.060 --> 00:52:47.510
+Renata: So, with this, we suggest… To health.
+
+414
+00:52:47.770 --> 00:52:50.720
+Renata: A free test of our platform.
+
+415
+00:52:50.830 --> 00:52:52.179
+Renata: For your team.
+
+416
+00:52:52.650 --> 00:53:01.199
+Renata: Within this test, you will be able to understand what features could be valuable for your team.
+
+417
+00:53:01.980 --> 00:53:03.640
+Renata: from our platform.
+
+418
+00:53:05.990 --> 00:53:07.360
+Renata: What do you think?
+
+419
+00:53:12.620 --> 00:53:13.570
+vivo X Fold3 Pro: Okay.
+
+420
+00:53:18.960 --> 00:53:23.480
+Cargo Integrator: Wendy, can you share with us the name of your platform? What is it?
+
+421
+00:53:25.510 --> 00:53:39.140
+vivo X Fold3 Pro: Our platform is, is a local platform in China. Maybe, maybe, I, I don't know whether, whether there is, in Azure, the name? Maybe I can, I can, I can…
+
+422
+00:53:39.290 --> 00:53:46.520
+vivo X Fold3 Pro: I can shoot it by email later. Okay. That is, that, yeah, yeah.
+
+423
+00:53:46.870 --> 00:53:47.380
+vivo X Fold3 Pro: What?
+
+424
+00:53:47.380 --> 00:53:49.919
+Cargo Integrator: What processes are in your platform?
+
+425
+00:53:50.550 --> 00:53:52.349
+Cargo Integrator: You can create orders…
+
+426
+00:53:52.350 --> 00:53:53.110
+vivo X Fold3 Pro: Listen.
+
+427
+00:53:53.110 --> 00:53:55.210
+Cargo Integrator: The processes, which processes? Yes.
+
+428
+00:53:58.010 --> 00:54:04.500
+vivo X Fold3 Pro: Oh… Also, edifying works that will, are…
+
+429
+00:54:04.650 --> 00:54:13.139
+vivo X Fold3 Pro: Handled by our operator to keep… to… to… to keep in record of all the…
+
+430
+00:54:13.270 --> 00:54:30.960
+vivo X Fold3 Pro: necessary information of shipments, of every shipment, but it is open to the people in our company, not open for all our clients. So it is… it is…
+
+431
+00:54:31.300 --> 00:54:34.050
+vivo X Fold3 Pro: It is a… it is a system.
+
+432
+00:54:34.400 --> 00:54:37.660
+vivo X Fold3 Pro: For the company's company control.
+
+433
+00:54:40.100 --> 00:54:44.999
+Cargo Integrator: So, what do you think about cargo integrator? Because we have,
+
+434
+00:54:45.300 --> 00:54:58.969
+Cargo Integrator: Chats, you can communicate directly via platform with your customers and agents, for example. As I understand, you don't have this instrument into your local platform chain.
+
+435
+00:54:59.090 --> 00:55:00.559
+Cargo Integrator: Yes, in China.
+
+436
+00:55:01.590 --> 00:55:03.459
+Cargo Integrator: You just co… com…
+
+437
+00:55:03.460 --> 00:55:03.900
+vivo X Fold3 Pro: Mmm.
+
+438
+00:55:04.100 --> 00:55:06.899
+Cargo Integrator: Communicate into your company, yes?
+
+439
+00:55:09.800 --> 00:55:11.089
+Cargo Integrator: with your colleagues.
+
+440
+00:55:16.470 --> 00:55:17.570
+vivo X Fold3 Pro: Sorry.
+
+441
+00:55:17.570 --> 00:55:19.580
+Cargo Integrator: Okay, one more time.
+
+442
+00:55:19.700 --> 00:55:26.270
+Cargo Integrator: Carga Integrator helps you to communicate with your customers.
+
+443
+00:55:27.300 --> 00:55:35.319
+Cargo Integrator: Directly, directly here, yeah? So you can chat with them, write a message, send message, you can,
+
+444
+00:55:35.360 --> 00:55:50.209
+Cargo Integrator: It will help you with notifications, or something like that. So, what do you think about it? Is it interesting for you? And, do you want to try our platform for free?
+
+445
+00:55:51.600 --> 00:55:56.060
+Cargo Integrator: For example, we… will, help you.
+
+446
+00:55:56.060 --> 00:55:56.900
+vivo X Fold3 Pro: And…
+
+447
+00:55:56.900 --> 00:55:58.540
+Cargo Integrator: And you will have one month.
+
+448
+00:55:59.230 --> 00:56:02.080
+Cargo Integrator: And test cargo integrator.
+
+449
+00:56:06.380 --> 00:56:12.410
+vivo X Fold3 Pro: Hmm… I'm very sorry. Maybe,
+
+450
+00:56:19.860 --> 00:56:20.640
+vivo X Fold3 Pro: And…
+
+451
+00:56:22.900 --> 00:56:26.690
+Cargo Integrator: Do you want to try this platform for free?
+
+452
+00:56:27.570 --> 00:56:28.869
+Cargo Integrator: You don't need to pay…
+
+453
+00:56:28.870 --> 00:56:30.390
+vivo X Fold3 Pro: I understand you.
+
+454
+00:56:30.590 --> 00:56:30.920
+Cargo Integrator: Yes.
+
+455
+00:56:30.920 --> 00:56:36.219
+vivo X Fold3 Pro: I'm understanding you, yeah, I'm, I'm sorry.
+
+456
+00:56:36.670 --> 00:56:37.750
+vivo X Fold3 Pro: I'm sorry?
+
+457
+00:56:38.410 --> 00:56:43.590
+vivo X Fold3 Pro: At present, it is not very necessary to us.
+
+458
+00:56:47.380 --> 00:56:48.669
+vivo X Fold3 Pro: I'm very sorry.
+
+459
+00:56:49.220 --> 00:56:50.390
+Cargo Integrator: Okay, okay.
+
+460
+00:56:58.810 --> 00:56:59.940
+Cargo Integrator: Mmm…
+
+461
+00:57:04.100 --> 00:57:12.929
+Cargo Integrator: So, colleagues, maybe, We can… Close our, Zoom, yes?
+
+462
+00:57:14.740 --> 00:57:15.640
+Cargo Integrator: station.
+
+463
+00:57:18.490 --> 00:57:19.899
+Виталий Калькопф: We will…
+
+464
+00:57:20.110 --> 00:57:20.760
+Cargo Integrator: All questions.
+
+465
+00:57:20.760 --> 00:57:22.620
+Виталий Калькопф: Have a question? Yeah.
+
+466
+00:57:23.160 --> 00:57:34.370
+Виталий Калькопф: I have questions, I have a question. One, one question, one more question. And, Marinatha, please help me with, my question, my, my, my…
+
+467
+00:57:34.630 --> 00:57:37.139
+Виталий Калькопф: Wendy, can you tell me, please.
+
+468
+00:57:37.350 --> 00:57:50.640
+Виталий Калькопф: How is in your company, to make a decision about a new… Soft for operations, everyday work.
+
+469
+00:57:51.450 --> 00:57:53.089
+Виталий Калькопф: For your employees.
+
+470
+00:57:57.770 --> 00:57:59.150
+Виталий Калькопф: Do you understand me?
+
+471
+00:57:59.360 --> 00:58:00.030
+vivo X Fold3 Pro: Yeah.
+
+472
+00:58:00.860 --> 00:58:03.080
+vivo X Fold3 Pro: Sorry, didn't understand the wheel.
+
+473
+00:58:03.780 --> 00:58:18.429
+Renata: Bendy, Itali asks, do you know, who is the boss in your company who makes decisions when buying new platforms, like Cargo Integrator or others?
+
+474
+00:58:20.020 --> 00:58:26.900
+Renata: I suppose you have… Head of department, or maybe chief operational officer, who makes decisions.
+
+475
+00:58:27.140 --> 00:58:30.629
+Renata: When buying new software to your company.
+
+476
+00:58:34.540 --> 00:58:35.380
+vivo X Fold3 Pro: We're both.
+
+477
+00:58:36.080 --> 00:58:47.070
+Renata: the boss. Who is him? I mean, what's his position at the company? Head of sales department, or chief operational officer? Chief Product Officer?
+
+478
+00:58:47.330 --> 00:58:49.249
+Renata: What's his position?
+
+479
+00:58:53.300 --> 00:58:55.020
+vivo X Fold3 Pro: Whose permission?
+
+480
+00:58:56.360 --> 00:59:00.200
+Renata: Who makes decisions at your company.
+
+481
+00:59:04.910 --> 00:59:15.959
+vivo X Fold3 Pro: You mean to use the system or platform? Yes. Yes. Yeah, only our boss, our company boss, can make the decision.
+
+482
+00:59:17.580 --> 00:59:25.360
+Renata: Okay, by boss, you mean owner or chief executive officer, what's his title, job title?
+
+483
+00:59:31.000 --> 00:59:31.930
+vivo X Fold3 Pro: Hi, Kong.
+
+484
+00:59:32.930 --> 00:59:34.410
+vivo X Fold3 Pro: Probation title?
+
+485
+00:59:34.840 --> 00:59:35.360
+Renata: Yeah.
+
+486
+00:59:42.600 --> 00:59:44.130
+vivo X Fold3 Pro: Relation title.
+
+487
+00:59:49.930 --> 00:59:52.050
+vivo X Fold3 Pro: The general manager?
+
+488
+00:59:52.990 --> 00:59:53.999
+Виталий Калькопф: Then it'll manage.
+
+489
+00:59:54.660 --> 00:59:56.409
+Виталий Калькопф: Thank you so much. Yeah.
+
+490
+00:59:57.700 --> 01:00:00.690
+Виталий Калькопф: Okay, thank you so much.
+
+491
+01:00:02.970 --> 01:00:04.100
+Виталий Калькопф: our meeting?
+
+492
+01:00:04.480 --> 01:00:06.040
+Виталий Калькопф: Guys, Wendy.
+
+493
+01:00:06.260 --> 01:00:08.060
+Виталий Калькопф: Have a nice, productive day.
+
+494
+01:00:08.060 --> 01:00:09.289
+vivo X Fold3 Pro: and my career.
+
+495
+01:00:09.530 --> 01:00:13.090
+vivo X Fold3 Pro: And thank you, thank you for your time, yeah. Thank you.
+
+496
+01:00:13.090 --> 01:00:15.709
+Виталий Калькопф: We'll keep in touch via email.
+
+497
+01:00:15.890 --> 01:00:17.029
+Виталий Калькопф: Thank you so much.
+
+498
+01:00:18.300 --> 01:00:18.859
+vivo X Fold3 Pro: Thank you.
+
+499
+01:00:18.950 --> 01:00:20.340
+Виталий Калькопф: Bye-bye.
+
+500
+01:00:20.340 --> 01:00:21.080
+vivo X Fold3 Pro: Bye-bye.
+
+501
+01:00:21.080 --> 01:00:21.760
+Ирина Баксанова: Bye.
+
+502
+01:00:23.090 --> 01:00:23.780
+vivo X Fold3 Pro: Goodbye.
+
+503
+01:00:23.780 --> 01:00:28.160
+Виталий Калькопф: Guys, can we stay here one minute, please?
+
+504
+01:00:29.290 --> 01:00:32.010
+Виталий Калькопф: We're into you. Bye-bye. Have a nice day.
+
+505
+01:00:32.010 --> 01:00:32.910
+vivo X Fold3 Pro: Bye.
+
+506
+01:00:33.830 --> 01:00:34.950
+vivo X Fold3 Pro: Hey, KR.
+
+507
+01:00:37.270 --> 01:00:39.880
+Виталий Калькопф: Oh, sure, says this.
+
+508
+01:00:50.020 --> 01:01:00.330
+Виталий Калькопф: Prosper.
+
+509
+01:01:15.070 --> 01:01:15.830
+Cargo Integrator: What?
+
+510
+01:01:16.240 --> 01:01:17.100
+Виталий Калькопф: No.
+
+511
+01:01:17.910 --> 01:01:19.640
+Виталий Калькопф: No, Vital, eta.
+
+512
+01:01:19.660 --> 01:01:24.000
+Cargo Integrator: Natavajo.
+
+513
+01:01:24.000 --> 01:01:26.270
+Виталий Калькопф: Sorry, apoyo.
+
+514
+01:01:34.300 --> 01:01:49.360
+Cargo Integrator: ka.
+
+515
+01:01:50.170 --> 01:01:56.160
+Cargo Integrator: be.
+
+516
+01:02:21.150 --> 01:02:21.750
+Виталий Калькопф: Hmm.
+
+517
+01:02:23.390 --> 01:02:24.230
+Виталий Калькопф: Okay.
+
+518
+01:02:32.410 --> 01:02:34.010
+Cargo Integrator: Sure.
+
+519
+01:02:34.010 --> 01:02:53.810
+Виталий Калькопф: Unda.
+
+520
+01:02:53.810 --> 01:02:55.460
+Cargo Integrator: we don't Duh.
+
+521
+01:02:55.760 --> 01:02:57.300
+Виталий Калькопф: Yes, Siobhan, Siobhan.
+
+522
+01:02:57.540 --> 01:02:59.660
+Виталий Калькопф: You got much better show for Dubai?
+
+523
+01:03:00.960 --> 01:03:03.760
+Renata: look at them.
+
+524
+01:03:22.150 --> 01:03:30.110
+Renata: El pueer, prime informazia pollution.
+
+525
+01:04:00.190 --> 01:04:13.630
+Renata: diplomatie.
+
+526
+01:04:13.890 --> 01:04:26.170
+Renata: a mile.
+
+527
+01:04:27.000 --> 01:04:29.280
+Виталий Калькопф: Kratka takna yarno.
+
+528
+01:04:31.330 --> 01:04:32.080
+Виталий Калькопф: Pero son.
+
+529
+01:04:32.350 --> 01:04:33.699
+Виталий Калькопф: you know, Jabbustoda.
+
+530
+01:04:35.790 --> 01:04:36.540
+Ирина Баксанова: Hmm.
+
+531
+01:05:04.600 --> 01:05:12.930
+Renata: What's his problema?
+
+532
+01:05:34.130 --> 01:05:43.769
+Renata: nutrunia prazes.
+
+533
+01:05:43.870 --> 01:06:00.870
+Renata: kitaiski.
+
+534
+01:06:25.030 --> 01:06:44.140
+Renata: vodnya.
+
+535
+01:06:44.560 --> 01:06:51.989
+Renata: The account executive fork toilet.
+
+536
+01:06:59.080 --> 01:07:11.610
+Виталий Калькопф: for sure.
+
+537
+01:07:18.780 --> 01:07:19.630
+Renata: Hmm, Elizabeth.
+
+538
+01:07:23.110 --> 01:07:23.980
+Виталий Калькопф: Prosper.
+
+539
+01:07:24.150 --> 01:07:25.700
+Виталий Калькопф: Presaf nueto.
+
+540
+01:07:29.900 --> 01:07:31.020
+Ирина Баксанова: That's impossible.
+
+541
+01:07:31.020 --> 01:07:31.870
+Виталий Калькопф: Question right now.
+
+542
+01:07:31.870 --> 01:07:32.630
+Cargo Integrator: Okay.
+

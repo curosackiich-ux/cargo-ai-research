@@ -1,0 +1,1011 @@
+﻿WEBVTT
+
+00:06:54.000 --> 00:06:57.000
+Hey, Dan.
+
+00:06:57.000 --> 00:06:58.000
+Nice to meet you.
+
+00:06:58.000 --> 00:06:59.000
+Hello, a little bit.
+
+00:06:59.000 --> 00:07:02.000
+Hello? Uh, hello there. Nice to meet you.
+
+00:07:02.000 --> 00:07:03.000
+So, are you ready? Can we start?
+
+00:07:03.000 --> 00:07:04.000
+Nice to meet you.
+
+00:07:04.000 --> 00:07:11.000
+Hello?
+
+00:07:11.000 --> 00:07:19.000
+Broadway, can you hear me?
+
+00:07:19.000 --> 00:07:24.000
+So you can, or you cannot?
+
+00:07:24.000 --> 00:07:30.000
+Is everything okay? Yeah, it feels… it seems like we have a little bit of delay,
+
+00:07:30.000 --> 00:07:31.000
+the connection,
+
+00:07:31.000 --> 00:07:32.000
+Because I hear some echo.
+
+00:07:32.000 --> 00:07:35.000
+Uh, okay, uh, I can't really hear you. Do you can or you cannot? Okay, uh, no, I can. Yeah, it feels like we have a plane to action, because I hear some echo.
+
+00:07:35.000 --> 00:07:45.000
+Oh, okay.
+
+00:07:45.000 --> 00:07:48.000
+Yeah, I think it's… now it's better.
+
+00:07:48.000 --> 00:07:53.000
+But unfortunately, I still hear myself, but it's okay.
+
+00:07:53.000 --> 00:07:54.000
+Hope it's gonna work.
+
+00:07:54.000 --> 00:07:57.000
+Sorry, can you hear me clearly now? Yeah, I think it's that. Okay. Unfortunately, I still hear myself, but… It's okay. Hope it's gonna work.
+
+00:07:57.000 --> 00:08:02.000
+Can we start? Are you ready?
+
+00:08:02.000 --> 00:08:03.000
+Okay, first of all, let me introduce my colleagues. Today, here with me, Vitaly, our CEO.
+
+00:08:03.000 --> 00:08:10.000
+Okay, okay. Yeah, I'm ready. Okay, first of all, let me introduce my colleagues. Today here with me is Vidali, our CEO.
+
+00:08:10.000 --> 00:08:17.000
+Uh, of the cargo integrator team, and Anna. She is, uh…
+
+00:08:17.000 --> 00:08:18.000
+product owner in our company.
+
+00:08:18.000 --> 00:08:19.000
+And Anna. She is, uh… product owner.
+
+00:08:19.000 --> 00:08:20.000
+Chief Product Officer.
+
+00:08:20.000 --> 00:08:28.000
+Yes. It's really distracting, because I keep hearing myself, so… sorry guys, I'm gonna make some pauses, it's, uh…
+
+00:08:28.000 --> 00:08:29.000
+And myself. I'm in charge at Cargo Integrator, I'm in charge for business growth, and I'm gonna run today's interview.
+
+00:08:29.000 --> 00:08:36.000
+Yes. It's really distracting, because I keep hearing these calls. Sorry, guys, I'm going to make some simple pause since it's, uh… And myself. I'm in charge of the grader, I'm in charge for business growth that I'm gonna run today's interview.
+
+00:08:36.000 --> 00:08:39.000
+So…
+
+00:08:39.000 --> 00:08:42.000
+Roderick, he's from Indonesia, and he is a co-founder
+
+00:08:42.000 --> 00:08:45.000
+and director of, uh…
+
+00:08:45.000 --> 00:08:48.000
+uh, transportation company, right?
+
+00:08:48.000 --> 00:08:49.000
+Could you tell us a little bit about your company, and about your role in it?
+
+00:08:49.000 --> 00:08:54.000
+So… transportation company, right? Yeah, that's right.
+
+00:08:54.000 --> 00:09:11.000
+Okay. Uh, hello everyone, I'm Rodri. Uh, actually, now I'm a co-founder and COO of Pharm Logistics in Indonesia. Actually, okay, we do from Sumatra until Bali.
+
+00:09:11.000 --> 00:09:20.000
+Until Bali, and we do the cold scene. Also, we also do the cold scene majestic.
+
+00:09:20.000 --> 00:09:31.000
+Okay, so you, um… I read on your website that you guys mainly provide, uh, FTL and LTL services? It's trucking, right?
+
+00:09:31.000 --> 00:09:32.000
+So you only work with the ground. You didn't do any…
+
+00:09:32.000 --> 00:09:35.000
+Thank you, um… LTL services, trucking, right? Yeah, uh, I'm doing the S3L and the LTL.
+
+00:09:35.000 --> 00:09:42.000
+Alright, as I understand, you don't do any air shipments, or…
+
+00:09:42.000 --> 00:09:43.000
+See, you work on the… on the ground, right?
+
+00:09:43.000 --> 00:09:56.000
+Correct. As I understand, you don't take any airships for… Okay. I only do for file logistic, I only do the ground, the ground logistic.
+
+00:09:56.000 --> 00:09:57.000
+Okay. So, could you tell me a little bit more about your company? How many people do you have in general? And how many peoples involved in the daily operations?
+
+00:09:57.000 --> 00:10:09.000
+Okay. your daily operations.
+
+00:10:09.000 --> 00:10:33.000
+Okay. Uh, okay, uh, of course I can. Uh, for, for logistics, uh… actually, my team is… For the headquarter only have about 20, uh, 20 people, but involved in daily operation, uh, in all.
+
+00:10:33.000 --> 00:10:34.000
+50 people.
+
+00:10:34.000 --> 00:10:45.000
+province, it's around 50 now uh our yeah it's around 50 people it's right. Actually, we are the company with an asset like asset light.
+
+00:10:45.000 --> 00:10:58.000
+We are not asset-heavy company, so we focus on the partnership with other logistics or other warehouse.
+
+00:10:58.000 --> 00:10:59.000
+Okay, uh, could you…
+
+00:10:59.000 --> 00:11:03.000
+Okay, uh, could you… could you tell me about your personal role in your company? What do you do, and how does your day look like in your company? What do you do?
+
+00:11:03.000 --> 00:11:25.000
+in your company? What do you do? Okay. Uh, actually, okay, what I do… what I do in my company… okay, uh, actually, we do some of the R&B, uh, myself, I do the R&D in the market.
+
+00:11:25.000 --> 00:11:38.000
+And then do the efficacy in Indonesia, in Indonesia and my company. The efficiency such as we know the FNE.
+
+00:11:38.000 --> 00:11:47.000
+Sorry, uh, before we go there, I want to say our market is 80% is from F&B business.
+
+00:11:47.000 --> 00:12:03.000
+Uh, because we are doing… do a lot in cold chain logistics. So what we do is, uh, what we do now is development. It's a development such as the supply chain management.
+
+00:12:03.000 --> 00:12:04.000
+Mm-hmm.
+
+00:12:04.000 --> 00:12:13.000
+The supply chain management, uh, we do from the warehousing, the logistics, and the software.
+
+00:12:13.000 --> 00:12:14.000
+Mm-hmm.
+
+00:12:14.000 --> 00:12:20.000
+Nah. Uh… okay. Uh, that's what I'm doing it right now, actually, in 2026.
+
+00:12:20.000 --> 00:12:27.000
+Okay, I think I got it. You said you're involved in R&D, so you do research and development, and um…
+
+00:12:27.000 --> 00:12:28.000
+As I understand, you're personally involved in the process of looking for clients, right?
+
+00:12:28.000 --> 00:12:36.000
+Okay. I think I got it. And as I understand, you're personally involved in the process of looking for clients, right?
+
+00:12:36.000 --> 00:12:41.000
+Okay, do you use any tools at your company? So, do you have any systems, like…
+
+00:12:41.000 --> 00:12:42.000
+CRM systems, or you manage that using Excel, WhatsApp, email, what's your tools?
+
+00:12:42.000 --> 00:12:49.000
+Yeah. Okay, do you use any tools in your company? So, do you have, uh, any systems, CRM systems, or you manage that using DAXO, WhatsApp, email? What's your tools?
+
+00:12:49.000 --> 00:13:03.000
+Okay. Uh, actually, our CRM, or our Excel… my company use our own. We use, uh, from the Google, uh, from, yeah, from the Google name AppShip.
+
+00:13:03.000 --> 00:13:04.000
+Mm-hmm.
+
+00:13:04.000 --> 00:13:14.000
+Every shape is connected from the Google sheet and then it go back to became the apps. Yeah, we do, we use that one.
+
+00:13:14.000 --> 00:13:15.000
+Okay, and uh… can you tell me in details of what happens? How does this process look like?
+
+00:13:15.000 --> 00:13:22.000
+Okay, and um… could you tell me in detail, so what happens, how does this process look like from the moment that you got a client?
+
+00:13:22.000 --> 00:13:29.000
+So you… let's say you found a new client for your company, and you bring this client, so what do you do next? Do you… do you
+
+00:13:29.000 --> 00:13:30.000
+pass this client to your operational workers? What… what's… what does the process look like?
+
+00:13:30.000 --> 00:13:45.000
+Let's say you found that you're buying for a company, and you bring this client, so what do you do that? Do you pass this client to your operational workers? What does the process look like?
+
+00:13:45.000 --> 00:13:46.000
+Roderick?
+
+00:13:46.000 --> 00:13:55.000
+Okay. Uh, sorry, let me be clear. Okay. Uh, so you want to… from the company? From the company, until the operation worker is it, right?
+
+00:13:55.000 --> 00:13:57.000
+Yeah, I'd like to… yeah, I would like to know… yeah, I would like to know a little bit more about the process. How… how does the process is organized? So, you… you bring a new client,
+
+00:13:57.000 --> 00:14:04.000
+Yeah, I'm looking… yeah, I'm looking… yeah, I'd like to know a bit more about the process, how… how does the process is organized?
+
+00:14:04.000 --> 00:14:06.000
+what happens after that?
+
+00:14:06.000 --> 00:14:08.000
+So…
+
+00:14:08.000 --> 00:14:09.000
+how your management is communicating with the clients, what tools do you use? Who's in charge of adding this information in the system, etc.
+
+00:14:09.000 --> 00:14:21.000
+That's what that. So how can your management is communicating with the clients, what tools they use, who is in charge of getting this information into the system, etc.
+
+00:14:21.000 --> 00:14:36.000
+Okay, got it. Uh, so, uh, the first step is all, of course, the customer request. Uh, actually, the customer request, uh, first step is they chat with our customer service, uh, using WhatsApp.
+
+00:14:36.000 --> 00:14:37.000
+Mm-hmm.
+
+00:14:37.000 --> 00:14:52.000
+Using WhatsApp? Uh, so after the request has gone, uh, has go into our system, uh, our customer service, uh, put the data, put the data into the AppSheet, so our back office, uh, admin know.
+
+00:14:52.000 --> 00:15:14.000
+Uh, the place, and we made the way view, and all of it. Now, after that, uh, after the pickup request has, uh, has been input into data, uh, the… that I give to our PIC, to our PIC, and it's our driver, our driver, and the driver goes up into the…
+
+00:15:14.000 --> 00:15:28.000
+Mm-hmm.
+
+00:15:28.000 --> 00:15:29.000
+Mm-hmm.
+
+00:15:29.000 --> 00:15:41.000
+Uh, let's see, the recommended time, or we say… The customer expected time na, after we pick up, we go, uh, we go into the system, we go into the system to put down, oh, we already picked up, uh, so we know. Na, after the pickup, uh, they go to the…
+
+00:15:41.000 --> 00:15:48.000
+warehouse again, and they start to sort it. Is it a TILA1 project, or is it a dry one?
+
+00:15:48.000 --> 00:16:13.000
+Now, uh, after in the process, uh, in the, yeah, because, uh, like I said, I use the asset light from our… From our warehouse, we use this third party… third-party logistic. It's our agent, it's our agent truck. We go to, let's say, from Medan to Jakarta.
+
+00:16:13.000 --> 00:16:24.000
+For Medan to Jakarta, and then, uh, to Jakarta, we go to the warehouse again, to the warehouse again, and we sorted, uh, as per, uh, state.
+
+00:16:24.000 --> 00:16:36.000
+And then, after the state, we go again into the system, put it on the delivery car, and then send, yeah, door-to-door service.
+
+00:16:36.000 --> 00:16:41.000
+Okay, so as I understand, you gave me just one example, right?
+
+00:16:41.000 --> 00:16:45.000
+one of the… one example of the routes.
+
+00:16:45.000 --> 00:16:48.000
+One of the possible rows that you, uh…
+
+00:16:48.000 --> 00:16:49.000
+that you work on, or it's always the same process.
+
+00:16:49.000 --> 00:16:57.000
+Okay, so as I understand you, you, uh, you gave me just one example, right? One of the… one example of the routes, one of the possible routes that you, uh… that you work on, or it's always the same process? Yeah, it's always the same process.
+
+00:16:57.000 --> 00:16:58.000
+Um, okay, who's your… who's your client? Could you… could you tell me, who's your typical client?
+
+00:16:58.000 --> 00:17:08.000
+Could you tell me who's your typical client? Okay.
+
+00:17:08.000 --> 00:17:38.000
+Okay. Now, uh, our typical clients, uh, is, like I said, is, uh, 80% is F&B business, F&B business in… like restaurant, national team yeah uh it's restaurant 80% not the other 22 20% is like manufacture retail until importers.
+
+00:17:38.000 --> 00:17:41.000
+Okay, so you have, uh, one big client, is it…
+
+00:17:41.000 --> 00:17:42.000
+So, is it a local chain of restaurants?
+
+00:17:42.000 --> 00:17:44.000
+Okay, so we have, uh, one big client. So, is it a local chain of restaurants?
+
+00:17:44.000 --> 00:17:48.000
+And they order, uh…
+
+00:17:48.000 --> 00:17:49.000
+like, 80% of your shipments is that restaurant, right?
+
+00:17:49.000 --> 00:18:11.000
+They don't put their, uh… Like 80% of humans in that restaurant, right? Uh, yeah. Uh, our… yeah, one of our big… Yeah, I can say the big customer is, uh, I think international chain already, it's, uh, from franchise from Japan. It's called Yoshinoya.
+
+00:18:11.000 --> 00:18:12.000
+Mm-hmm.
+
+00:18:12.000 --> 00:18:15.000
+Okay, what would you use, um…
+
+00:18:15.000 --> 00:18:19.000
+I understand. So, what would you say is the…
+
+00:18:19.000 --> 00:18:20.000
+For you personally, and for your company in general, what is the most difficult
+
+00:18:20.000 --> 00:18:24.000
+So, what would you say is the… and for your company in general, what is the most difficult.
+
+00:18:24.000 --> 00:18:25.000
+part of your work, and if you had a chance today, what would you improve?
+
+00:18:25.000 --> 00:18:34.000
+Um, marketing work, and if you had a chance today, what would you approve?
+
+00:18:34.000 --> 00:18:53.000
+Okay. Okay, so, uh, sorry. But, uh, actually, uh, our… the most difficulty in our company, uh, is that you ask.
+
+00:18:53.000 --> 00:18:59.000
+My question was, uh, what is the most difficult part for you personally?
+
+00:18:59.000 --> 00:19:00.000
+in your company, in your work, and for your company in general.
+
+00:19:00.000 --> 00:19:04.000
+Am I right? My question was, uh, what is the most difficult for you personally in your company and with your work in your company in general?
+
+00:19:04.000 --> 00:19:07.000
+What is the main, like, pain… pain point? Where's the bottleneck? What would you like to improve if you had a chance?
+
+00:19:07.000 --> 00:19:22.000
+What is the main pain point? Okay. Uh, if I want to improve, I want to improve the system of ours, uh, because in Indonesia, typically in Indonesia.
+
+00:19:22.000 --> 00:19:40.000
+Uh, the logistic is always a competitive market. It's a red ocean business. It's always, uh, we say price warp price was so we want to upgrade our system, our system, so it, uh, like, using AI or something.
+
+00:19:40.000 --> 00:19:48.000
+or something, so we can up our value, up our value, so we don't get really into the price competition.
+
+00:19:48.000 --> 00:19:51.000
+That's our main problem.
+
+00:19:51.000 --> 00:20:06.000
+So, uh, you mentioned… you mentioned AI. Would you like to incorporate AI in your current system, or get a new system with AI to increase the…
+
+00:20:06.000 --> 00:20:07.000
+To improve what?
+
+00:20:07.000 --> 00:20:08.000
+AI. Would you like to incorporate AI in your current system or get a new system with AI to increase the…
+
+00:20:08.000 --> 00:20:20.000
+Yeah, using AI to improve our system. Our system and using the system. So it's massive.
+
+00:20:20.000 --> 00:20:27.000
+For now, we use the t-shaped, it's a manual light, right?
+
+00:20:27.000 --> 00:20:32.000
+Oh, you mean, uh, I think I get it. So you, uh, you're saying now you do a lot of things
+
+00:20:32.000 --> 00:20:37.000
+Um, like, calculations, uh, a lot of the processes, um,
+
+00:20:37.000 --> 00:20:38.000
+about the prices, you do… you do the manually.
+
+00:20:38.000 --> 00:20:40.000
+Are you saying now he's a lot of things, um, like calculations, uh, a lot of the processes, about the prices, he did it manually.
+
+00:20:40.000 --> 00:20:43.000
+And you'd like to, uh…
+
+00:20:43.000 --> 00:20:45.000
+get some AI tool.
+
+00:20:45.000 --> 00:20:46.000
+something technological to improve this process, right?
+
+00:20:46.000 --> 00:20:53.000
+If you'd like to use some AI tool? Something technological to improve this process, right? Yeah, it's right.
+
+00:20:53.000 --> 00:20:54.000
+Okay, have you… have you ever tried to… to find a tool like this?
+
+00:20:54.000 --> 00:21:03.000
+Okay, have you… have you ever tried to… to find a tool like this?
+
+00:21:03.000 --> 00:21:06.000
+Yeah, yeah, yeah, I mean, I mean, is it, is it… you… you…
+
+00:21:06.000 --> 00:21:07.000
+Oh, you found it?
+
+00:21:07.000 --> 00:21:09.000
+Finally, yeah, uh, actually, I already find a tool.
+
+00:21:09.000 --> 00:21:14.000
+No, uh, I haven't found it, but I still searched for it.
+
+00:21:14.000 --> 00:21:16.000
+Oh, you're still in the process, you're looking for?
+
+00:21:16.000 --> 00:21:23.000
+Uh, yeah.
+
+00:21:23.000 --> 00:21:25.000
+Okay, um…
+
+00:21:25.000 --> 00:21:33.000
+Could you tell me, let's say, uh, if you… if you had found this instrument today, uh, what would you say an average
+
+00:21:33.000 --> 00:21:34.000
+Could you evaluate a budget for this purchase?
+
+00:21:34.000 --> 00:21:39.000
+Okay, um… If you have found this instrument today, what would you say an average budget for this purchase?
+
+00:21:39.000 --> 00:21:46.000
+If I suggested you, uh, let's say, just hypothetically, that we had this tool,
+
+00:21:46.000 --> 00:21:50.000
+Do you think… what would be the good, um…
+
+00:21:50.000 --> 00:21:54.000
+You think your company is already have a budget for
+
+00:21:54.000 --> 00:21:55.000
+such a tool.
+
+00:21:55.000 --> 00:22:00.000
+If I suggest that you would say, just hypothetically, that we have this… Do you think… what would be the good, um… Your company already has a budget for such a tool.
+
+00:22:00.000 --> 00:22:19.000
+Okay. Uh, okay. Now, uh, for a tool, actually, I don't really… I still don't know how much it costs, of course, but if I had to find the… Yeah.
+
+00:22:19.000 --> 00:22:21.000
+So, for you, what would you… okay, let's do this. For you, what would you say would be a good price?
+
+00:22:21.000 --> 00:22:27.000
+So, for you, what would you… okay, let's listen to this. For you, what would you say would be a good price?
+
+00:22:27.000 --> 00:22:31.000
+Okay.
+
+00:22:31.000 --> 00:22:32.000
+I mean, having in mind, um…
+
+00:22:32.000 --> 00:22:34.000
+Oh, okay, sorry, uh, you asked for the good price.
+
+00:22:34.000 --> 00:22:36.000
+the size of your company, you know, yeah, yeah, yeah.
+
+00:22:36.000 --> 00:23:00.000
+Okay. Uh, maybe… just maybe. Uh, around last time, I found an app, not really good. It's around a year, a year is about… Uh… Let me convert it into dollar.
+
+00:23:00.000 --> 00:23:08.000
+Okay. It's around…
+
+00:23:08.000 --> 00:23:19.000
+Okay, it's around 1000… $1,000. Uh, for a year.
+
+00:23:19.000 --> 00:23:21.000
+$1,000 a year, okay.
+
+00:23:21.000 --> 00:23:23.000
+Okay, I understand that.
+
+00:23:23.000 --> 00:23:31.000
+Um… may I ask you, who is in charge in your company of, um…
+
+00:23:31.000 --> 00:23:32.000
+So, do you, um… do you make this decision about
+
+00:23:32.000 --> 00:23:38.000
+Okay. Okay, I just have that. Um… may I ask you, who is charging a combination of, um… So, do you, um, do you make this decision about…
+
+00:23:38.000 --> 00:23:40.000
+about purchasing a new tool or anything else, do you make this decision? Who else?
+
+00:23:40.000 --> 00:23:55.000
+purchasing a new tool or anything else, do you make this decision? Who else? Okay, actually for the decision to make the tool, it's on me, but, uh, actually, we made… sometimes we made a vote.
+
+00:23:55.000 --> 00:24:09.000
+If the cost is more than, yeah, let's say, $1,000, of course, we, from our board of director, we use the 14. But the decision is still mine.
+
+00:24:09.000 --> 00:24:12.000
+Okay.
+
+00:24:12.000 --> 00:24:15.000
+Um… interesting, uh…
+
+00:24:15.000 --> 00:24:16.000
+I totally forgot to ask you… I asked you about the size of your company, but I didn't ask you about the amount of shipments that you process.
+
+00:24:16.000 --> 00:24:23.000
+Interesting. I asked you about the size of your company, but I didn't ask you about the amount of shipments that you process.
+
+00:24:23.000 --> 00:24:29.000
+Um, monthly…
+
+00:24:29.000 --> 00:24:30.000
+like an average, roughly. How many shipments do you have simultaneously?
+
+00:24:30.000 --> 00:24:33.000
+Um, monthly… Okay. I can never do, roughly.
+
+00:24:33.000 --> 00:24:43.000
+Okay. Uh, for the seat… uh, for the seat, ma'am, you mean the… you mean the way bill, is it right?
+
+00:24:43.000 --> 00:24:44.000
+How many, how many orders do you process, like, simultaneously? How many, uh…
+
+00:24:44.000 --> 00:25:01.000
+Okay, uh, if you, if you mean the way bill, or the… simultaneously, how many, uh… Okay, uh, for, uh, month, maybe around 500.
+
+00:25:01.000 --> 00:25:02.000
+500 orders per month.
+
+00:25:02.000 --> 00:25:10.000
+Yeah, 500 orders per month.
+
+00:25:10.000 --> 00:25:13.000
+Oh, it's a lot. And, um, as I understand,
+
+00:25:13.000 --> 00:25:14.000
+How long does it take for one order to complete?
+
+00:25:14.000 --> 00:25:30.000
+Does that understand? How long does it take for one window to complete? Okay, to complete because we use tracking and afraid, uh, we do one… one thing around 4 until 5 days.
+
+00:25:30.000 --> 00:25:31.000
+Quite, uh…
+
+00:25:31.000 --> 00:25:48.000
+Okay. To end, in a phrase. Okay. For one order, uh, let's say from Medan to Jakarta, or Jakarta to Medan, it's around 4 until 5 days. But in a one car, in one trucking.
+
+00:25:48.000 --> 00:25:57.000
+Uh, maybe it can, uh… yeah, I can say about 20 until 30.
+
+00:25:57.000 --> 00:26:03.000
+Uh, order, 30 orders in one truck.
+
+00:26:03.000 --> 00:26:15.000
+So, in average, we done the, uh, average per order, we have done it in 4 until 5 days.
+
+00:26:15.000 --> 00:26:16.000
+Okay, I'm sorry, guys, I think I got frozen for a second.
+
+00:26:16.000 --> 00:26:20.000
+I'm sorry, guys, I think I got frozen for a second.
+
+00:26:20.000 --> 00:26:21.000
+So you said from, uh… I'm so sorry. Could we get back a little bit? Could we step back? And could you repeat it about the amount of shipments? And you said 500 shipments per month, and the average takes about like 3-5 days, right?
+
+00:26:21.000 --> 00:26:39.000
+So you said from, uh… sorry, could we get back a little bit? Could we step back and… could you repeat it about the amount of shipments, uh, and is a 500 shipments per month? An average takes about, like, 3-5 days, right?
+
+00:26:39.000 --> 00:26:40.000
+Okay, so you mentioned, uh, you mentioned the AI system for so.
+
+00:26:40.000 --> 00:26:46.000
+Yeah, it's right. So you mentioned the AI system.
+
+00:26:46.000 --> 00:26:47.000
+you like to get some AI tool on board to help you work with the calculations together.
+
+00:26:47.000 --> 00:26:53.000
+You'd like to get some AI tool, but more to help you, or it's more like the calculations together.
+
+00:26:53.000 --> 00:26:54.000
+to get a better price. That's what you said, right?
+
+00:26:54.000 --> 00:26:58.000
+That's what you said, right? Yes. And also, probably, let me guess, it's also about the speed of your response, right? Because it's also competitive.
+
+00:26:58.000 --> 00:27:09.000
+And also, probably, let me guess, it's also about the speed of your response, right? Because it's also competitive, so your business depends on how fast you answer to your clients.
+
+00:27:09.000 --> 00:27:10.000
+how fast you're able to maintain the requests, right?
+
+00:27:10.000 --> 00:27:17.000
+Your business depends on how fast you answer to your clients. I'll ask you, uh, you're able to maintain the requests, right? Yeah, of course. Do you know how many companies, uh, in your field already using.
+
+00:27:17.000 --> 00:27:21.000
+Do you know any companies in your field that are already using? So what would you say in Indonesia, in the nearest areas? Is it a lot of companies? Maybe you know certain companies that already use some tools.
+
+00:27:21.000 --> 00:27:31.000
+So what would you see in Indonesia in the newest areas? Is there a lot of companies maybe you know, or certain companies that maybe use some tools?
+
+00:27:31.000 --> 00:27:32.000
+tools that you mentioned, like using AI and.
+
+00:27:32.000 --> 00:27:50.000
+Okay. Also, you mentioned, like, using ADPR. Okay, uh, for an apple-to-apple company, uh, let's say a trucking company and… or shipment, uh, what, from I know, from what I know, in Indonesia, it still don't have any…
+
+00:27:50.000 --> 00:27:59.000
+companies using… using an AI. Using an AI in their system.
+
+00:27:59.000 --> 00:28:00.000
+Okay, so you would say that would be a huge advantage for your company if you could find.
+
+00:28:00.000 --> 00:28:06.000
+Okay, so, uh, you would say that would be a huge advantage with your company if you could find.
+
+00:28:06.000 --> 00:28:07.000
+such a tool, right?
+
+00:28:07.000 --> 00:28:12.000
+Yeah. Yes, of course.
+
+00:28:12.000 --> 00:28:13.000
+And, um… Okay, let me… Give me just a second.
+
+00:28:13.000 --> 00:28:24.000
+And, um… Um, okay, let me… Give me just a second. I'm thinking…
+
+00:28:24.000 --> 00:28:25.000
+Besides the price. So what would you say? And of course, the money is important. What would you say?
+
+00:28:25.000 --> 00:28:39.000
+Besides the price, so what would you say, and of course, why do you support them, would you say, um, be a good solution for you, uh, besides the, um.
+
+00:28:39.000 --> 00:28:40.000
+the speed, right? I assume first the most important criteria choosing the AI solution. The second one.
+
+00:28:40.000 --> 00:28:49.000
+Be a good solution for you. Besides the… increasing the speed right? That's your 1st and the the most important criteria choosing the AI solution. The second one again, the speed and the faster calculations. What else?
+
+00:28:49.000 --> 00:28:53.000
+Again, the speed and the best calculations. What else?
+
+00:28:53.000 --> 00:28:54.000
+What else would you like to have on board? What would improve your business processes significantly?
+
+00:28:54.000 --> 00:29:00.000
+What else would you like to have on board? Improve your business processes significantly?
+
+00:29:00.000 --> 00:29:01.000
+It's not necessary about the AI, just just in general. What? What else would you like to improve?
+
+00:29:01.000 --> 00:29:12.000
+It's not necessarily about the AI, just in general, what, what else would you like to improve? Okay. Uh, it's our warehouse system.
+
+00:29:12.000 --> 00:29:13.000
+warehouse system.
+
+00:29:13.000 --> 00:29:26.000
+Oh, we're Whole Foods? Yeah, it's, uh, a warehouse system. Uh, in general, in general, we do a… I think, yeah, we stuck in, uh, unloading and loading process.
+
+00:29:26.000 --> 00:29:34.000
+Uh, it takes for a long time.
+
+00:29:34.000 --> 00:29:35.000
+And what what do you think would improve this?
+
+00:29:35.000 --> 00:29:36.000
+What do you think would improve this?
+
+00:29:36.000 --> 00:29:39.000
+Is it like human factor? It doesn't depend on people, or uh…
+
+00:29:39.000 --> 00:30:01.000
+Nah, uh… I think, uh, yeah, for this… for my company, I think it's a human factor, but I think I have found from the Amazon, I think, they're already using the machine or the robot AI.
+
+00:30:01.000 --> 00:30:02.000
+Do you think? Is it is it like realistic?
+
+00:30:02.000 --> 00:30:06.000
+Is it, um, is it like we always say?
+
+00:30:06.000 --> 00:30:07.000
+to get more… to get more machines and robotics and automation and get it connected to AI tool, or it's more like the dream of yours.
+
+00:30:07.000 --> 00:30:18.000
+robotics and automation and get it connected to AI tool. It's more like a dream of yours.
+
+00:30:18.000 --> 00:30:38.000
+Okay. Uh… Actually, I still… I still learning about the machine and the robotic and the AI, uh, because I researched from a company, like, in China, I think, yeah, actually in China, they already use.
+
+00:30:38.000 --> 00:30:44.000
+An AI robot and something all about that in a logistic.
+
+00:30:44.000 --> 00:31:00.000
+And in China, what I know is, uh, they can do in one shipment only step by state, if I bought until 5 days. In China, they can only done it.
+
+00:31:00.000 --> 00:31:12.000
+As for hours, like, 6 hours, items can deliver. It's not, like, in our company or in Indonesia.
+
+00:31:12.000 --> 00:31:23.000
+Okay. So you feel like automation and the machineries and robotics. It's absolutely mandatory in the 21st century.
+
+00:31:23.000 --> 00:31:24.000
+that would increase significantly the quality of your work.
+
+00:31:24.000 --> 00:31:30.000
+Okay. It's absolutely mandatory in the 21st century. That would increase significantly the quality of your work.
+
+00:31:30.000 --> 00:31:31.000
+Especially at the warehouse. Yeah, of course.
+
+00:31:31.000 --> 00:31:35.000
+Especially the warehouse.
+
+00:31:35.000 --> 00:31:36.000
+Okay. And, as I understand, you you actively currently looking. You're studying this topic, and you're looking for the possible solutions, right?
+
+00:31:36.000 --> 00:31:46.000
+And as I understand, you have some leads currently. You're starting to stop it, and you're looking for the possible solutions, right?
+
+00:31:46.000 --> 00:31:51.000
+Yeah, of course. I'm still looking for the possible solution that can match with my resources.
+
+00:31:51.000 --> 00:31:59.000
+Okay.
+
+00:31:59.000 --> 00:32:00.000
+Could you talk a little bit about your, uh.
+
+00:32:00.000 --> 00:32:06.000
+I understand. Uh, I think I've asked enough questions about this topic about tools and AI and machines. Can we talk a little bit about your clients? You already said that 80% of your of your work is a restaurant chain, right?
+
+00:32:06.000 --> 00:32:17.000
+You really said that 80% of your work is restaurant chain, right? Yeah, it's a restaurant chain.
+
+00:32:17.000 --> 00:32:24.000
+So what would you say from from your point when you… what is the what is the metric for you?
+
+00:32:24.000 --> 00:32:25.000
+of, um, your company is doing a good work for your client.
+
+00:32:25.000 --> 00:32:29.000
+What is the metric for you? Um, your company is doing good work for your client.
+
+00:32:29.000 --> 00:32:36.000
+So.
+
+00:32:36.000 --> 00:32:37.000
+So what I'm trying to ask is, uh… What your clients, they appreciate the most in your work? Is it a speed? Is it the price, a good price? I don't know.
+
+00:32:37.000 --> 00:32:50.000
+So what I'm trying to ask is, uh… What do you find the most in your marketplace? Is it… Right.
+
+00:32:50.000 --> 00:33:10.000
+Okay. Uh… For me. For me, the main metric, uh, for… yeah, especially for me, the main metric of the client satisfaction, uh, it's like the on-time delivery and reliability.
+
+00:33:10.000 --> 00:33:24.000
+So, uh, if our clients receive their shipment on time, with a good communication and minimal issue, it means we are doing a good job, I think.
+
+00:33:24.000 --> 00:33:25.000
+Okay.
+
+00:33:25.000 --> 00:33:31.000
+Yeah, because in our clients, we focus on long-term partnership and repeat order from our client.
+
+00:33:31.000 --> 00:33:32.000
+Yeah, that's… it's, uh, my indicator and my main metric.
+
+00:33:32.000 --> 00:33:37.000
+Mm-hmm.
+
+00:33:37.000 --> 00:33:38.000
+So you're trying to build a long-term relation. long-term relationship with your clients. And okay, I get it.
+
+00:33:38.000 --> 00:33:46.000
+You're trying to build a long-term relationship. Yeah. Okay, I get it.
+
+00:33:46.000 --> 00:33:47.000
+And in the process, let's say you're working on an order for your client.
+
+00:33:47.000 --> 00:33:54.000
+And, um, independent classes, let's say you… I don't a few times.
+
+00:33:54.000 --> 00:33:55.000
+And in the process, uh, do they… do they ask about the status?
+
+00:33:55.000 --> 00:34:01.000
+in the process. Sometimes, how often? How do you communicate with the client? What do you do?
+
+00:34:01.000 --> 00:34:10.000
+This is sometimes how often, if at all. How do you communicate with your client, or just… or you do that only in the beginning and at the end of the process. At the moment, you get the order, and when you complete it, or inside the process, while delivering, do you… do you communicate with your clients?
+
+00:34:10.000 --> 00:34:19.000
+At the end of the process. At the moment you get the order, and when you complete it, or inside the process while delivering, you communicate with your clients?
+
+00:34:19.000 --> 00:34:20.000
+I don't know, sending them emails where the statuses, messages, talking over the phone with the, with the managers.
+
+00:34:20.000 --> 00:34:28.000
+I don't know, sending them emails with statuses and messages, logging over default with the managers.
+
+00:34:28.000 --> 00:34:36.000
+Okay. Uh… Let me check again for you. Okay.
+
+00:34:36.000 --> 00:35:01.000
+Uh, okay. Uh, actually, I communicate to my clients, uh, it's… At the beginning, at the beginning and the process, uh, it's always in my, yeah, in my company, it's always a three-step, three-step communication with a client. It's the first before the pickup.
+
+00:35:01.000 --> 00:35:19.000
+And then the second thing, the second is when our package is stop working, it's not delivered, and then the last one, it goes into the destination. Yeah, it's only the third… only 3 times.
+
+00:35:19.000 --> 00:35:20.000
+Okay, so you informed them 3 times during the during the process. And how you do that? Do you do it manually?
+
+00:35:20.000 --> 00:35:27.000
+Okay, so you informed them 3 times during the process, and how do you do that?
+
+00:35:27.000 --> 00:35:38.000
+Okay, yeah, I do it manually, using a chap from WhatsApp 2.
+
+00:35:38.000 --> 00:35:39.000
+Okay. That makes sense, because… It's it's 80% of time is the same client and you probably know them personally, and you're in a good relationship, right?
+
+00:35:39.000 --> 00:35:53.000
+Okay. That makes sense, because 80% of the time, it's the same client, and you probably know it personally in the ideal relationship, right?
+
+00:35:53.000 --> 00:35:59.000
+Okay, now, if you don't don't mind, let's talk a little bit about.
+
+00:35:59.000 --> 00:36:11.000
+about the metrics that related to your business, to the finance, and what for you, what is the… what are the metrics that you track, uh, daily, weekly, monthly?
+
+00:36:11.000 --> 00:36:12.000
+How do you understand that your business is working well?
+
+00:36:12.000 --> 00:36:15.000
+Yes. About the metrics that are related to your business. Finance, and what… daily, weekly, monthly? How do you understand that your business is working well?
+
+00:36:15.000 --> 00:36:22.000
+Okay. Okay.
+
+00:36:22.000 --> 00:36:38.000
+Uh, the first, uh, in a daily, yeah, I talk about the daily, weekly, and the monthly. I know my company is doing well the first is the SLA, the service level agreement.
+
+00:36:38.000 --> 00:36:55.000
+Uh, on-time delivery, uh, how many leads, uh, and how many on time? We do, uh, in weekly, uh, yeah, every week, every week we review, we must achieve around, uh, 95% on-time delivery.
+
+00:36:55.000 --> 00:37:22.000
+It's the first thing. And then the second thing, uh, and the second thing… We check, uh, our customer to from the marketing side to this customer, uh, we have all… do we always have the new customer? New customer in every week, and then do we, uh, do the customer always do the repeat order or not?
+
+00:37:22.000 --> 00:37:23.000
+Okay.
+
+00:37:23.000 --> 00:37:47.000
+How many participants? And then, uh, the third is the invoice maker. Invoice maker for the finance team, KPI. When the… Goods has delivered. Uh, our KPI is around 6 hours after the goods has delivered, then it must have the payment from the client. Uh, so, yeah, it's, uh, it's the KPI tools.
+
+00:37:47.000 --> 00:37:55.000
+Uh, to make the… to create the invoice, because our invoice is also manual.
+
+00:37:55.000 --> 00:37:56.000
+Mm-hmm.
+
+00:37:56.000 --> 00:38:08.000
+Uh, it's also manual. We, yeah, edit from Canva or GSIP like that. Uh, the last is all, of course, uh, our financial report, financial report, uh, yeah.
+
+00:38:08.000 --> 00:38:19.000
+Our cost fee as our, uh, profit, is it get profit or loss, yeah. But it's monthly.
+
+00:38:19.000 --> 00:38:30.000
+Okay. So you you involved in Rnz. You work with the clients. You do a lot of things in your company. What would you say?
+
+00:38:30.000 --> 00:38:32.000
+Uh, what process takes the most of your time?
+
+00:38:32.000 --> 00:38:41.000
+The process takes the most significant time. Okay.
+
+00:38:41.000 --> 00:38:59.000
+Okay, what process takes the most? Uh, actually, our most loosest time, it's in a finance team, yeah, I think, uh, it's a finance team and the tax team.
+
+00:38:59.000 --> 00:39:00.000
+The finance team, and the second one, sorry, which one was the second one?
+
+00:39:00.000 --> 00:39:06.000
+The tax, uh, tax.
+
+00:39:06.000 --> 00:39:13.000
+So, working with taxes.
+
+00:39:13.000 --> 00:39:18.000
+But isn't it the same team that work with finances and taxes?
+
+00:39:18.000 --> 00:39:19.000
+Yeah.
+
+00:39:19.000 --> 00:39:37.000
+Yeah, Texas. Uh, no, it's not the same thing, because the finance is, uh, through the AR and the AP process, but the taxes has, uh, has… its own team, because in Indonesia, I think the government taxes is more complicated.
+
+00:39:37.000 --> 00:39:38.000
+Oh, I was going to ask you, is it complicated in Indonesia? You need a separate person?
+
+00:39:38.000 --> 00:39:45.000
+I was going to ask you, is it complicated? Yeah.
+
+00:39:45.000 --> 00:39:59.000
+Uh, yeah, uh, it's a complicated Indonesia. I think many, uh, many companies in Indonesia, they always separate from the finance and the tax one.
+
+00:39:59.000 --> 00:40:00.000
+Okay, so do you think? They spent a lot of time because of the process itself, or because they struggle.
+
+00:40:00.000 --> 00:40:13.000
+Okay, so do you you think those teams, do they spend, um… Do they spend a lot of time because of the process itself, or because they struggling and they cannot get data from your CRM system, get data from your operational team, from the management, where is the narrow place?
+
+00:40:13.000 --> 00:40:26.000
+You cannot get data from your CRM system, uh… Where is the… where is the third place?
+
+00:40:26.000 --> 00:40:46.000
+Okay. Uh, okay, let's say about the finance team. Uh, it's struggling in a finance thing for the… AR for the AR, or for the… make the invoice, because our… I will invoice made from the web.
+
+00:40:46.000 --> 00:40:58.000
+Uh, so, yeah, uh… Yeah, from the weight, and then the warehouse thing, when the warehousing updates the weight, it's not in the system.
+
+00:40:58.000 --> 00:41:01.000
+Uh, so the violence team cannot make an invoice.
+
+00:41:01.000 --> 00:41:10.000
+Yeah, it's always the… that problem. About the communication problem, and much more.
+
+00:41:10.000 --> 00:41:11.000
+Okay, thank you. So you're saying they depend on the people, and they have to wait when the warehouse workers they they complete some manual processes before the finance team could see the documents, invoices, etc.
+
+00:41:11.000 --> 00:41:32.000
+Okay. They have to wait for the warehouse workers, they complete some kind of processes before the finance team can see the documents, invoices, etc. Yeah.
+
+00:41:32.000 --> 00:41:33.000
+Okay. Um…
+
+00:41:33.000 --> 00:41:38.000
+It's… it's that problem. Okay. Um…
+
+00:41:38.000 --> 00:41:44.000
+I don't know, do you… do we guys have any… any more questions?
+
+00:41:44.000 --> 00:41:49.000
+No, I have not.
+
+00:41:49.000 --> 00:41:51.000
+Roderick, I think my last question would be like just a general, maybe you want to share something else. Maybe I forgot to ask something. You think that would be relative?
+
+00:41:51.000 --> 00:42:00.000
+Maybe you want to show something else, maybe I forgot to ask something you think that would be relative?
+
+00:42:00.000 --> 00:42:01.000
+Maybe you can share something else about your business, about your, um, I don't know, vision. How would the ideal.
+
+00:42:01.000 --> 00:42:08.000
+Maybe share something else about your business, about your, uh, I don't know, vision, how would the ideal automation process look like?
+
+00:42:08.000 --> 00:42:12.000
+Um, automation process look like?
+
+00:42:12.000 --> 00:42:29.000
+Okay. Uh, my ideal… okay, maybe, maybe I can, uh, say at least my… actually, my vision, my vision is we want to make an ecosystem. We want to make an ecosystem into the Airbnb business.
+
+00:42:29.000 --> 00:42:59.000
+Uh, so we just… we not just only a logistic company, but we want to become a supply chain company. Now, to do that, we want to… We want to get… Sorry, uh… Why we want to upgrade our warehouse system… warehouse system using an AI, or automation, uh, because we want to do the fulfillment, actually, in Indonesia, not really many logistic companies do the vol…
+
+00:43:04.000 --> 00:43:25.000
+Fulfillment in the warehouse. Uh, so we won't do the warehouse, so the, uh, client can put their stocks in our… uh, stocks in our warehouse, and we do… we do the fulfillment piece. Yeah, that's, uh, what we want to improve to our company.
+
+00:43:25.000 --> 00:43:41.000
+That's why we want, uh… yeah, the warehouse system.
+
+00:43:41.000 --> 00:43:42.000
+I think that's it. If you guys have no more questions, I think we can.
+
+00:43:42.000 --> 00:43:46.000
+Okay. Well, I think… I think I get the entire picture, and um… I think that's it. If you guys have no more questions, I think we can… We can finish that, right?
+
+00:43:46.000 --> 00:43:47.000
+Yes. Thank you so much, Rodri.
+
+00:43:47.000 --> 00:43:48.000
+I can finish that one. Yes.
+
+00:43:48.000 --> 00:43:50.000
+Thank you so much. Okay, thank you so much.
+
+00:43:50.000 --> 00:43:59.000
+Thank you, Roderick. After this meeting, when we finish, I'll send you an email with the details about your reward, and uh… We discuss it on Linkedin. Okay?
+
+00:43:59.000 --> 00:44:03.000
+We discuss it on Wednesday. Okay, thank you. Thank you. Thank you so much. Thank you so much. Bye-bye.
+
+00:44:03.000 --> 00:44:18.000
+Thank you so much again.
+
+

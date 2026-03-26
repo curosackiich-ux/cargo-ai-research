@@ -1,0 +1,292 @@
+10.02.26_First discovery call_FARASOOBAR INT’L FORWARDER & TRANSPORT CO. (mr. Farzad Safarzadi)
+2026-02-10 10:32:53
+00:00:06 Виталий Калькопф
+Hello. Hello.
+00:00:07 Mr. Farzad
+Hello, hello, good morning. Good morning. Good morning to you. Nice to meet you all.
+00:00:16 Ольга из ACEX
+Nice to meet you too. I would like to introduce our partners, Kango Integrators, as I said before, this is like a platform for A 6 Alliance members and eTOP. Helps you to communicate with agents is like a data storage, also in this like a CRM system. So, they would like to tell you about this platform and ask you some questions to develop it for straightforwardness, like you. So your opinion in this case is very helpful for them, and I hope it would be interesting for you too.
+00:01:00 Ольга из ACEX
+Like improve your uh business in this case, like using some integrators uh and communication systems. Thank you so much. Soum I would like to introduce you Vitaly, he is like a sale of thisum project.
+00:01:24 Виталий Калькопф
+Thank you Olga, thank you. Nice to meet you. Uh, let me introduce myself and my team. Uh, my name is Vitaly. Thank you so much. My name is Vitaly and I am a CEO, and the co-founder is in our project. Uh, Today, uh, there are my team. Uh Irina is a customer success manager. Anna is our chief product officer. Um Hello Anna has experience.
+00:01:56 Виталий Калькопф
+Experience in logistics, and Anton is our lead of business development team. And today we are going to ask you several questions about your business, about your main goal in your business in logistics. And maybe we will.
+00:02:28 Виталий Калькопф
+Connect your request or your problem now with our platform. Let’s start, Anton.
+00:02:42 Антон Юдин
+Yes, yes. First of all, let me ask you a trivial question: How should I call you, sir? You prefer Mr. Safarzadeh? Do I pronounce it correctly? Safarzadeh. Safarzadeh.
+00:02:57 Антон Юдин
+Safarzadi, yes,
+00:02:58 Mr. Farzad
+You can call me Farzad.
+00:03:00 Антон Юдин
+Farzad, thank you so much. You can call me Anton. Nice to meet you again. I really appreciate your time. I know that we live in a busy world where time is priceless, So I really appreciate it. If you don’t mind, our goal today is to besides introduction, besides meeting each other to get some information from your company and introduce you our product, and hopefully we’ll find a.
+00:03:26 Антон Юдин
+Uh, we’ll as Vitaly said before, we’ll find a common way to go further. Um, let me if you don’t mind my without losing any time. My first question would be um could you briefly tell us about your company and do a little introduction? If you um I have research little research. We could do it this way. I tell you what I could found on the internet and then you agree, or if you want to add something. Without losing, That’s we could you know save some time and you you could save some efforts if you don’t mind. Your company established two thousand four around this time, so you’ve been there over twenty years. If I am not mistaking, your head office is located in Tehran, right? And you provide all kinds of transportation services like DDP, DDU, land rail shipping air.
+00:04:24 Антон Юдин
+Councils, et cetera, As well as the transit shipments to CIS (, the former Soviet, Union, republics ) and Afghanistan and Iraq. All of this information correct, right? Yes, correct. Okay would you like to would you like to add something? What is crucial for your company? How would you characterize your activity on the market maybe, Something else that I missed.
+00:04:55 Mr. Farzad
+Yes, well, basically a freight forwarder, A project freight forwarder and also an NVOCC handling the empty containers or associated containers, and also the DG advisor and DG handling agent and also agent for handling perishable goods. These are the specific branches for the freight, Forwarders that we are handling, and sometimes it is interesting depending on the demand on the market. We provide and magnetize or indicate the most important points that the partners need to be supported. But as a freight forwarder, we are handling the services that you had indicated.
+00:05:50 Антон Юдин
+Okay, I understand. What was unclear to me is the size of your company. If I am not mistaken, it’s in between eleven and fifty people, which is pretty big. Don’t you mind to. Yes,
+00:06:06 Mr. Farzad
+It is a small company. Yes, not big.
+00:06:10 Антон Юдин
+Okay, and can you tell us how many people work on. International shipments and how many people involved in the process of taking orders and taking shipments, putting them in the system. Maybe you can tell us a couple words about the process, how the process of getting shipments organized at your company. How do you get information from your partners, from your agents, from your clients? It’s important for us to understand. Maybe you already use some ERP system, some software something like that.
+00:06:49 Mr. Farzad
+No, We are not using any specific software since you know, the situation in Iran is completely different with other parts of the world. Since we have timely, We may have some internet problem, and also, there’s some applications may not work every time. Maybe the rules change since in Iran for registering import transit or export.
+00:07:19 Mr. Farzad
+Shipments, we should register the information in several platforms.
+00:07:27 Антон Юдин
+I understand that.
+00:07:28 Mr. Farzad
+And this is due to security reason only, in order to hesitate from hackers attack. And. So the organization are obliged to make it part by part. And so all this information will be connected to the main server.
+00:07:49 Антон Юдин
+Okay, I think I understand that. And I also think that your situation in Iran recently pretty relative to situation in Russia. And the fact that we somehow have this meeting right now with you tells us about your the internet situation is not that bad, right? So internet works with some problems, but we can get connected somehow.
+00:08:14 Mr. Farzad
+Yes, yes. During past two weeks we had.
+00:08:20 Mr. Farzad
+Internet connection for about one week, and you know what happened when you are working in freight forwarding and logistics. When you do not have internet and you cannot reach email, you cannot reach your reports and connections.
+00:08:37 Антон Юдин
+That’s awful. Yeah, it sounds it sounds terrible. I am so sorry.
+00:08:43 Mr. Farzad
+We are facing several challenges, and as per challenges, we decide how to, How to arrange it and how to support our partners and our clients, hesitating any specific issue.
+00:08:59 Антон Юдин
+Okay, I get it. You kind of predicted my next question. I am sorry, if it’s i don’t want to I don’t want to convert our meeting into a survey and ask you questions one after another. If you only only if you don’t mind. So let me let me understand you briefly what we’re trying to achieve during this meeting. So we’re trying to. Learn about your company as much as possible, and you’re really helpful. So, uh, when we have usually that’s how it goes. When we have a second meeting, We’ll really prepare for the demonstration, and we can show you not the entire functionality of the system, Only those functions that you need and you would like to see uh integrated in your company if it makes sense. That’s why today I’m being a little bit annoying.
+00:09:47 Антон Юдин
+I beg me pardon, and I would like to proceed because I have a couple more questions. Then we briefly tell you what the cargo integrator is, what we provide to our customers to our clients, and then if you have any questions, we would be glad to ask your questions. Mind you, if I ask another one. Yes please. Sure. As I understand from what you said, you uh, You have a struggle with the internet, so how is the shipment management is organized? It’s all manual work, or you keep the information where do you keep your data? It’s like Excel tables, something else. Where do you store your data mainly?
+00:10:36 Mr. Farzad
+Data mainly, we are recording since we are not using any specific software platform for freight forwarding. For data processing and database, we are using the Excel.
+00:10:50 Антон Юдин
+Okay. Okay, now, as I promised you, that was my last question. If you don’t mind, I’d like to ask way more questions. But again, I don’t want to flip this meeting into so.
+00:11:06 Mr. Farzad
+I’m open to your questions. Really? Yeah, yeah. I am here to reply your questions. okay?
+00:11:11 Антон Юдин
+All right. Thank you sir You’re so kind Um. And again, I think I can predict some of the answers because you already mentioned that your main problem is communication between the participants, right? Of the process agents and the other companies. Do you experience these problems inside the company too, or only how do you communicate inside your company? You have emails, different messengers.
+00:11:46 Антон Юдин
+What kind of what kind of right now.
+00:11:48 Mr. Farzad
+I I Anton, I couldn’t follow you since the communication interrupted. Would you please repeat again? Pardon me.
+00:11:59 Антон Юдин
+Absolutely no, no problem. Is it Is it still going on? Or can you can you hear me clear.
+00:12:07 Mr. Farzad
+Yes? Yes, it’s okay.
+00:12:09 Антон Юдин
+It was it was not. It was not a question. It was more like a detail to the previous question. So, Do you experience at your company a problem in the communication only outside of your company or inside too? How do you communicate inside your company? What kind of tools you use? Email, different messengers. How does the process look like inside your company?
+00:12:36 Mr. Farzad
+We are using all possible messengers and media. That could be available from SMS, from WhatsApp, Telegram, and also Bo Team and WeChat. And even using landline connection. And also if there be no possibilities, we will use the person to communicate. Okay. Maybe it seems very strange for you, but when.
+00:13:11 Mr. Farzad
+For last shipment that we have during this period, this was a very sensitive shipment for Tajikistan. We couldn’t reach neither shipper nor consignee, and we were obliged to communicate by telephone and fax.
+00:13:27 Антон Юдин
+I understand that you had to use a landline. Yes,
+00:13:32 Mr. Farzad
+In order to express the update information to the clients. But thanks God it goes well and they were happy with it.
+00:13:42 Антон Юдин
+I understand that. So, I hope that internet will be working in Iran because without it, I don’t know how we how we’ll be communicating and how you potentially could use our system because Cargo Integrator is all - in- one cloud platform. And I was going to say that it doesn’t require any installation processes, but you need an internet connection. If you have an internet connection, basically all you need to start using our. Product, So we offer Cargo Integrator brings all the few main main functionalities under the one roof. So it’s management, documentation, communication, and also we have an API. But I. Think in your case, it doesn’t make a lot of sense because usually it’s for the companies that use many services to get it connected to Cargo Integrator. But from what I heard first three.
+00:14:41 Антон Юдин
+Such as communication, orders management and uh uh management documentation and communication. Those functions would would fit pretty good to your company. And, what I would like to do is to understand who is um in charge in your company of uh who has a hands on experience in, you know, putting data when you what I’m trying to say when you have a new client, when you have a new shipment. Who is on the first line of getting this order and who is, you know, transferring this information from a real world to a database?
+00:15:21 Mr. Farzad
+Yes, first of all, the inquiries reach to our sales team. The head is Mr. Suruj and Miss Marina. Marina is controlling all this information and pass it through the other, Stuff that should work on him sometimes he himself will handle it.
+00:15:46 Антон Юдин
+Okay, I understand that. Thank you so much. I think I ask enough questions and I understand the picture, the whole picture of your company, what we have. So, What I would suggest is to arrange another meeting with the people that you mentioned. And we could.
+00:16:11 Антон Юдин
+Demonstrate only the functions of the system that we discussed today, and based on what you told us, So we can get prepared and show you only those functions of the Cargantegrator that required. Do you think it would be possible? Excuse.
+00:16:37 Mr. Farzad
+Me. First of all, I wish to know about the, Platform that you are thinking about, how you will study the feasibility study.
+00:16:51 Антон Юдин
+I’m sorry, could you repeat it please? How could we.
+00:16:54 Mr. Farzad
+How do you wish to arrange the algorithm of your platform? You are going to offer me something. Right.
+00:17:11 Mr. Farzad
+Okay, yes and no. So, Right now four questions, and based on these three four questions you are going to prepare a package.
+00:17:22 Антон Юдин
+Yes, because that’s correct. That’s correct. So I am collecting the information from you, and then we’re going to get ready to the demonstration uh to show you only those functionalities that uh that will fit to your company. And uh, that’s what I am. That’s what I’m suggesting right now. But also, if you want, we can make a short tour. Irina could show you the main functions really briefly. So you have a better understanding and a general idea about the program and how it looks like. And on the next meeting, if you don’t mind, We would go deeper and talk to Marina and the other people you mentioned from your company to discuss functionality deeper. Does that make sense?
+00:18:10 Mr. Farzad
+Any Ready package?
+00:18:12 Антон Юдин
+Yes, we do. Maybe that was unclear. The Cargill integrator is the all- in- one platform, and we have the functionality is huge. So, what we would like to do, We don’t want to overload you with the functions that you potentially are not going to use. And, we would like to show you only those functionalities that will be available for your company specifically, if it makes sense.
+00:18:43 Mr. Farzad
+Okay, may I have a demo of this? Absolutely,
+00:18:52 Антон Юдин
+Absolutely. If you’d like to see the demo,
+00:18:56 Mr. Farzad
+Who should make decision that which part is needed and which part is not needed?
+00:19:01 Антон Юдин
+Okay, okay.
+00:19:04 Mr. Farzad
+Are You familiar with freight forwarding and shipping and all the modes of shipments?
+00:19:10 Антон Юдин
+Me personally, I am familiar, but not as my colleagues Vitaly and Anna. They have over twenty years of experience in logistic. And also Irina, I think that would be better if it would be you today. Maybe I’ll help you a little bit if you need to show Mr. Farsad the main functions and the main appearance of the system.
+00:19:34 Виталий Калькопф
+Anton, excuse me. Yes,
+00:19:39 Ирина Баксанова
+I can show our platform if you need today.
+00:19:45 Виталий Калькопф
+Yes, guys, I suggest the next step today, we will demonstrate our main features in our platform for Mr. Fazal. But before we start our demonstrate, I want to, Uh, ask you a several question, Mister Fazal, about your business. Okay. Yes, please. Uh, good. Can, you tell me about the most important business. Uh priority you’re focused focused on right now? Or, what is the most important things for you in in the business at the moment? Maybe scaling, uh, your business or uh finding.
+00:20:31 Виталий Калькопф
+A new agent on vendor in different countries and so on.
+00:20:40 Mr. Farzad
+Actually, for the control of the sanctions, It’s very important how to save his soul when there is a restriction, and you do not have access to the global trade and global market. So you should present yourself and, The course of action that we did was attending the several networks, discussing face to face with partners, And explaining the actual situation in Iran and how they can touch Iran market and what is the opportunities available here. So.
+00:21:25 Mr. Farzad
+For us, it’s very important. We are mainly focusing on transit shipments by rail.
+00:21:36 Mr. Farzad
+Did You get your answer or no?
+00:21:38 Виталий Калькопф
+Yes, yes. Thank you so much. And I want to say that we are create our demonstration for freight forwarders team.
+00:21:54 Виталий Калькопф
+Based on their problem or their requests. Them, right now Irina starts show you our platform mainly features. But if you interesting in these features and our opportunities, our platform, we suggest you next meeting after that.
+00:22:24 Виталий Калькопф
+With your operations team and your team leader, maybe that your team evaluate our platform. Let’s start now, demonstrate our platform. Irina, let’s start please.
+00:22:42 Mr. Farzad
+Okay. Let me explain for you that excuse me, Irina give me some minutes as a friend for order. You know, the all all. Our main business is affected with several factors. Some are under our control, some is not under our control. Since we are, our business is affected with the social issues, with the economic issues, with the political, with geographical, with cultural everything. So your platform and even the.
+00:23:19 Mr. Farzad
+Any type of platform for the freight forwarding is very important to have a very, very, very useful database. As per which assist the management to make decisions. It means that defining indexes. These indexes are very important how to improve your company. How you can make a decision in comparing the Market for the last two years and foreseen for the coming years. These are the information that are basically needed for the decision making and how to facilitate the process of this information. Thank you very much. Okay, it’s already.
+00:24:19 Антон Юдин
+I think, I think, don’t you mind if I say a couple of words too? If I understand it correctly, Mr. Farsad, you answering Vitaly’s questions, You basically saying that the most important factor for you, as for your company right now, not a question of growing, but more like the matter of surviving. Right? So you would appreciate any opportunity to get in touch with the, Different agents, different like any networking. So would you appreciate the networking as the most important feature in any system? That’s what you’re saying.
+00:25:03 Mr. Farzad
+I had internet problem and I again couldn’t follow you. That’s what said.
+00:25:08 Антон Юдин
+Okay, I think I think I got it. No problem, let Let’s try to, let’s try a few minutes of demo, and then we get back to this question, okay?
+00:25:18 Виталий Калькопф
+Sure. I mean, do you understand, Mr. Farzad, main task or the most important business?
+00:25:29 Антон Юдин
+Yes, I think I did it. But because we have a connection problem, I would rather not to ask that for the fifth time. You know, we could discuss it later or in a follow- up email. Follow- up email?
+00:25:43 Виталий Калькопф
+Follow- up email? I think it will be nice. Okay. I think that’s such a good idea. The main feature.
+00:25:52 Ирина Баксанова
+Okay. Uh, I prepare my laptop, one moment. Uh, you see my screen? Yes. Okay, I start. Now, I will show you our platform Cargo Integrator. So you can understand our IT product better, I will share my screen and turn my off camera. You can use our platform is any browser that has interested access. When you are ready to work on the platform,
+00:26:42 Ирина Баксанова
+Our team member will give you a login and password, and you will sing in our system. And you see is dashboard with cargoes and with all orders. I start not with product, but with a situation, we most often see in international logistic company : information about shipments. And clients live in different places. It’s, for example, email, WhatsApp, Telegram, WeChat, Excel, multiple internet systems. As, a result, management has no single point of truth to understand what is actually happening in the business right now.
+00:27:36 Ирина Баксанова
+This is a management control point, not an operation screen for manager only. You can our order card when we have all information about shipments. When information is fragmented with business start to pending, and people not on system on system. Management has to manually check order status, clarify whether payments were met or not, and keep too many operation details in their head. Here, you see the full history with calls or contact or clarification in one window, in our card, one card.
+00:28:35 Ирина Баксанова
+Also, we have information about documents. One of the biggest pain in logistics is documents. They live in emails, chat and personal faults for employees. Often it’s unclear which version is latest, who sent it, who responsible for it. And, a mistake in a document is not just an inconvenience. ;. It’s a financial and legal risk. In Cargo Integrator, documents are part of the deal, not email attachments. They are always linked to specific order. They are always linked.
+00:29:29 Ирина Баксанова
+And accessible to all participants of the process. It’s a single window for the entire detail, not just for one department. Less risk, fewer disputes, more control.
+00:29:49 Антон Юдин
+Also, sorry to interrupt Irina. Mr. Farzad, Irina is highlighting that in Cargo Integrated in our platform, you basically have everything in one place : all the documents, All the information about your shipments as well as the entire list of the shipments with a history, etc. You could keep information in one place avoiding using Excel and keeping data scattered in different places such as messengers and emails, something on the paper. Once, you’ve populated the information, and you can keep everything in control from our platform. Sorry, Rina, go on.
+00:30:27 Ирина Баксанова
+Yes, thank you.
+00:30:30 Антон Юдин
+Excuse me.
+00:30:32 Mr. Farzad
+You enter the first page by choosing the order. I wish to know how do you divide the orders valued, Divide it based on the mode of shipment. Based on we could show you,
+00:30:51 Антон Юдин
+Irina, could you go back? We could show you;. It’s a lot of opportunities to sort and filter your orders from this page, right? This.
+00:31:00 Mr. Farzad
+Screen is very small and I cannot see. I have. Could you make it bigger? Is it better if you could make it bigger? Okay, it’s the first page.
+00:31:16 Антон Юдин
+Yes, it’s a first page zoomed in. Yes.
+00:31:20 Mr. Farzad
+You run the active orders, you have just input by the orders. Okay?
+00:31:27 Антон Юдин
+Oh, do you want us to open the order card? Right? No,
+00:31:31 Mr. Farzad
+I wish to know when you get import orders, export orders, transit orders A- orders C- orders truck orders rail orders, Okay, I.
+00:31:47 Антон Юдин
+Got it. Irina, could you go back and show Mr. Fawaz how do we customize that table? Add or delete a couple of parameters from the table? No, get back. Yes, here. Could you open a different view?
+00:32:08 Mr. Farzad
+Can I explain more? Sure. Anton, All parameters for a transportation, For a file or order is like a row in Excel tablet, which has which is one row with n boxes. Yes. That gradually you enter this information. Uh huh. Okay? Yeah, I think I understand.
+00:32:43 Mr. Farzad
+Any windows that you enter for this order, That you can reach all this information and also then there won’t be needed to repeat entering the information, losing time. Okay. I only mean this.
+00:33:08 Антон Юдин
+I think I understand you. And what I was going to show you is how to customize this table, Leaving inside this table, only information about the shipments with the parameters that you needed at the moment, based on the role of your employee, based on what you need at the moment. Could we open a different view? Could you open.
+00:33:32 Анна Берестнева
+Irina, you have to open All Orders.
+00:33:35 Антон Юдин
+All orders, yes. Where you have a search line and a filter, that thing. The blue one,
+00:33:41 Анна Берестнева
+Yeah. Yes, this is the second dashboard. Yes, this is the second dashboard. Please cancel the filter here, and here you can customize your dashboard like an Excel table.
+00:33:55 Антон Юдин
+Right, when you click on three buttons to show Mr Farzad the customization, not on this one at the. At the top, near the search line. Could you close it, Irina? Three dots. This one. And now show columns. Yes. Here is how you customize this table so you could add or remove whatever parameter you need. And this way you could hide or open the data that you need at the moment as a. Sorry, sorry,
+00:34:31 Анна Берестнева
+And done. Yes, Mr. Farzad, for example, you can see here. You can just add the information about your current cargo. For example, it is transit or export, and you will have this information on your dashboard.
+00:34:48 Mr. Farzad
+Okay. So anyway, this is based on the demand that arrived to the company, then you register it. And when. You start to add the fields, you will find it out that either it is export, import or transit. Correct. Okay.
+00:35:12 Ирина Баксанова
+Okay, I can continue.
+00:35:13 Антон Юдин
+Sorry, when did we stop? The last feature we’d like to show you today because I think we’re running out of time.
+00:35:21 Анна Берестнева
+Yes, I think communication is the most important thing.
+00:35:24 Mr. Farzad
+Yeah. Okay.
+00:35:28 Ирина Баксанова
+Okay, next step is communications. One of the biggest challenges in communication with agents, agents don’t want to log into a new system, especially in China, Turkey example India. So instead of forcing agents for change their habits, we collect all communication in One place, even if the agent users their usual channel, the information stay inside the systems. Also, you can communication is order card. In you see, you can write message in your colleague in your agents and send this.
+00:36:24 Ирина Баксанова
+Message on order and your colleagues see see this information. Also, we have client portal. The next point is contact questions from clients: where is my cargo? What’s the status? What next step? And they don’t feel safe and don’t fully trust the logistic provider. As a result, Your managers and employees spend time or not sales of gross but on endless status updates.
+00:37:10 Ирина Баксанова
+The client can see status, milestones, documents and history templates. This drastically reduce inbound requests and remove pressure from your team. This saves time and increases the company’s solvency. This is a client portal.
+00:37:41 Анна Берестнева
+Let me stop here, Mr. Farzad. I want to tell you one more time : I think that it’s a very useful function for your business because if your customer cannot connect with you, Our platform will show the relevant information for your customer online because they will have their own access ;. They have their own information. And this information will consist with our cargo integrator. So I think that it’s really useful.
+00:38:19 Mr. Farzad
+Yes, It’s very useful in case the customer and the partners be keen to use this kind of online availability of information in the platform. But you know, Most easiest way for the partners is calling through WhatsApp or sending email and asking question and getting rapidly. The information alive.
+00:38:50 Антон Юдин
+Yes, you are absolutely right. But for situation like this, We have in Cargo Integrator. We duplicate every message that you send through the platform on your partner’s email. So if they.
+00:39:05 Антон Юдин
+Unwilling to use a new tool as you described before, they could keep using emails and you could work with them on the platform. So we have this opportunity target integrator.
+00:39:16 Mr. Farzad
+Consider that I give you an example. Of course, For the tracking of shipment is very useful since the client can track the shipment and find out their latest status, but for transit shipments.
+00:39:33 Mr. Farzad
+I can tell you something that today happened. The trucks has arrived to T aji kista n- U zb eki stan border and Kansai is calling us asking which truck has arrived. We send the documents and inform her about the arrival of two trucks. In the system it is mentioned that when these trucks will arrive. Of course, the tracking system will indicate but, It was not enough for them. They need to talk with us. They need to receive call through WhatsApp, through email, and online alive to be sure that everything is under control.
+00:40:16 Антон Юдин
+Yes, it’s actually a pretty common situation, But we hope that together, we will be slowly changing the people’s habits, allowing them to use our platform and the platform like ours. In the future, We wish we will get rid of any, you know communication problems, and hopefully Cargointegrator helps. Mr. Farzad, do you have any more questions based on what you’ve seen? Any other part of the demo, should we show you or you got a general understanding of how system works?
+00:40:59 Mr. Farzad
+Any idea about the platform is not easy by one.
+00:41:05 Антон Юдин
+Exactly, And that’s why we would like to split these meetings and organize the separate meeting just for the demo where we could deeply discuss without talking about the general business, Talking about this system and functionality that could be useful for your company in the future. That was our first suggestion.
+00:41:29 Mr. Farzad
+So, you know, I should go part by part and to check details that how the your software is working. And if it is web-based program, yes. Yes, yes. Correct. And is there any limitation for the users?
+00:41:59 Антон Юдин
+Right now, we don’t have in a basic in a basic plan. We don’t have any limitations for users for companies like yours.
+00:42:10 Mr. Farzad
+Oh, since I have several points of view, But it’s not there is not enough time to explain it for the short time of the meeting.
+00:42:23 Антон Юдин
+Yes, I understand that so and that’s why here is what I would suggest. How about we try to organize and also the other participants like Olga and Anna, I don’t know Vitaly, if we all busy. So, if probably they don’t have time for that too, going through the full functionality of the systems again. And again, with every client. So here is what I would suggest : me or Irina or maybe all of us, Maybe someone from your side will organize another meeting, and we dedicate because we already introduced a.
+00:42:57 Антон Юдин
+Briefly, a product to you and you’ll really have an understanding. It would be better next time, and we could jump in the functionality right away and then small details, uh, you know, discuss everything. You ask more questions we answer questions.
+00:43:17 Mr. Farzad
+If you provide me a username password for a short period of time, I check the program and submit my opinion.
+00:43:27 Антон Юдин
+I think I think it’s a it could be it could be a good idea. We we could open uh we could create an account for Mister Farzad, and because he has already experience and as he said, He makes uh decisions and he decides what’s important for his company and for his uh managers. Uh, He will take a look and then give us the feedback so we can act again and discuss it. How does it sound?
+00:43:52 Mr. Farzad
+Okay, that would be fine.
+00:43:53 Виталий Калькопф
+Mister Farzad, excuse me. Tell me, please, who is the person in your company that work day- to- day operations, communicate with your agents in different countries and update statuses orders? Is this you or a different person?
+00:44:21 Mr. Farzad
+Different person. Miss Marina, Miss Nikki and basically Miss Marina.
+00:44:27 Виталий Калькопф
+Yes. Actually, I think that we can make password and login for you and maybe Marina. Yes, that I think will be better for your recognize our platform. And maybe ask questions that do you have.
+00:44:57 Mr. Farzad
+Okay, okay, that’s fine. Thank you for the time spending with me and Olga. Thank you for managing this meeting. Thank you so much,
+00:45:08 Антон Юдин
+We appreciate your time and thank you Olga too.
+00:45:12 Ольга из ACEX
+Yeah, Mr. Pazat, were you at our conference in twenty twenty four? In Sochi, no. Excuse me, Were you at Sochi at our conference in Sochi and in twenty twenty four No,
+00:45:33 Mr. Farzad
+You know, we are experiencing very hard time and I cannot organize my travel and also my plan for over. No,
+00:45:44 Ольга из ACEX
+I mean i mean uh in this very confidence, In Sochi, there were Naja Alexey Naja. So he is a founder of this cargo integrator. Probably you know him. That’s why I’d like to tell you that you, it is our ASICS partners, and we communicate for a long time. So probably you know him too. He is not on this Zoom meeting today, but he is a founder.
+00:46:17 Ольга из ACEX
+The cognitive indicator. Probably you recognize him, no?
+00:46:26 Mr. Farzad
+You know, Alexey, I should see the photo face. I maybe I see it again.
+00:46:33 Ольга из ACEX
+I guess you met at a conference in Sochi, but I can be not right.
+00:46:42 Mr. Farzad
+I was not in Sochi.
+00:46:44 Ольга из ACEX
+Oh, only in Baku? Yeah.
+00:46:47 Mr. Farzad
+Maybe we had met in Baku or Istanbul. Maybe. Probably.
+00:46:53 Ольга из ACEX
+Okay, so I can send you his photo maybe. Okay. I recognize him. Thank you very much.
+00:47:05 Mr. Farzad
+Oh, I’d.
+00:47:07 Ольга из ACEX
+Like to thank you too.
+00:47:09 Mr. Farzad
+Nice to meet you all as well.
+00:47:10 Антон Юдин
+Thank you, sir. Thank you guys Follow up. Thank you so much.

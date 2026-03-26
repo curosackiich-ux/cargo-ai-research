@@ -1,0 +1,1590 @@
+WEBVTT
+
+43
+00:05:45.890 --> 00:05:47.899
+Rizky Adityawarman: Hi, Anton, how are you? Good day.
+
+44
+00:05:47.900 --> 00:05:49.919
+anton yudin: low, high risk here.
+
+45
+00:05:50.160 --> 00:05:52.430
+Rizky Adityawarman: How are you?
+
+46
+00:05:52.430 --> 00:05:53.870
+anton yudin: We're doing… we're doing good.
+
+47
+00:05:54.130 --> 00:05:54.630
+Rizky Adityawarman: No, yeah.
+
+48
+00:05:54.630 --> 00:06:00.269
+anton yudin: It's okay, no worries, no worries. When I was texting you, I just wanted to make sure that you're coming, so no problem, we waited.
+
+49
+00:06:00.270 --> 00:06:08.350
+Rizky Adityawarman: Yeah, because, we are still relaxed, we will come back from the office normally on the 25, but it's okay, no problem. I think it's really good.
+
+50
+00:06:08.350 --> 00:06:09.340
+anton yudin: Oh.
+
+51
+00:06:09.340 --> 00:06:11.359
+Rizky Adityawarman: It's okay. What time is it down in the US?
+
+52
+00:06:12.310 --> 00:06:18.489
+anton yudin: So, no, we're not in the US. We, I used to live there, so in LinkedIn, it's still my,
+
+53
+00:06:19.010 --> 00:06:24.489
+anton yudin: I didn't update my data, yeah, we, today I represent the company, we're from Russia, so me and.
+
+54
+00:06:24.860 --> 00:06:27.719
+Rizky Adityawarman: Oh, from Russia! Okay, okay, okay, okay.
+
+55
+00:06:27.720 --> 00:06:31.569
+anton yudin: Not only from Russia, I'm from Siberia, so we have the same…
+
+56
+00:06:31.570 --> 00:06:33.179
+Rizky Adityawarman: Oh, yeah, okay, good, good, good.
+
+57
+00:06:33.180 --> 00:06:35.919
+anton yudin: 2PM, you, as I understand, you have.
+
+58
+00:06:35.920 --> 00:06:36.980
+Rizky Adityawarman: Yeah, I mean, yeah, I mean…
+
+59
+00:06:36.980 --> 00:06:37.520
+anton yudin: Down to the.
+
+60
+00:06:37.520 --> 00:06:38.139
+Rizky Adityawarman: Let me hear.
+
+61
+00:06:38.140 --> 00:06:43.579
+anton yudin: Yeah, and I'm in the same… I'm in the same zone. And my colleague, my CEO, Vitaly.
+
+62
+00:06:43.580 --> 00:06:45.469
+Rizky Adityawarman: Oh, okay, how are you? Yeah.
+
+63
+00:06:45.470 --> 00:06:46.260
+Cargo Integrator: That's what I'm fine.
+
+64
+00:06:46.260 --> 00:06:47.450
+anton yudin: Moscow, so…
+
+65
+00:06:47.450 --> 00:06:51.150
+Rizky Adityawarman: Okay, okay. Yeah, great, great.
+
+66
+00:06:51.520 --> 00:06:52.780
+anton yudin: So what do we.
+
+67
+00:06:52.950 --> 00:06:56.300
+Rizky Adityawarman: Yeah, thank you very much, exactly. Thank you very much, yeah.
+
+68
+00:06:56.300 --> 00:07:12.290
+anton yudin: Thank you for coming, thank you for coming. So, let me, if you don't mind, just in a couple words, not to take too much time, I'll tell you what's going on, what it's all about, and what we're going to do today. We, as you understand, we are international startup, so in logistics. We… what we do…
+
+69
+00:07:12.430 --> 00:07:30.449
+anton yudin: we, build a platform, for the freight formatives, for the agents, for all the participants of the… of the logistic chain. Yeah. So, and because we not just started, we've been working probably for a year long, right? But we're still a young company.
+
+70
+00:07:30.450 --> 00:07:38.320
+anton yudin: So we do the research, and we're trying to collect as much data as possible, conducting the interviews like we have today.
+
+71
+00:07:38.400 --> 00:07:45.400
+anton yudin: Talking to people like you, with the manager, management, executives, different roles, different companies.
+
+72
+00:07:45.400 --> 00:08:09.919
+anton yudin: Indonesia, South Asia, China, Turkey, around the world. Of course, a lot of companies in Russia, to better understand the requirements, so what the market really is looking for. So we're trying to better understand the modern problem, what's going on in logistics, around the world, etc. So today, I hope that we, we're going to ask you some questions.
+
+73
+00:08:10.260 --> 00:08:12.869
+anton yudin: Our meeting today is not going to take longer than 1 hour.
+
+74
+00:08:12.870 --> 00:08:13.689
+Rizky Adityawarman: Yeah, yeah, yeah, yeah.
+
+75
+00:08:13.690 --> 00:08:16.859
+anton yudin: I hope so, although we have a lot of questions, but…
+
+76
+00:08:17.510 --> 00:08:37.389
+anton yudin: I'll try to be quick. So, and based on… based on your answers, we hope that we could better understand the picture, and thank you again for joining our research. So, just to get started, first question, if you don't mind, tell us a little bit about your company. So, what do you do? What's the main.
+
+77
+00:08:37.390 --> 00:08:45.360
+Rizky Adityawarman: Okay. Well, exactly, my background, I was, in industry shipping line agency almost 26 years.
+
+78
+00:08:45.390 --> 00:09:02.210
+Rizky Adityawarman: And I worked, I worked before 20 years in CMSGM, you know CMSGM very well, the French company. Then I moved to, Dakhmar, is the local agent. Before Dakmar, almost 22 years as the agent of the Mediterranean shipping company in Indonesia.
+
+79
+00:09:02.380 --> 00:09:17.919
+Rizky Adityawarman: Then we have Dahmer also as the agent of the CK line of the Korean company Best in Korea, in Torazea. Then, 3 years ago, we took over as the agent Transit Line LLC, the shipping line of the Russia.
+
+80
+00:09:18.040 --> 00:09:22.070
+Rizky Adityawarman: You know, Transit Line LLC, Transit Line. When I was.
+
+81
+00:09:22.070 --> 00:09:23.310
+anton yudin: Win of them, win of them.
+
+82
+00:09:23.310 --> 00:09:39.030
+Rizky Adityawarman: When I was in CMSGM, it's my client, okay? They, they ship with the SOC, buy a surface lot from Asia to Rotterdam using my same SEGM service. Then from, from Rotterdam to St. Petersburg, yeah, they're using their slot.
+
+83
+00:09:39.540 --> 00:09:59.459
+Rizky Adityawarman: Then, during, COVID time, 2021, transit line bought almost 10 vessels, okay, to, to run the business directly from Asia to Russia. Well, exactly, exactly normally, the market size from Indonesia to Russia is, let's say, 600 ts per week, export.
+
+84
+00:09:59.480 --> 00:10:16.670
+Rizky Adityawarman: And then import from Russia to Indonesia, 600 teas per week. But today, today is after geopolitics, something happened in Ukraine, and the intention. Of course. The market size, only export from Indonesia to Russia is only 125 teas per week.
+
+85
+00:10:16.670 --> 00:10:31.010
+Rizky Adityawarman: And then import only 60 ATs per week, which is, from Russia, we import, like, wet, yeah, wet fertilizer, and we import for the aluminum rousal, you know, rousand,
+
+86
+00:10:31.370 --> 00:10:42.100
+Rizky Adityawarman: Rousal is a big importer to, from Russia to Indonesia. We make, aloeel, or the aluminium, and then fertilizer, something like that.
+
+87
+00:10:42.350 --> 00:10:43.679
+Rizky Adityawarman: And then…
+
+88
+00:10:44.190 --> 00:10:56.970
+Rizky Adityawarman: the market is still not, quiet from Shortisia, because, you know, many intention for the exports, about the banks, because, currency and the banks…
+
+89
+00:10:56.970 --> 00:10:57.440
+anton yudin: that, yeah.
+
+90
+00:10:57.440 --> 00:10:58.690
+Rizky Adityawarman: That's not deleted yet.
+
+91
+00:10:58.690 --> 00:10:59.110
+anton yudin: And it's…
+
+92
+00:10:59.110 --> 00:11:00.139
+Rizky Adityawarman: Yeah, it's not easy.
+
+93
+00:11:00.140 --> 00:11:02.580
+anton yudin: It seems like it's getting… it's getting harder every day, actually.
+
+94
+00:11:02.580 --> 00:11:12.650
+Rizky Adityawarman: Yeah, grandfather. And then, then, well, I was in China last year, in June since then, we have a meeting agency transit line, all the…
+
+95
+00:11:12.650 --> 00:11:22.980
+Rizky Adityawarman: all the Asia, including all the Middle East, something like that, then I think that, export from China to Russia is about 1.5 million deal, only by sea.
+
+96
+00:11:22.980 --> 00:11:39.939
+Rizky Adityawarman: only by sea, but by well, from Shanghai to Moscow, I think double than that. But understand between China and Russia, you don't have to declare about the numbers, because when I have a discussion with the stakeholder, also the numbers that your government also
+
+97
+00:11:39.940 --> 00:11:44.929
+Rizky Adityawarman: It's like a protag, something like that, it's a secret. Well, yeah, we don't really…
+
+98
+00:11:44.930 --> 00:11:45.640
+anton yudin: that, yeah.
+
+99
+00:11:45.640 --> 00:12:04.240
+Rizky Adityawarman: Yeah, and then, now today, since December, I'm enjoying as the Indonesia Commerce, as the Indonesia Chamber of Commerce Industry. Everybody have the country have the Chamber of Commerce Industry in Kalin, court name, but for the trade in, Russia and Belarus.
+
+100
+00:12:04.320 --> 00:12:16.439
+Rizky Adityawarman: So, I will have a meeting with, next week, some people, guests from Russia also, for the commodity fertilizer, food packaging, something like that, and Indonesia will
+
+101
+00:12:16.500 --> 00:12:25.179
+Rizky Adityawarman: We want to deploy something from Indonesia and Russia, and also Russia from Indonesia to Indonesia, something like that. So, the thing is, today is,
+
+102
+00:12:25.410 --> 00:12:43.249
+Rizky Adityawarman: between Indonesia, especially Russia, you know, the intention… you see my president coming, you know, it never happened in one year, almost twice, two times to your country, to this country, something like that. It means that.
+
+103
+00:12:43.250 --> 00:12:57.609
+Rizky Adityawarman: we want to enlarge about the trading with your country, between Indonesia and Russia. And then Russia also, I think your tycoon Systema group also confirmed they will open…
+
+104
+00:12:57.610 --> 00:13:08.340
+Rizky Adityawarman: You know, Cosmo Hotel is very big, famous in Russia, I think, Cosmo Hotel, and they will open soon in Indonesia, collaboration with our tycoon in Indonesia.
+
+105
+00:13:08.940 --> 00:13:24.010
+Rizky Adityawarman: to send a managerial hotel next week to have a training in the Moscow, something like that. And I think we will have also, come… I don't know, I'm still tentative to come to Inoprome 2026 in the Jekaterinburg by…
+
+106
+00:13:24.010 --> 00:13:24.670
+anton yudin: Excellent.
+
+107
+00:13:24.670 --> 00:13:26.429
+Rizky Adityawarman: In July. So, meaning that…
+
+108
+00:13:26.430 --> 00:13:29.269
+anton yudin: You're still thinking, you're still thinking about it, you'll probably be there, right?
+
+109
+00:13:29.270 --> 00:13:42.340
+Rizky Adityawarman: Yeah, yeah, probably, yeah, because my transit line also will be there, we will have Stanboot there, because it's very book… opportunity for the inoprom. We will be bringing big delegation from Indonesia also, to meet your, counterpart.
+
+110
+00:13:42.340 --> 00:13:42.730
+anton yudin: This is…
+
+111
+00:13:42.730 --> 00:13:48.339
+Rizky Adityawarman: Something like that. Exactly last February, I almost go there to Kaliningrat.
+
+112
+00:13:49.130 --> 00:13:49.470
+anton yudin: And if you.
+
+113
+00:13:50.050 --> 00:13:57.619
+Rizky Adityawarman: free meal, free ticket, from, from the University Chamber, Kaliningrad, to see the…
+
+114
+00:13:57.860 --> 00:14:09.230
+Rizky Adityawarman: instruction about the commodity that you want to export, but anyway, because at that time, it's because of Ramadan, I think it's not good that 18 hours, I must have to take Ramadan into your country, so then we…
+
+115
+00:14:09.710 --> 00:14:14.859
+Rizky Adityawarman: Also, something like that is postponed, something like that. That's my background, I think, Ludin,
+
+116
+00:14:14.860 --> 00:14:15.220
+anton yudin: Okay.
+
+117
+00:14:15.350 --> 00:14:16.510
+Rizky Adityawarman: Yeah.
+
+118
+00:14:16.510 --> 00:14:31.350
+anton yudin: Yeah, I see that. So you're really actively working with the Russian partners, and I understand the plans. So, tell me if I'm right. So you act mostly as an agent, right, for the freight forwarders?
+
+119
+00:14:31.350 --> 00:14:31.930
+Rizky Adityawarman: Yeah.
+
+120
+00:14:32.700 --> 00:14:33.679
+Rizky Adityawarman: Giving that, yeah.
+
+121
+00:14:33.680 --> 00:14:44.060
+anton yudin: And mostly, as you said, mostly the sea, right? You don't provide any services like trucking, because I've seen it somewhere. In the description of your company, I've seen trucking service, or…
+
+122
+00:14:44.060 --> 00:14:57.029
+Rizky Adityawarman: We have, we have, we have a depot in Indonesia, we have a depot, we have the trucking, we have warehouse, so, I mean, the platform, our ecosystem in Indonesia is complete A to Z, something like that, because.
+
+123
+00:14:57.030 --> 00:15:03.039
+anton yudin: you can, you can, you provide the services, to the door, right? From, oh, the full spectrum services, okay.
+
+124
+00:15:03.120 --> 00:15:03.800
+Rizky Adityawarman: Yeah.
+
+125
+00:15:04.170 --> 00:15:13.299
+anton yudin: Question, before I forget that, is your company a member of any business alliances, like JCTrends?
+
+126
+00:15:13.300 --> 00:15:13.850
+Rizky Adityawarman: No, no.
+
+127
+00:15:14.240 --> 00:15:29.049
+Rizky Adityawarman: My agent, yes, we, I've also, my agent is, you know, we have multi… my company is Multiply NQCC, Liner Agency, something like that, but, all the… my agent in the worldwide is, connect in the GC Trans.
+
+128
+00:15:29.050 --> 00:15:38.330
+Rizky Adityawarman: I know. I'm still my… I'm still on Process GCTRA and something like that for the… the membership amounts, $2,000, $3,000 per year, something like that, and I think that…
+
+129
+00:15:38.330 --> 00:15:38.910
+anton yudin: ship.
+
+130
+00:15:38.910 --> 00:15:44.480
+Rizky Adityawarman: I think… I think last… last year we have GC Trans Community in Bali, and I'm mistaken, there is a meeting in Bali.
+
+131
+00:15:44.480 --> 00:15:45.210
+anton yudin: Absolutely.
+
+132
+00:15:45.210 --> 00:15:45.640
+Rizky Adityawarman: Shira.
+
+133
+00:15:45.640 --> 00:16:00.989
+anton yudin: So you still… you're also still thinking about it. You consider potential participation, right? Yeah, yeah, yeah. Let's say you're thinking about it because of, from the perspective of getting more, connections, like partnership to meet freeformers, right?
+
+134
+00:16:00.990 --> 00:16:10.320
+Rizky Adityawarman: Well, what I think is, to be honest with you, today, I'm not saying that, like, last time I also enjoyed C-Rates by ADP World, platform, something like that.
+
+135
+00:16:10.820 --> 00:16:18.109
+Rizky Adityawarman: The thing is today, for our business is closing, okay? Dealing to B2B, something like that, because…
+
+136
+00:16:18.180 --> 00:16:36.430
+Rizky Adityawarman: So many inquiries, whatever they are. The thing is now, today, is we are close with the top line, at the top line, or something like that, who are giving you rates, whatever, SOC, whatever FUCC. To be honest with you, even transit line, I'm using, I'm using the space with CMS, CNC going from Jakarta to Shanghai.
+
+137
+00:16:36.430 --> 00:16:39.349
+Rizky Adityawarman: To connect my motherface, so it's not going to 24 stop.
+
+138
+00:16:39.390 --> 00:16:52.240
+Rizky Adityawarman: Even I go into Ho Chi Minh using CNC vessel or something like that, ordered by slot. The thing today is, so many platforms this time. The thing is why in my analysis, almost one year is that so many inquiries, but
+
+139
+00:16:52.380 --> 00:16:56.070
+Rizky Adityawarman: to get crossing the business, I think, let's say only 5%.
+
+140
+00:16:56.310 --> 00:16:59.510
+Rizky Adityawarman: 25%, because the inquiry is so many…
+
+141
+00:16:59.510 --> 00:17:04.729
+anton yudin: Oh, I see what you're saying. You're saying demand is high, but it's mostly, like.
+
+142
+00:17:04.730 --> 00:17:14.749
+Rizky Adityawarman: Closing the deal, right? Closing the deal becomes the business, only 5%. Even I using last time, I almost won here using C-rate YDP work,
+
+143
+00:17:14.810 --> 00:17:32.850
+Rizky Adityawarman: Yeah, to be honest with you, when you are doing the platform, always that you mark up margin, something like that. For me, very simple, they get the business. Today, margin, how much margin for the foot forwarding, something like that, only $50 per box, something like that, huh? Wherever you're going to intra-Asia, even to US, even to Russia, whatever the thing.
+
+144
+00:17:32.850 --> 00:17:33.259
+anton yudin: And the.
+
+145
+00:17:33.260 --> 00:17:36.960
+Rizky Adityawarman: is today is, is a volume. When I was,
+
+146
+00:17:37.080 --> 00:17:42.070
+Rizky Adityawarman: Today, you know, many forwarding, the businessmen, we are talking about supply chain slogging integrated.
+
+147
+00:17:42.110 --> 00:17:56.710
+Rizky Adityawarman: you get the money, profit not only from the sea freight, because today, the sea freight is your depend on the shipping line. Like, I'm doing with the, when I was in CMA, I'm dealing 20 years with Kunenegal, DHL, D.B. Schenker, DSV,
+
+148
+00:17:56.710 --> 00:18:00.630
+Rizky Adityawarman: I just only, volume commitment in one year.
+
+149
+00:18:00.630 --> 00:18:18.280
+Rizky Adityawarman: Then, if the volume usually achieved, then I will give people $100 per box to, to Kurunaga, to Shankar, to DSP in the end of the year, if they commit about the volume, if they achieve the volume. If not cheap the volume, then I will give the penalty, as the volume, not commitment, how many Tuesday, not commitment in one year, that's it.
+
+150
+00:18:18.470 --> 00:18:19.650
+Rizky Adityawarman: Pretty simple,
+
+151
+00:18:20.130 --> 00:18:31.580
+Rizky Adityawarman: Because today, in the business, in the ecosystem, logistics, forwarding, supply chain, something like that, you A to Z, something like that, you handle from the, from the factory production, finish.
+
+152
+00:18:31.790 --> 00:18:36.760
+Rizky Adityawarman: And then you export, you bring the cargo going to packaging to the container.
+
+153
+00:18:36.760 --> 00:18:55.379
+Rizky Adityawarman: the container right in the port, and then from the port, you send to the warehouse, you're taking a care customer at destination, and then arrive in the warehouse of the consignee, open the container, and then you distribution to the outlet, outlet, like we do, Adidas and Nike, something like that.
+
+154
+00:18:55.420 --> 00:19:02.819
+Rizky Adityawarman: That's the thing, is that today, the platform, the customer that they want doing, and only one invoice.
+
+155
+00:19:03.160 --> 00:19:16.320
+Rizky Adityawarman: That's why, like, MerchLine, they said that, I don't care about with MNCMA to put, additional fees or something like that, because MerchLine already informed in the market, I'm the integrated solution business ecosystem.
+
+156
+00:19:16.320 --> 00:19:24.169
+anton yudin: Yeah, I think I understand what you're saying. So, it's a request from the customer side. They would rather have the full spectrum.
+
+157
+00:19:24.170 --> 00:19:26.260
+Rizky Adityawarman: There's too many offenders.
+
+158
+00:19:26.260 --> 00:19:45.009
+anton yudin: Right, right. And it's a… it's a risk to, that something can happen on the way if you have, if you have too many companies, you know, working on your order, right? Too many lags, and it's… Yeah. Yeah, I understand that. So, speaking of, speaking of customers, do you,
+
+159
+00:19:45.530 --> 00:19:55.550
+anton yudin: No, first, let me ask you, step back, and I'd like to step back and ask you about any software you use, because the
+
+160
+00:19:55.910 --> 00:19:56.380
+anton yudin: Luke's…
+
+161
+00:19:56.380 --> 00:19:57.070
+Rizky Adityawarman: -
+
+162
+00:19:57.330 --> 00:20:00.720
+anton yudin: pretty, pretty complex. How do you manage orders from.
+
+163
+00:20:00.720 --> 00:20:02.300
+Rizky Adityawarman: Well, from the moment we…
+
+164
+00:20:02.300 --> 00:20:03.239
+anton yudin: get the older.
+
+165
+00:20:03.240 --> 00:20:15.810
+Rizky Adityawarman: Yeah. We have also one software from our depot, okay, our system. When the container arrives in our depot, we know about who the customer, who's the container, something like that, inbound, and before.
+
+166
+00:20:15.810 --> 00:20:16.130
+anton yudin: export.
+
+167
+00:20:16.130 --> 00:20:27.819
+Rizky Adityawarman: we know that how many days the container laying in the depot, yeah, let's say 20, 25 days, almost 100 days, something that we invoke the principal, something like that. Well, I think that
+
+168
+00:20:27.880 --> 00:20:37.260
+Rizky Adityawarman: The thing that we need that in the logistics side, today is, like, in the port now, today, in Indonesia, they want to make one system.
+
+169
+00:20:37.260 --> 00:20:51.800
+Rizky Adityawarman: The port in Indonesia want to control all the port in Indonesia. So it means that the system depot, the container of the premises, shipping line, they want to connect with the port of the, in the port, something like that, in Jakarta port.
+
+170
+00:20:51.840 --> 00:20:53.170
+Rizky Adityawarman: But anyway…
+
+171
+00:20:53.330 --> 00:21:06.669
+Rizky Adityawarman: it's… it's not… it should be… I think it's just difficult, because, you know, Depot is, not belong to, ports, something like that. It's a business, to be to be. So, if you're going to the.
+
+172
+00:21:06.670 --> 00:21:07.040
+anton yudin: Of course.
+
+173
+00:21:07.040 --> 00:21:18.639
+Rizky Adityawarman: What system? Of course, you know, when you are enforcing that, you know that your kitchen, how many you make margin, the depot, something like that, make a dope money, something like that. That's why, I think this…
+
+174
+00:21:18.640 --> 00:21:29.859
+Rizky Adityawarman: this ecosystem, and still progress, something like that. But the thing is, from Indonesia perspective, in the customer, it's information. For example, if you want my container, where is my container?
+
+175
+00:21:29.860 --> 00:21:39.870
+Rizky Adityawarman: Like, you know, these holidays, 70 days, my content is stuck in the port, because the port cannot give you the get pass, because they said that 17 days in Indonesia port is closing.
+
+176
+00:21:39.870 --> 00:21:52.919
+Rizky Adityawarman: via holiday, something like that. And then how container away going to the port, stuck, something like that. And then how much I go to, send to see the, like, tracking information, something like that. That's the thing.
+
+177
+00:21:52.920 --> 00:22:00.629
+anton yudin: Yeah, that was actually my second question about the tracking, and how do you provide your customers information about where the car gay is right now, and… Yeah.
+
+178
+00:22:00.630 --> 00:22:14.190
+Rizky Adityawarman: Yeah, yeah, usually where you, we do what we do, we track information, because the port now, today, you can easily track in everybody that we can go to to see on the tracking port, something like that. They open the tracking information.
+
+179
+00:22:15.020 --> 00:22:16.839
+anton yudin: So is it open data, right?
+
+180
+00:22:16.840 --> 00:22:18.280
+Rizky Adityawarman: Yes, 24-7.
+
+181
+00:22:18.280 --> 00:22:20.250
+anton yudin: Open data, and, okay.
+
+182
+00:22:20.250 --> 00:22:37.260
+Rizky Adityawarman: And then you can see when the… in the port, you can see the history when the container picked up from the depot until a container arrives in the port, something like that. So I think that this is already, in general, something like that, because the port will be connected with the older shipping line.
+
+183
+00:22:37.260 --> 00:22:59.400
+Rizky Adityawarman: a tracking system on the… their own platform, something like that. But the thing is, something like that is information. Sometimes, you realize everything on the ports and the portal platform is okay, but the reality, something like that, when you got the reel in the field, it's not to happen, something like that. You said the container right, but in reality, in the field, the container
+
+184
+00:22:59.400 --> 00:22:59.930
+Rizky Adityawarman: Oh.
+
+185
+00:22:59.930 --> 00:23:00.600
+Rizky Adityawarman: I'm glad it is.
+
+186
+00:23:00.600 --> 00:23:08.039
+anton yudin: Yeah, I understand that, I understand that. So you mean the difference between the real data, right, and the.
+
+187
+00:23:08.040 --> 00:23:11.929
+Rizky Adityawarman: The real data, yeah, the real time, the real time, the real time sometimes, because in the CRM.
+
+188
+00:23:11.930 --> 00:23:21.050
+anton yudin: I mean, that happens everywhere, so the mistakes, you know, sometimes you're waiting for your package delivered, and then you see the package is almost here, you open your door, you see nothing, that happens.
+
+189
+00:23:21.050 --> 00:23:26.780
+Rizky Adityawarman: Yeah, but today, Anton's customer is very demanding, you know, demanding something like that.
+
+190
+00:23:26.780 --> 00:23:27.220
+anton yudin: Yeah.
+
+191
+00:23:27.280 --> 00:23:35.099
+Rizky Adityawarman: Especially, I concern almost 26-year industry, almost since last year, Indonesia customer is very demanding. Today.
+
+192
+00:23:35.200 --> 00:23:42.410
+Rizky Adityawarman: You know, when you send the cargo outside, like Europe, UNS, the port… all the ports
+
+193
+00:23:42.620 --> 00:23:52.969
+Rizky Adityawarman: around the world, they already know what comes, the cargo, coming from Indonesia, what can come to Indonesia before come to a PUD. Everybody knows cargo inside, something like that, so…
+
+194
+00:23:52.970 --> 00:24:02.660
+Rizky Adityawarman: So it means that sometime that not only customer, but the consignee also at destination is demanding, where's my cargo risk here? Cargo is already on the port or not? And then.
+
+195
+00:24:02.660 --> 00:24:06.080
+Rizky Adityawarman: And then what's the connecting class, or something like that. So it means that
+
+196
+00:24:06.800 --> 00:24:17.039
+Rizky Adityawarman: Making headache, my team in the customer service now today is, like, the tension is more like than 20 years ago, so it's.
+
+197
+00:24:17.040 --> 00:24:33.629
+anton yudin: I understand that. Do you think… you think it's because of why those customers are so demanding? Because of a lot of players in the market, a lot of companies, they know that they could ask another company at any moment, or something change in the mentality of the customer.
+
+198
+00:24:33.630 --> 00:24:50.259
+Rizky Adityawarman: Well, mentality, yes, because today, I mean, you must think about demography now in Indonesia. Today, the export department, import department in every company is young guys, between 25, 26 years old. The mindset is different.
+
+199
+00:24:50.260 --> 00:24:56.200
+Rizky Adityawarman: It's just only, you get your… this is the mental set Indonesia exported.
+
+200
+00:24:56.200 --> 00:25:01.120
+anton yudin: They got… they got used to the… they got used to the service, right? They lived in a new reality.
+
+201
+00:25:01.120 --> 00:25:04.350
+Rizky Adityawarman: They just want to say that they don't want excuses? They don't excuse it?
+
+202
+00:25:04.350 --> 00:25:05.230
+anton yudin: I just want to…
+
+203
+00:25:05.230 --> 00:25:07.990
+Rizky Adityawarman: Where's my cargo? Yes or no? That's it. They don't want…
+
+204
+00:25:07.990 --> 00:25:08.320
+anton yudin: Right.
+
+205
+00:25:08.320 --> 00:25:15.360
+Rizky Adityawarman: Yes, you could say, oh, the cargo is there, it's there, because it's a no. It don't say, where's my cargo? Because why? Because today.
+
+206
+00:25:15.700 --> 00:25:27.469
+Rizky Adityawarman: Exporter, when you export, goods to, all exported goods, down payment is 50%, okay? And 50% before loading the container.
+
+207
+00:25:27.470 --> 00:25:40.590
+Rizky Adityawarman: Okay? But some exporter, 50% or even 30% don't pay one, and then 50, 97% when the cargo is on the way to the POD, even when the cargo arrives at POD.
+
+208
+00:25:40.940 --> 00:25:52.339
+Rizky Adityawarman: For the rest for the payment. That's… that's the issue now today, because if the information is not valid, this is very not good for the cash flow for the exporter factory here.
+
+209
+00:25:52.520 --> 00:25:53.549
+Rizky Adityawarman: Nothing like that.
+
+210
+00:25:54.940 --> 00:26:14.160
+anton yudin: No, I understand that. And you said you provide… you can get the information from the board, you can easily track it, and then you provide it to the customer. You do it manually, right? So it could be, like, email or WhatsApp, just your managers, the workers, right? Yeah. Okay. And,
+
+211
+00:26:14.570 --> 00:26:21.529
+anton yudin: So that process… have you ever tried to automate that? Maybe some systems, you know, to get your own.
+
+212
+00:26:21.530 --> 00:26:21.950
+Rizky Adityawarman: Wow.
+
+213
+00:26:21.950 --> 00:26:22.670
+anton yudin: him.
+
+214
+00:26:22.820 --> 00:26:30.649
+Rizky Adityawarman: Yeah, we, we, we exactly on the… exactly that we, on the forwarding side business, we are using CargoWise.
+
+215
+00:26:30.700 --> 00:26:43.059
+Rizky Adityawarman: But, cargo-wise also reflect on the… on the shipping line, information, something like that. If you… cargo-wise is not connected with the shipping that you are using, that's useless, something like that.
+
+216
+00:26:43.210 --> 00:26:43.950
+Rizky Adityawarman: The thing is…
+
+217
+00:26:43.950 --> 00:26:54.279
+anton yudin: You use the cargo-wise, but you still have to fill everything, but manually, that's what you're saying. Okay, I understand that. Any,
+
+218
+00:26:54.970 --> 00:27:18.360
+anton yudin: If you don't mind, let's talk a little bit about the new… how to say that? Can you freight forward this? How often do you get the new partners? Like, new directions? So, you said, at the beginning of the conversation, you said you're going to Russia, you're thinking about the… increasing the amount of business connections, right? How often do you get the new…
+
+219
+00:27:18.520 --> 00:27:25.170
+anton yudin: directions, you, you open new, partnership, you know what I'm saying.
+
+220
+00:27:25.170 --> 00:27:33.669
+Rizky Adityawarman: Very simple, yeah, fairly simple. Swanseit Line LLC is, before we come shipping line, we are also freight forwarding logistics. That's why…
+
+221
+00:27:34.170 --> 00:27:42.070
+Rizky Adityawarman: Our… in our container, transit line, we should mention transit line as the freight forwarder and logistic, because
+
+222
+00:27:42.070 --> 00:27:56.460
+Rizky Adityawarman: before shipping line, or since 2001, we are forwarding. That's why, even we are… already have a new festival or something like that, transit line, but anyway, it's very good for us, because transit line, we are trying to also.
+
+223
+00:27:56.460 --> 00:28:06.600
+Rizky Adityawarman: To improve our service to our customer, because if you're going to my website, Transit Line, we cannot only tracking, only tracking for the customer.
+
+224
+00:28:06.620 --> 00:28:08.249
+Rizky Adityawarman: For Russia.
+
+225
+00:28:08.670 --> 00:28:22.289
+Rizky Adityawarman: Because, because, the, the, almost 100%, our export from China, also from Vietnam, Indonesia export almost 100%, is under FOB term.
+
+226
+00:28:22.670 --> 00:28:38.279
+Rizky Adityawarman: under a 4-bit terminal, not C and F. So, meaning that, we make, like, a transit line, our own company platform that, in Russia, of course, in Russia language, that the customer consignee can go to our inside
+
+227
+00:28:38.320 --> 00:28:43.930
+Rizky Adityawarman: platform on the used website, only a Russian company.
+
+228
+00:28:43.930 --> 00:29:02.350
+Rizky Adityawarman: to see about the tracking, and so on, so on. Now, today, I asked to my principal that, hey guys, I want to generally demanding, because my customer, also Indonesia, I want going to inside your website, Swanshitlan LLC Russia, something like that. I want to see where's the container
+
+229
+00:29:02.510 --> 00:29:13.609
+Rizky Adityawarman: ETD, departure, connecting festival, there's, like, in everybody's shipping line, over in the general or something like that. We don't want your only customer…
+
+230
+00:29:13.610 --> 00:29:27.140
+Rizky Adityawarman: in the site of Russia, only to know where it's the cargo, something like that. Which is that we want to cut bureaucracy with the email, by email information, something like that, loading confirmation, blah blah, no, I mean.
+
+231
+00:29:27.150 --> 00:29:42.999
+Rizky Adityawarman: That's why we are discussed concerned, but I think when you come in, it's very good, but I came between you, Anton, to my principal in Russia, something like that, to discuss about that, because today, for your information, Trustline is… we are… is improving a lot.
+
+232
+00:29:43.080 --> 00:29:48.299
+Rizky Adityawarman: We will see open surface, soon, to South Africa.
+
+233
+00:29:48.390 --> 00:29:49.030
+Rizky Adityawarman: We.
+
+234
+00:29:49.030 --> 00:29:49.410
+anton yudin: do it open.
+
+235
+00:29:49.410 --> 00:30:00.670
+Rizky Adityawarman: So the surface going to, let's say, going to Middle East, something like that, okay? And we also open the surface going to India. It's like a Breeze country, like Breeze country we want to open.
+
+236
+00:30:01.970 --> 00:30:03.460
+Rizky Adityawarman: So we step by step.
+
+237
+00:30:04.010 --> 00:30:28.890
+anton yudin: How do you… when you… so my question is, you answered this question, but I meant a little bit different, and I understand, so the logistic is complex, the business is changing, the markets are changing constantly, it's not that easy. Also, I understand the problem with the bureaucracy you mentioned. I get it. So, but my question was, you said you also act… your company acts as a freight forwarder, so meaning that
+
+238
+00:30:28.890 --> 00:30:40.860
+anton yudin: you sometimes need your own agents, right? Because opening the new markets, like Africa or Middle East, even though you provide A to Z, you know, door-to-door.
+
+239
+00:30:40.860 --> 00:30:45.330
+anton yudin: service. So you, you need, it's a…
+
+240
+00:30:45.330 --> 00:31:04.940
+anton yudin: other companies, right, to help you in the process. It's not that easy. You cannot… you cannot be the only one company working in all these markets. So, every time you need this agent, the company, to, I don't know, in a warehouse, in a port, somewhere, how do you find them? How do you get these new connections? Is it from your network, the people.
+
+241
+00:31:04.940 --> 00:31:05.620
+Rizky Adityawarman: Pia.
+
+242
+00:31:05.720 --> 00:31:17.190
+Rizky Adityawarman: We are using, usually… Well, you see, we are using by our network, something like that. We have, many networks in around the world, so, we… we can set the exclusive agent.
+
+243
+00:31:17.190 --> 00:31:30.889
+Rizky Adityawarman: So, sometimes we are using associative agent on the transit line, whether we're in Italy, something like that. So, we're using our networking, because today is the networking, something like that. Today, to be honest with you, every day I have many inquiries from Europe, something like that.
+
+244
+00:31:31.070 --> 00:31:40.300
+Rizky Adityawarman: to, to engagement from Indonesia, because today, why export Indonesia today is challenging, because the tariff.
+
+245
+00:31:40.570 --> 00:31:58.630
+Rizky Adityawarman: Indonesia already signed EU, SEPA agreement 0% tariff for Europe, and then also we have already 0% for EuroASEA. So it means that, export for Indonesia to EuroASEA, like Russia, Belarus, and so on, so on, will be 0% tariff already implemented this year. And then Europe.
+
+246
+00:31:59.010 --> 00:32:11.489
+Rizky Adityawarman: We start by next year, start 2027 for the zero tariff. When you see export from China, Vietnam to Europe, how much your tariff? Still, China, Vietnam get 15-20% tariff.
+
+247
+00:32:14.490 --> 00:32:27.699
+anton yudin: Oh, yeah. So you're saying you didn't have a lack of agents. You, you already have a lot of demand in markets. The question for you is just to get it together and work.
+
+248
+00:32:27.700 --> 00:32:39.339
+Rizky Adityawarman: We always open. I mean, Anton, we always open, so many agents want to work with us, we always open. We are not, we not close the door every one agent waiting, no.
+
+249
+00:32:39.340 --> 00:32:50.660
+Rizky Adityawarman: We're always transparent, we're working all the agents around the world, and we're transparent. I said, this is my buying, let's go, this is a good customer, how much your profit? We share together 50-50, that's it.
+
+250
+00:32:51.450 --> 00:32:56.869
+anton yudin: Okay, what is, sorry to ask too many questions.
+
+251
+00:32:56.870 --> 00:32:57.660
+Rizky Adityawarman: Yeah, yeah, sure, sure, please.
+
+252
+00:32:57.660 --> 00:33:01.719
+anton yudin: particular topic, but that's what our recent hypothesis, so we…
+
+253
+00:33:01.720 --> 00:33:02.420
+Rizky Adityawarman: We've been working…
+
+254
+00:33:02.420 --> 00:33:08.369
+anton yudin: on Hypothesis, and it's about the agents, and how straightforward there's finding the agents.
+
+255
+00:33:08.370 --> 00:33:17.700
+anton yudin: So, you said you're pretty open for the new companies. So, what is the requirement? Do you… and how does the process of,
+
+256
+00:33:17.700 --> 00:33:31.510
+anton yudin: compliance looks like. How do you check if that agent is… because, you know, it's a lot of companies around the world. You said the market is weird. A lot of companies struggling, they're closing. How do you know that this agent will be.
+
+257
+00:33:31.510 --> 00:33:50.639
+Rizky Adityawarman: Well, okay. Well, very simple, because now I'm, connecting in the uni, I'm connecting in the, Cardini, I mean, Indonesia Chambers and Commerce, okay? Every country in around the world, they have a Chamber of Commerce, then I was using my, I'm using my networking, networking around the world.
+
+258
+00:33:50.640 --> 00:33:52.510
+Rizky Adityawarman: I called my embassy.
+
+259
+00:33:52.510 --> 00:34:09.479
+Rizky Adityawarman: I call home Indonesia embassy around the world, something like that, how this, about this company, about this company, ABC, something like that, and how the background, something like that. Then, my, trade department in the Indonesia embassy to visit this guy, and then report to me. Then we make engagement, something like that.
+
+260
+00:34:09.710 --> 00:34:13.580
+anton yudin: Oh, I understand that. So, because you already have a big network, you've been working for.
+
+261
+00:34:13.580 --> 00:34:13.979
+Rizky Adityawarman: 20 years.
+
+262
+00:34:13.980 --> 00:34:17.749
+anton yudin: You, one way or another, you build the company, and you can.
+
+263
+00:34:17.750 --> 00:34:18.080
+Rizky Adityawarman: Yeah.
+
+264
+00:34:18.080 --> 00:34:20.979
+anton yudin: Right. Yeah. Okay.
+
+265
+00:34:21.699 --> 00:34:27.330
+anton yudin: I get it. So, let me… give me just a second, I'll check my.
+
+266
+00:34:27.360 --> 00:34:28.100
+Rizky Adityawarman: Hmm.
+
+267
+00:34:31.670 --> 00:34:38.209
+anton yudin: So maybe a couple questions about the cargo-wise. I know that software… we know that software, it's actually…
+
+268
+00:34:38.219 --> 00:34:40.309
+Rizky Adityawarman: What was Edward is losing?
+
+269
+00:34:40.310 --> 00:34:50.079
+anton yudin: Yeah, yeah, yeah, yeah, yeah. Is it… on a scale from 1 to 10, how much are you satisfied with the functionality? Is it working good for you?
+
+270
+00:34:50.080 --> 00:34:53.069
+Rizky Adityawarman: I don't have any problems. To be honest with so many.
+
+271
+00:34:53.070 --> 00:34:57.279
+anton yudin: With the cargo-wise. Any, any, any, anything to improve, you know.
+
+272
+00:34:57.280 --> 00:34:58.949
+Rizky Adityawarman: Why is Scala a scaling one?
+
+273
+00:34:58.950 --> 00:34:59.979
+anton yudin: Well, for you.
+
+274
+00:34:59.980 --> 00:35:08.949
+Rizky Adityawarman: Well, I think for the scale 1 until 10, I said 7, something like that, because there are many instructions… to be honest with you.
+
+275
+00:35:08.950 --> 00:35:20.780
+Rizky Adityawarman: When you make some system, you must come back in that internal, because one fret forwarder to another thread folder will be a different problem, will be a different process. So, the thing is.
+
+276
+00:35:20.780 --> 00:35:24.140
+Rizky Adityawarman: The programmer must be follow what you customize.
+
+277
+00:35:24.610 --> 00:35:25.430
+Rizky Adityawarman: Because if you ever
+
+278
+00:35:25.840 --> 00:35:32.599
+Rizky Adityawarman: Remember, as a platform, you can customize that you have the platform, like SAP lah, like your program SAP.
+
+279
+00:35:32.670 --> 00:35:45.390
+Rizky Adityawarman: everybody is the factory in using SAP, but SAP in here in Indonesia, you cannot implement all the factory using SAP system. That's why, for me, for my side about the platform, it's come back that
+
+280
+00:35:45.390 --> 00:36:04.169
+Rizky Adityawarman: like, you must sit down with the frick forwarder, what they customize, when do you need day-to-day, something like that, the need, the function, because we cannot do, in general, something like that. That's why, for me, for my side, my opinion, when you, offer a customer something, then you must be to see the customer need. That's it.
+
+281
+00:36:06.590 --> 00:36:07.700
+Rizky Adityawarman: option, and a customer.
+
+282
+00:36:07.700 --> 00:36:09.459
+anton yudin: It's, so…
+
+283
+00:36:09.680 --> 00:36:17.560
+anton yudin: Yeah, I understand that. So the functionality that you're, looking for, it's about your local processes.
+
+284
+00:36:17.560 --> 00:36:18.680
+Rizky Adityawarman: Right.
+
+285
+00:36:18.680 --> 00:36:20.429
+anton yudin: Access, about the accounting, right?
+
+286
+00:36:20.430 --> 00:36:21.339
+Rizky Adityawarman: Yeah, it's great, great.
+
+287
+00:36:21.340 --> 00:36:40.870
+anton yudin: common. It's not… that process is hard, because as you said, CargoWise and the different platforms, they're selling around the world, and every country has its own rules, and it's accounting, it's always problematic. That's why you, you, you said 7 out of 10, right? Not 10.
+
+288
+00:36:42.310 --> 00:36:44.870
+anton yudin: Okay,
+
+289
+00:36:45.120 --> 00:36:52.879
+anton yudin: Natali, do you… any chance you have any questions? So, I have a couple, but I just need a second to get my thoughts together, so to process what the…
+
+290
+00:36:53.180 --> 00:36:54.889
+Cargo Integrator: No, I have no questions, Santana.
+
+291
+00:36:56.290 --> 00:37:00.149
+anton yudin: Sorry, Vitaly is not… is not feeling well today, he's… and plus, it's early morning in the.
+
+292
+00:37:00.150 --> 00:37:02.370
+Rizky Adityawarman: Oh, okay.
+
+293
+00:37:02.530 --> 00:37:04.409
+anton yudin: Sorry to bother you.
+
+294
+00:37:05.640 --> 00:37:12.010
+anton yudin: Yeah, let me check just a second. We're talking about the agents, and
+
+295
+00:37:24.700 --> 00:37:26.250
+anton yudin: Is it,
+
+296
+00:37:28.020 --> 00:37:36.250
+anton yudin: Is it a big company? How many people, how many people in your company work, not in general, just involved in operations? How many, like.
+
+297
+00:37:36.250 --> 00:37:43.249
+Rizky Adityawarman: Well, in Indonesia, I have about 85 people, okay, 85 people.
+
+298
+00:37:43.250 --> 00:37:44.660
+anton yudin: Together, it's the, the, the…
+
+299
+00:37:44.660 --> 00:37:45.810
+Rizky Adityawarman: Yeah, all over the bridge.
+
+300
+00:37:45.810 --> 00:37:49.649
+anton yudin: 5 people. And how many, how many of them involved in the…
+
+301
+00:37:49.940 --> 00:37:51.020
+Rizky Adityawarman: Well, in the…
+
+302
+00:37:51.020 --> 00:37:52.409
+anton yudin: with the orders.
+
+303
+00:37:52.610 --> 00:38:02.339
+Rizky Adityawarman: was, I think we only, in customer service, we have about 15 people for all the brands, something like that, 15 people, one pipe.
+
+304
+00:38:02.380 --> 00:38:15.040
+Rizky Adityawarman: Okay, and then, well, exactly that we… because we are many, many, many, so many, I think we are handling more than 10 NPOCC, 10 more than N3CC.
+
+305
+00:38:15.040 --> 00:38:20.640
+Rizky Adityawarman: And then we handle about 4 brand shipping lines, like Amirot Shipping Line, we had as the agent.
+
+306
+00:38:20.640 --> 00:38:41.060
+Rizky Adityawarman: CKLine, Transit Line LLC, and then we also, agent of the Sajak for the containers project, something like that. So, that's the thing that's, in our group, because, I can say that our group is in niche market on the freight forwarding agency business, because we.
+
+307
+00:38:41.060 --> 00:38:43.470
+Rizky Adityawarman: Fairly, large in the depot.
+
+308
+00:38:43.530 --> 00:38:59.100
+Rizky Adityawarman: We have, two depots, biggest in Indonesia, in Jakarta, but capacity is 7,000 bucks in Jakarta, and then we have people also in Medan, we have people also in Schwabaya. That's the thing, something like that.
+
+309
+00:38:59.270 --> 00:39:03.879
+anton yudin: And all these 15 people, do they work in cargo-wise, or only a few.
+
+310
+00:39:03.880 --> 00:39:16.020
+Rizky Adityawarman: Only 10 people, only 5, only 5, only 5, 6 people, they're using cargo-wise. And the rest, and, we, we do still, I mean, you know, like, back and forth, and even, even, yeah, using the…
+
+311
+00:39:16.130 --> 00:39:28.859
+Rizky Adityawarman: In shipping line, for the freight forwarding, you are using Merch Line, MSC, also with the Emirate, and also with CMA in Harpacloid in OneLine. Usually, we are using, mainly using the system, something like that, might just…
+
+312
+00:39:28.860 --> 00:39:36.399
+anton yudin: You're using a different system, and in this case, you never put this cargo, you don't duplicate that in your system, right?
+
+313
+00:39:36.400 --> 00:39:37.810
+Rizky Adityawarman: Yeah, yeah, yeah, yeah.
+
+314
+00:39:38.060 --> 00:39:52.230
+anton yudin: What about the records and the data at the end of the month, at the end of the period, right? You want to see the numbers. Who's in charge? Is it your finance team or accountants?
+
+315
+00:39:52.230 --> 00:39:54.069
+Rizky Adityawarman: Well, this information.
+
+316
+00:39:54.070 --> 00:39:54.760
+anton yudin: Right?
+
+317
+00:39:54.760 --> 00:40:11.290
+Rizky Adityawarman: Well, together, we… today, currently, we are doing with the finance system, okay? So the process, when they get the info is, the info is from the sales, they will put the… the booking, the result, the profit, and the containers, and then finance will be resolved.
+
+318
+00:40:11.290 --> 00:40:16.220
+Rizky Adityawarman: Every monthly, how many to use, how many profit and loss, I mean.
+
+319
+00:40:16.430 --> 00:40:39.109
+anton yudin: Yeah, yeah, yeah, I mean, these people, do they gather information across the different systems, right? Right? And in the cargo-wise, you only have those orders that are not involved in any systems, right? If you work with a company, they don't provide the platform. Okay. Yeah. No, I think I understand that. I get the entire picture. Yeah.
+
+320
+00:40:39.370 --> 00:40:50.440
+anton yudin: I don't know, I, the thing is, the questions about the software, and why I'm a little bit confused, let me explain. Usually people, they don't… they don't use… they either use the software we don't know.
+
+321
+00:40:50.460 --> 00:41:05.459
+anton yudin: Or they didn't use the software at all, so the process is more complex, and when you said cargo-wise, you answered about 20 questions. That's why I was, you know, I needed time a little bit to rearrange my list of questions.
+
+322
+00:41:06.150 --> 00:41:06.720
+Rizky Adityawarman: Hmm.
+
+323
+00:41:06.720 --> 00:41:10.600
+anton yudin: And that's why, because we know this program very well. Yeah.
+
+324
+00:41:11.360 --> 00:41:20.860
+anton yudin: Okay, I think, we have about 10-15 minutes left, but I don't have any more questions, Dolly. I think we could, wrap it up.
+
+325
+00:41:21.960 --> 00:41:24.549
+Cargo Integrator: Actually, I have a couple of questions.
+
+326
+00:41:24.750 --> 00:41:25.319
+Rizky Adityawarman: Sure, sure.
+
+327
+00:41:25.810 --> 00:41:30.559
+Cargo Integrator: First of all, I excuse Risky for my work.
+
+328
+00:41:30.560 --> 00:41:32.160
+Rizky Adityawarman: Yeah, still get over.
+
+329
+00:41:32.160 --> 00:41:34.290
+Cargo Integrator: So, throughout the day.
+
+330
+00:41:36.130 --> 00:41:42.190
+Cargo Integrator: Maybe, in your conversation with them.
+
+331
+00:41:42.420 --> 00:41:43.490
+Cargo Integrator: Thank you.
+
+332
+00:41:43.730 --> 00:41:49.659
+Cargo Integrator: Told about it, but, could you please tell me about your main goal, in your business today?
+
+333
+00:41:50.110 --> 00:41:54.990
+Rizky Adityawarman: Okay, very simple, because today, I'm in position on a niche market.
+
+334
+00:41:55.100 --> 00:42:13.730
+Rizky Adityawarman: I'm not come back to see, like, Forum, like, Mercline, MSC, like, 20 years ago. We go in this market, that's why I'm fully focused in the country like Russia, Belarus, like BRICS country, something like that, for the exports and the import. And again, finally, the result is, gross profit. That's it.
+
+335
+00:42:14.130 --> 00:42:14.859
+Rizky Adityawarman: an extent.
+
+336
+00:42:14.860 --> 00:42:15.280
+anton yudin: Right.
+
+337
+00:42:15.280 --> 00:42:17.459
+Rizky Adityawarman: I go to the market. Yeah.
+
+338
+00:42:17.460 --> 00:42:18.340
+anton yudin: And, it's fine.
+
+339
+00:42:18.340 --> 00:42:20.560
+Rizky Adityawarman: Why I'm speaking about Russia?
+
+340
+00:42:20.990 --> 00:42:28.830
+Rizky Adityawarman: your country is 150 million people, okay? And then, still grow, for the market from Indonesia.
+
+341
+00:42:28.880 --> 00:42:47.679
+Rizky Adityawarman: To sell our product, and also Russia also good for the sale, cargo to Southeast Asia market. We are in mutual, business situation, something like that, with the… what… whatever we got the intention, geopolitics, I don't care. But the thing is.
+
+342
+00:42:47.680 --> 00:42:53.690
+Rizky Adityawarman: Today, between, our Indonesia and Russia is very good, because, why that…
+
+343
+00:42:53.800 --> 00:43:05.350
+Rizky Adityawarman: Because why? Okay, number one, for example, Indonesia. Number one, destination country where export is China, even import air coming from China. Number two, you are U.S, okay? Import also coming from US.
+
+344
+00:43:05.350 --> 00:43:06.630
+Cargo Integrator: I mean, United States?
+
+345
+00:43:07.050 --> 00:43:12.789
+Rizky Adityawarman: Yeah, number two, yeah, USA, okay. Number three, we go, like, India market, number one.
+
+346
+00:43:12.790 --> 00:43:13.309
+Cargo Integrator: I'm doing it.
+
+347
+00:43:13.310 --> 00:43:18.129
+Rizky Adityawarman: Church with India. And then, number 4 is Europe. Even Europe, let's say like this.
+
+348
+00:43:18.870 --> 00:43:21.260
+Rizky Adityawarman: I have been almost 26 years.
+
+349
+00:43:21.430 --> 00:43:38.540
+Rizky Adityawarman: Europe, almost, how many people? 100 people, 700 million people, 800 million people. But my market size export for Indonesia, only 5,000 tiers per week. Since 25 years I was in Sydney, until now, it's the market's flat. But when I go to Vietnam, I'm not compared with China.
+
+350
+00:43:38.550 --> 00:43:42.919
+Rizky Adityawarman: Vietnam, in one week, they can do 35,000 per week.
+
+351
+00:43:43.400 --> 00:43:49.809
+Rizky Adityawarman: Then, we already signed EU CEPA agreement zero time. Should be next year.
+
+352
+00:43:50.110 --> 00:43:57.129
+Rizky Adityawarman: Our export volume to Europe must be increased by maybe 3 times or 4 triple, at least 25,000 tiers per acre.
+
+353
+00:43:57.270 --> 00:44:10.379
+Rizky Adityawarman: And then we have Newport coming, already starts this year. Capacity is almost 7.5 million TU, so meaning that the vessel, the deep, almost 70 meters.
+
+354
+00:44:10.380 --> 00:44:20.979
+Rizky Adityawarman: The vessel post-Panamas, like, 16,000 teams can enter this, port without, transit in Singapore anymore. So, our product, Expo, will be competitive.
+
+355
+00:44:21.320 --> 00:44:39.620
+Rizky Adityawarman: Also, from Indonesia, we can go directly to Russia, even to St. Petersburg, to call in this port. Only 145 kilometers away from Jakarta port, something like that. So… so we don't want to transit anymore in Singapore anymore for this one. That's why, that's why in Union Chamber today.
+
+356
+00:44:39.750 --> 00:44:43.609
+Rizky Adityawarman: Indonesia, I actually… I told you about demographic Indonesia.
+
+357
+00:44:43.740 --> 00:44:47.579
+Rizky Adityawarman: Indonesia export weekly basis about 90…
+
+358
+00:44:47.630 --> 00:44:56.599
+Rizky Adityawarman: 1,000 TUs per week. 91,000 ts per week. It means about 4.7 million TU per year export by containerized, okay?
+
+359
+00:44:56.610 --> 00:45:12.599
+Rizky Adityawarman: Imports, we are, let's say, almost close 90,000 TU weeks, almost 4.6 million TU per year. So, meaning that export-import, we call about 9.3 million TU, export-import from Indonesia, from to around the world, something like that.
+
+360
+00:45:12.810 --> 00:45:19.030
+Rizky Adityawarman: And then domestic, domestic side, as you see Indonesia, many islands, you know, we are the 70th island in the world.
+
+361
+00:45:19.030 --> 00:45:19.370
+anton yudin: Yep.
+
+362
+00:45:19.370 --> 00:45:28.830
+Rizky Adityawarman: Domestic by continental-wise, Indonesia is about 10 million, so meaning our domestic still higher capital than exports.
+
+363
+00:45:29.380 --> 00:45:30.999
+anton yudin: Yeah, we understand that.
+
+364
+00:45:31.000 --> 00:45:36.360
+Rizky Adityawarman: Yeah, and then about demographic Indonesia, we are 55%
+
+365
+00:45:36.580 --> 00:45:40.559
+Rizky Adityawarman: Our GPDDP is coming from the consumption local.
+
+366
+00:45:40.890 --> 00:45:56.360
+Rizky Adityawarman: Export still only 30% by content rise going to the GDP. Now, with a situation like this, we want to push export, but whilst the target is more medium enterprise. That's why my government is very,
+
+367
+00:45:56.740 --> 00:46:09.429
+Rizky Adityawarman: Ambitious to increase the export, especially for the small-medium enterprise, with the tax holiday, with, not, tax the imports 0% for the import tax.
+
+368
+00:46:09.580 --> 00:46:26.450
+Rizky Adityawarman: We have open Newport Batimban, we import, we open, everybody is, foreign direct investment to come to see the port, and so on and so on, something like that. That's the, the, the, the kill here, something like that. Understand, so many.
+
+369
+00:46:26.450 --> 00:46:30.459
+anton yudin: Yeah, we… I think we get it. Yeah, you feel… there's a…
+
+370
+00:46:30.790 --> 00:46:31.160
+Rizky Adityawarman: Yeah.
+
+371
+00:46:31.160 --> 00:46:34.899
+anton yudin: Sorry, I feel like there's a little bit delay. Sorry, I interrupted you because of the.
+
+372
+00:46:34.900 --> 00:46:35.580
+Rizky Adityawarman: Station is gonna be.
+
+373
+00:46:35.580 --> 00:46:37.430
+anton yudin: Keep going. Keep going.
+
+374
+00:46:37.430 --> 00:46:39.290
+Rizky Adityawarman: Because still that…
+
+375
+00:46:39.290 --> 00:47:02.719
+anton yudin: No, I was gonna… I was gonna say, you… you… based on what you said, you feel the potential, because you said the domestic market is bigger than the expert market, and it's naturally, considering the size of Indonesia and how many people live there, it's not the ideal situation, so you have the potential in the expert, right? But what is the… what does stop you? Is it regulation?
+
+376
+00:47:03.060 --> 00:47:07.279
+anton yudin: So, what's the biggest problem in this intention? So, you, you would like to…
+
+377
+00:47:07.280 --> 00:47:08.200
+Rizky Adityawarman: We twisted.
+
+378
+00:47:08.200 --> 00:47:09.359
+anton yudin: Exploit and work more.
+
+379
+00:47:09.360 --> 00:47:28.710
+Rizky Adityawarman: Well, the thing is, the problem in Indonesia is in the eyes of the investor, many foreigners, but logistic costs. Our logistic cost is still high, or something like that. Because now, today, you know, our population, closely 280 million people. You see Indonesia, you see Jiafa Island, it's very small.
+
+380
+00:47:28.710 --> 00:47:40.130
+Rizky Adityawarman: But almost 160 million people live in Jaffa Island. You see Sumatra, 6 million. You see Kalimantan, you see Papua. Then you want to make world ecosystem
+
+381
+00:47:40.130 --> 00:47:53.189
+Rizky Adityawarman: logistics site in one place. Like, I said what Patingban is now the new port, because this Patingban will be biggest industrial ever in Indonesia, because this is new factory, new industrial.
+
+382
+00:47:53.750 --> 00:48:05.819
+Rizky Adityawarman: factory, something like that, a new industrial ecosystem, close to the port. Because why? In the past, when you want to build something, our government always, like, how many people living in Bacasi?
+
+383
+00:48:05.940 --> 00:48:08.030
+Rizky Adityawarman: 300 people, you make factory.
+
+384
+00:48:08.180 --> 00:48:10.440
+Rizky Adityawarman: How many people there? You manufacture it.
+
+385
+00:48:10.440 --> 00:48:33.809
+Rizky Adityawarman: Same, like, you were in Germany, when I was, experience, when I was first time to Germany, this key one, going to, which, area, factory do you want? If you're going to plywood factory, you go to Bremen and Bremerhaven, and then you can see all the factory, plywood over there. If you're going to… if you're going to, Chemical industry, go to industry in the course with the border with Austrian.
+
+386
+00:48:33.880 --> 00:48:42.430
+Rizky Adityawarman: Australian country, something like that. That's Indonesia today. Now, today, we're making, industrial close to hub with the logistic ecosystem.
+
+387
+00:48:42.540 --> 00:48:48.610
+Rizky Adityawarman: That's why BYD FinCast is open in Patimban, close to in Subang, because very close with the port.
+
+388
+00:48:48.780 --> 00:48:49.870
+Rizky Adityawarman: Something like that.
+
+389
+00:48:50.670 --> 00:48:53.480
+Rizky Adityawarman: This is what they… they… the challenge that
+
+390
+00:48:53.480 --> 00:49:15.280
+Rizky Adityawarman: I'm sure Indonesia, we will, we, we will make, we can reduce the logistic, industry, something like that, especially logistics costs, something like that. That's why we want to make, make a long haul, we, we don't want to transit anymore in Singapore, whether we're going to U.S, if we're going to Russia, it will go into.
+
+391
+00:49:15.280 --> 00:49:19.639
+Rizky Adityawarman: Europe, something like that. Then we want to increase volume, that's why.
+
+392
+00:49:19.650 --> 00:49:34.680
+Rizky Adityawarman: Indonesian chamber, with your everybody chamber, we make a charge 0%. Like, you, Russia, export granite 0%. I export to Russia 0%. This is what we are. Now, with Brazil, we are also 0%. With,
+
+393
+00:49:34.680 --> 00:49:47.459
+Rizky Adityawarman: With, Europe already 0%. In U.S, we are sticking, we're still 15%, but some community, like cocoa, tea, palm oil, apparel, they're not making. In U.S, we get 0% tariff, even.
+
+394
+00:49:47.460 --> 00:49:50.880
+anton yudin: Yeah, I've seen that. You posted about it on LinkedIn.
+
+395
+00:49:50.880 --> 00:49:51.310
+Rizky Adityawarman: I've seen the.
+
+396
+00:49:51.310 --> 00:49:55.479
+anton yudin: post on your page, yeah, yeah, I know what you're talking about, the Arabs.
+
+397
+00:49:56.260 --> 00:49:57.710
+anton yudin: That's the same player.
+
+398
+00:49:57.710 --> 00:50:13.599
+Rizky Adityawarman: Because while I think that, yes, the IT ecosystem in logistics fairly, especially with the together with AI, from me, from my side, as the expertise, I need this help very full. Because we want to see everything, one click, everybody knows about the source.
+
+399
+00:50:13.680 --> 00:50:31.779
+Rizky Adityawarman: One click, everybody is connecting, something like that. Like UAI. Today, when you went to see the platform, how many followers this customer from Russia imported, we just go to AI, whatever, AI co-pilot, or something like that, and you can see everything, boom, the numbers and so on, so on, something like that. This is what you want to connect it.
+
+400
+00:50:31.780 --> 00:50:38.769
+Cargo Integrator: I'm sorry, I have one more question. Yeah. I'm afraid that we, we, can,
+
+401
+00:50:39.570 --> 00:50:43.279
+Cargo Integrator: We should, go to next, meeting with our phone.
+
+402
+00:50:43.280 --> 00:50:45.540
+anton yudin: Yeah, yeah, yeah, we have another meeting in 5 minutes, so we'll…
+
+403
+00:50:45.540 --> 00:50:46.619
+Rizky Adityawarman: Oh, good, yo, yo, yo, yo.
+
+404
+00:50:46.620 --> 00:50:58.989
+Cargo Integrator: I have one more question. It would be very interesting. What is the most channel communication between all participants' supply chain today, in your mind?
+
+405
+00:50:58.990 --> 00:51:09.139
+Rizky Adityawarman: Oh, well, usually we have the many associations, we have many associations. Usually, if anything, we… we just, we have association forwarding, association line.
+
+406
+00:51:09.240 --> 00:51:28.260
+Rizky Adityawarman: AGST port, we always community. Indonesia is very well in the community, so we have… if you want to make one platform, we inform the whole association together in business online meeting, something like that, then we must make agreements, something like that, it's done, something like that. It's very easy in Indonesia, exactly, when you have the…
+
+407
+00:51:28.260 --> 00:51:37.760
+anton yudin: Risky, Risky, sorry to interrupt you. I think, Vitaly, did you ask about the, we were asking about, technically, how does it work, right? Of course, what do you…
+
+408
+00:51:37.760 --> 00:51:39.010
+Cargo Integrator: Is it, is it…
+
+409
+00:51:39.010 --> 00:51:48.269
+anton yudin: WeChat, WhatsApp, because, you know, we asked this question because we, recently, every messenger is blocked in Russia, and it's,
+
+410
+00:51:48.270 --> 00:51:48.980
+Rizky Adityawarman: Oh, okay.
+
+411
+00:51:48.980 --> 00:51:51.880
+anton yudin: So that's why we ask you, like, technically, how do you communicate?
+
+412
+00:51:51.880 --> 00:52:00.410
+Rizky Adityawarman: Well, today, to be honest with you, because I'm a Russian company, because I'm still using WhatsApp, something like that, and email, that's it.
+
+413
+00:52:00.410 --> 00:52:03.690
+anton yudin: What's help? Okay, and of course, email a lot, right?
+
+414
+00:52:03.690 --> 00:52:04.259
+Rizky Adityawarman: Yes, in my life.
+
+415
+00:52:04.260 --> 00:52:24.029
+anton yudin: Okay. No, I think, I think we got the entire picture. It's, thanks so much for being here, and I'll send you, after this meeting, when we finish, I'll send you the information either on LinkedIn or email, maybe WhatsApp, sure. We'll see which one is working. So, with the details about,
+
+416
+00:52:24.230 --> 00:52:25.200
+anton yudin: Proceed.
+
+417
+00:52:25.260 --> 00:52:28.679
+Rizky Adityawarman: But you stay in… you stay in Russia, or stay in where?
+
+418
+00:52:29.560 --> 00:52:37.660
+anton yudin: Yeah, we're staying in Russia right now, all our companies, so we live in different cities. Recently, we participated France-Russia. It's a big example.
+
+419
+00:52:37.660 --> 00:52:39.639
+Rizky Adityawarman: Okay, okay, okay, okay.
+
+420
+00:52:39.640 --> 00:52:51.860
+anton yudin: Yeah, yeah, yeah. Also, I think that's why my partner, Vitaly, he got sick, because we were talking non-stop, 3 days, different, a lot of people, a lot of coffee, it was kind of exhausting, yeah.
+
+421
+00:52:51.860 --> 00:53:02.060
+Rizky Adityawarman: But Anton, if you want to, make us, discuss with Transit Line, I can give you research on the, my, my, my,
+
+422
+00:53:02.060 --> 00:53:02.460
+anton yudin: Okay.
+
+423
+00:53:02.460 --> 00:53:19.200
+Rizky Adityawarman: the transit line. Freddie, we are open, because today, transit line is fairly, my team is fairly, increased about, we want to improve the market, something like that. You can go ahead to discuss. It's fairly more than welcome, something like that. And I know my.
+
+424
+00:53:19.200 --> 00:53:22.560
+anton yudin: Okay, thank you so much. Yeah, we appreciate it. Thank you so much.
+
+425
+00:53:22.560 --> 00:53:29.529
+Cargo Integrator: That is great. Thank you so much. Actually, I know, I know, I know, owner, of Transit Lines,
+
+426
+00:53:29.530 --> 00:53:30.210
+Rizky Adityawarman: Oh, okay.
+
+427
+00:53:30.210 --> 00:53:30.830
+Cargo Integrator: hot bottles.
+
+428
+00:53:30.830 --> 00:53:36.450
+anton yudin: Yeah, we've been… we've been for many years in this industry, we know a lot of people, so…
+
+429
+00:53:36.450 --> 00:53:37.000
+Cargo Integrator: Yes.
+
+430
+00:53:37.420 --> 00:53:50.539
+Cargo Integrator: That's funny. But now we're interested in, actually, Asia, South, South Asia, countries, and, Egypt, Africa, and, India.
+
+431
+00:53:50.770 --> 00:53:58.190
+anton yudin: Yeah, we're also looking for new markets. We're expanding. We would like to expand the geography of our interviews, too, so…
+
+432
+00:53:58.320 --> 00:54:00.590
+anton yudin: Okay, once again, thank you so much.
+
+433
+00:54:00.590 --> 00:54:02.339
+Rizky Adityawarman: Thank you so much, yeah. Thank you, I did.
+
+434
+00:54:02.340 --> 00:54:04.389
+Cargo Integrator: Thank you so much. Thank you for this business.
+
+435
+00:54:04.390 --> 00:54:08.770
+Rizky Adityawarman: Thank you. See you so much. Bye-bye. Bye.
+
+436
+00:54:10.500 --> 00:54:11.190
+Cargo Integrator: Duck.
+
+437
+00:54:13.710 --> 00:54:14.530
+Cargo Integrator: Here we go.
+
+438
+00:54:18.040 --> 00:54:18.780
+anton yudin: Mmm…
+
+439
+00:54:18.780 --> 00:54:19.410
+Cargo Integrator: Nope.
+

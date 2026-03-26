@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cargo AI Research 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Cargo AI Research / 2026</p>
+          <h1>Discovery Dashboard</h1>
+          <p class="lede">
+            Живой viewer для recurring jobs, pains, success criteria, bottlenecks, PMF-сигналов и year-to-year comparison
+            между 2025 и 2026.
+          </p>
+        </div>
+        <div class="hero-meta" id="hero-metrics"></div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <div class="sidebar-block">
+            <h2>Быстрый срез</h2>
+            <div class="mini-list" id="top-overview"></div>
+          </div>
+
+          <div class="sidebar-block">
+            <h2>Навигация</h2>
+            <label class="control-label" for="dashboard-search">Поиск по dashboard</label>
+            <input id="dashboard-search" class="search-input" type="search" placeholder="Например: profit, Excel, ETA" />
+            <p class="control-hint">Поиск фильтрует карточки и сравнительные блоки по заголовкам и содержимому.</p>
+            <div class="filter-pills" id="category-filters"></div>
+          </div>
+
+          <div class="sidebar-block">
+            <h2>Источники</h2>
+            <div class="source-list" id="artifact-list"></div>
+          </div>
+        </aside>
+
+        <section class="content">
+          <div class="section-head">
+            <h2>Ключевые паттерны</h2>
+            <p>Сначала самые частые и управленчески важные сигналы, затем подробный разбор по разделам и сравнение по годам.</p>
+          </div>
+
+          <section class="panel filter-section" data-category="executive">
+            <div class="panel-header">
+              <h3>Executive Summary</h3>
+              <p>Короткая управленческая выжимка для founders и PMs по recurring patterns и изменению картины между 2025 и 2026.</p>
+            </div>
+            <div class="executive-grid" id="executive-summary"></div>
+          </section>
+
+          <section class="panel filter-section" data-category="comparison">
+            <div class="panel-header">
+              <h3>Year-to-Year Comparison</h3>
+              <p>Сравнение ключевых сигналов между 2025 и 2026 прямо в браузере.</p>
+            </div>
+            <div class="comparison-grid" id="comparison-summary"></div>
+          </section>
+
+          <section class="panel filter-section" data-category="core-jobs">
+            <div class="panel-header">
+              <h3>Recurring Core Jobs</h3>
+            </div>
+            <div class="card-grid" id="core-jobs"></div>
+          </section>
+
+          <section class="panel dual filter-section" data-category="success-pains">
+            <div class="subpanel" data-category="success-criteria">
+              <div class="panel-header">
+                <h3>Success Criteria</h3>
+              </div>
+              <div class="stack" id="success-criteria"></div>
+            </div>
+            <div class="subpanel" data-category="pains">
+              <div class="panel-header">
+                <h3>Recurring Pains</h3>
+              </div>
+              <div class="stack" id="pains"></div>
+            </div>
+          </section>
+
+          <section class="panel dual filter-section" data-category="solutions">
+            <div class="subpanel" data-category="current-solutions">
+              <div class="panel-header">
+                <h3>Current Solutions</h3>
+              </div>
+              <div class="pill-cloud" id="current-solutions"></div>
+            </div>
+            <div class="subpanel" data-category="workarounds">
+              <div class="panel-header">
+                <h3>Workarounds</h3>
+              </div>
+              <div class="stack compact" id="workarounds"></div>
+            </div>
+          </section>
+
+          <section class="panel dual filter-section" data-category="bottlenecks">
+            <div class="subpanel" data-category="top-bottlenecks">
+              <div class="panel-header">
+                <h3>Top Bottlenecks</h3>
+              </div>
+              <div class="stack" id="bottlenecks"></div>
+            </div>
+            <div class="subpanel" data-category="desired-outcomes">
+              <div class="panel-header">
+                <h3>Desired Outcomes</h3>
+              </div>
+              <div class="stack compact" id="desired-outcomes"></div>
+            </div>
+          </section>
+
+          <section class="panel filter-section" data-category="pmf">
+            <div class="panel-header">
+              <h3>PMF Hypotheses</h3>
+            </div>
+            <div class="hypothesis-grid" id="pmf-hypotheses"></div>
+          </section>
+
+          <section class="panel filter-section" data-category="documents">
+            <div class="panel-header">
+              <h3>Raw Artifact Sections</h3>
+              <p>Ниже можно быстро раскрыть исходные секции cross-analysis, pattern detection и PMF.</p>
+            </div>
+            <div class="artifact-tabs" id="artifact-tabs"></div>
+            <div class="artifact-sections" id="artifact-sections"></div>
+          </section>
+
+          <section class="panel filter-section" data-category="comparison-table">
+            <div class="panel-header">
+              <h3>Document Comparison</h3>
+              <p>Сравнение артефактов 2025 vs 2026 по разделам: то же, что в Excel, но уже прямо в dashboard.</p>
+            </div>
+            <div class="artifact-tabs" id="comparison-tabs"></div>
+            <div class="comparison-table-wrap" id="comparison-table"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

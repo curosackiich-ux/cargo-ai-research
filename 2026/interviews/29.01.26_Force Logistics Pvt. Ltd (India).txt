@@ -1,0 +1,293 @@
+2026-01-29 17.28.17.MOV
+Спикер 5:
+Of course, they have to be your partner, your customer, your agent, or etc.
+Спикер 2:
+So, which means if I take this software, then I can communicate directly with the agent. So, if I communicate first time with any agent, so how this software will work for me? Should I communicate via email first, then I put the data into the software, then I can communicate? Or I can communicate directly via this software to the single person,
+or first time.
+Спикер 3:
+And I suppose Rekha asks and wonders how does it work when they start with our platform, whether they open an account for their partners themselves, or we should open an account to their partner on our site, how does it work?
+Спикер 5:
+We we have to create a new account for your agent for example and he will be able to access like Irina told you before just use correct link his login and the password and he will see all your message in the platform and also I
+want to tell you that you are able to add your email address directly and you.
+Спикер 2:
+Can receive all notifications to email since my question is maybe I am NOT correctly tell you my question so let me repeat my question again see my question is that first of all I have to ask a rate from a agent from China. I want to ask him that I need a rate, a quotation from China to Navashiva, 40 Haikus and the rate is 25 Metric Ton.
+So should I send this information via your software directly to them or should I send an email to them then we final the agent that we will give this booking to so-and-so agent or ABC agent and we don't want to give the XYJ agent.
+For example, if I ask five members for same query and one rate is very much good and very workable for me then I decide that I will give this booking to ABC company. Then I have to add that agent in your software or I can send a single query to five members directly through your software?
+This is my first question. I hope I'm clear right now.
+Спикер 5:
+Yes, right now we are currently developing a request mode, a calculation model, yes, and soon our users will be able to use it. You will be able to send all your requests to your agents and it will you know it doesn't matter they can work via Cargo Integrator and can not but you will use our platform to send the same request to all your agents okay
+Спикер 2:
+I can use your platform to send a request to all agents yes yes so there is any restriction that I can send only five member request I can send ten or infinity no no restrictions okay okay so I can send rate inquiry directly to your portal one more time sorry okay I can send a inquiry directly to your portal
+Right?
+Спикер 5:
+Inquire directly? Yes. Quotations. Yes.
+Спикер 2:
+Okay. So, okay. I'm clear now. Move ahead.
+Спикер 3:
+Okay. Thanks, Olga. If you have questions, feel free to ask more. They're very valuable. So, Irina, could you please go ahead with this chat dashboard where we communicate?
+Спикер 1:
+Yes, I'll show you part about communication and agents and clients. You see one of the biggest challenges in communication with agents. Agents don't want to log into new systems, especially in China, Turkey, or India. So interested for forcing agents to change their habits.
+We collect all communication in one place, with clients, with agents, with your employees and another department. Even if the agents use their usual channel, the information stays inside the systems. Next part is for client portal, where some clients ask some question, where is my cargo, what's the status, what next.
+They don't feel safe and don't fully trust the logistics provider. As a result, managers spend time not on sales or growth for logistics information, but on endless status updates for each client.
+The clients can status documents and history templates. This directly releases inbound requests and removes pressure from your team. This saves time and increases the company's capital.
+Спикер 3:
+I'm sorry to interrupt you. Could we stop here for a moment? Rekha, as you can see, Rina is demonstrating a client portal. Each of your client can have access to this portal in order to track the information about their cargoes. This is very convenient because in this way, you don't need to chat with them over WhatsApp. They can easily open their account on the smartphone and go away from WhatsApp. Don't be a headache afterwards.
+I have a question for you, Rekha.
+Спикер 2:
+This is the client's portal. This is the client's portal. Where any of the clients will meet their cargo bearers right now.
+Спикер 3:
+Yes, exactly. I have a question for you. Usually, what are usual questions from your customers that you have to work with? Besides, where is my cargo? What is the top 3 or top 5 questions that you usually receive from your clients day to day?
+Спикер 2:
+See, whenever we onboard a client, whatever he is exporting or importing, so we communicate them directly on table, what is his demand, after that we give service to him, see some client asking us that we want everything on whatsapp, we can't take email, we can't see email all the time.
+I don't have much more time. And some other clients want everything via email in return. So this depends on the client's requirement. We do everything on a case-to-case basis. So mostly I prefer that everything should be via email.
+The screenshot, where is your cargo, with every information should be on email so we don't want any mess at the time that we forgot we'll give you details on whatsapp so how we handle the shipments we give everything on email if client ask us on whatsapp we send him via email as well so if you telling me that client can directly see the software see I know my clients and the Indian clients.
+Some are very happy to see their cargo whenever they want. In the night, in the day, there is no time limit. So this is a good thing. And some clients are that everything will be on software. That's why whenever they want, they want everything on WhatsApp. So everything is on my side, that we have to give information every type, every time, every thing.
+So software is good.
+Спикер 3:
+I see. So does it mean that right now you do everything manually? If your client asks you, please update on the status of my cargo, you check it with the agents, right? Freight managers? No, no.
+Спикер 2:
+If we are taking everything from agent it should be a time differences so we track the cargo directly via shipping line website we put the cargo details container number or booking number or MDL number everything will be on there so we take a screenshot and directly send to the consignee via email or.
+Спикер 3:
+I see but anyway when you request information and when you resend it to your client you always use whatsapp or email in this way sometime you need to spend a lot of time to check history find that they need it yeah who is doing this thing how many people how many people are responsible for doing this
+on your team?
+Спикер 2:
+See, our CS team has. CS, customer service team, has doing these kinds of things. Tracking cargo, sending information to the client via email or whatsapp. So, they do these things. I see. In this sector, we can do IGM as well.
+Спикер 3:
+IGM, IGML. Anna, whether we can do this?
+Спикер 5:
+I want to add some information about this point. So, Rekha, we want to show you that we are able to give all your customers personal accounts, yes, and they can check relevant information about their cargoes online 24−7 and some of them will not ask you any questions, yes, because they will have all information into their phone, for example.
+But also I want to add that we are able to set to set up email notifications to them and you don't need to send a lot of emails. You can use Cargo Integrator for automatic notification system also.
+Спикер 2:
+So I have a question on that. Yes. May I?
+Спикер 5:
+Yes.
+Спикер 2:
+Okay so you tell me that you create an account for client yes so if we have hundred clients so you create hundred accounts yes all your customers will.
+Спикер 4:
+Have accounts, yes?
+Спикер 3:
+Separate accounts, yes. Each client, separate account. Separate information about their orders, yes.
+Спикер 2:
+Okay. So, through that portal he will log in and take all the information regarding the shipment. Yes. Okay, understood.
+Спикер 5:
+As you can see here, yeah for example information about cargo dimensions yes some documents and you know there is some actions to your customer for example you want he to send you commercial invoice or you want he to accept some information and i don't know maybe confirm airway bill for example yes
+and everything you can send via his account.
+Спикер ?:
+Okay.
+Спикер 5:
+Understood. Okay. Super. Let us show you one more function. Irina, can you help me? Let's show our automatic document generation.
+Cargo Integrator now supports automatic document generation based on system data. So Rekha, just imagine that all you need is to have information into appropriate fields and only click one button, just one button, and the document will create automatically. So here you can see how we create CMR document online, for example.
+Okay. We can use this system to create airway bill, bill of lading, issue your debit notes for your customers or something like that. Everything you want.
+Спикер 2:
+So this is the format, real format?
+Спикер 3:
+This is the template, but it's editable. You can change information inside it. Yes, of course. Yes.
+Спикер 6:
+Okay, we can change.
+Спикер 3:
+Yes, you can change.
+Спикер 5:
+I understand we have only 15 minutes more, yeah? Yes. Okay.
+Спикер 3:
+Irina, maybe there is something else we wanted to show to Rekha today in terms of functions. We covered documentation management, documentation generation, chat, client's portal, to swap information.
+Спикер 5:
+Irina, what do you think? Maybe the last function for today is that your agent can create his debit note directly through the platform. This is a tool for financial control.
+Спикер 2:
+My agent can create?
+Спикер 5:
+Yes, your agent can add his debit note, issue this document for you through the platform and you will have a notification about it and of course change status you can chat with.
+Спикер 2:
+Him you can ask something like that what if agent don't want to use this.
+Спикер 5:
+Software agent need to use this cargo integrator what if he doesn't want to.
+Спикер 2:
+What if he doesn't want okay as a post logistic we can use this software okay and we can ask our client to use this software this is easy to work for us we can save so much time we can send so many quotations we can call so this is good for us what about the agent if we are working in China we are working in Vietnam, they deny to use this software, they deny to send a debit note through this portal.
+So what's the solution?
+Спикер 5:
+We have just one solution right now. You can add your agent into the system, but you can make all operations by yourself. Okay yes so you have to of course to have communicate with him via emails and your chats but we hope that we are able to add your agents and to show them that the platform can be useful for them also.
+Yeah, yeah.
+Спикер 2:
+And it depends on that person that he or she can understand the software, then he will use the software. But only I understand the software I can understand, I can explain my team to use, I can force them to use this thing. Because this software can save our time. But about the China, I can send my query to the China, which I understand completely but about the agent, what they see, they deny.
+So I have to send them e-mail. This is my option, as you see.
+Спикер 3:
+As you said. In case they deny to use our platform, Rekha will still be sending information over e-mail, because agent may not understand how it works. Rekha, just in case your agent is really big, our team is ready to provide the training to help them join this platform and in this way help you to atomize this process of communication so remember we can give a training to your agent
+if it's really big and you really need him on our platform as an option.
+Спикер 2:
+So as you said training. So, will you give training to my team? How to handle? Yes, of course.
+Спикер 5:
+We are providing training, yes, for everybody, yeah.
+Спикер 3:
+Additional materials, tutorials, instructions, so it's not a problem, and you will collect this information to store it and have it like self-service manuals. That's great? Rekha, the time is almost over at the moment, and we know that we scheduled only one hour, and you're a really busy person on your team and we don't want to waste your time. What do you think if all this beauty of the features that we demonstrated today you could test yourself with your team and understand how it works? Try to generate a document, try to generate a quotation.
+What if we give you and your team a free trial through which you can experiment with the platform, ask more questions, and maybe even show to your managing director how this platform works because probably it might be useful for your team in the long run.
+What do you think of testing? What is the costing of this software? The software cost is free at the moment for a trial period. Once you are sure that the system works well for you, we are discussing the cost of the software individually because your company is not an enterprise level library. So that's why the price for your team will be set as a customizable one.
+It's a subscription based so you pay monthly which is really convenient. Small payments on monthly basis and you have access to the system.
+Спикер 2:
+Okay so free trial you are saying. So how many days we can use of free trial? About 20 days. 20 days free trial? Two decades.
+Спикер 3:
+Sorry? Two decades, 20 days. 20 days? Yes.
+Спикер 2:
+I said days.
+Спикер 3:
+If we're generating this trial, who will be in charge of trialing on your sidetrack? Are you and who else from your team?
+Спикер 2:
+Look, I will be… Definitely. And who will be, let me ask.
+Спикер 3:
+Because basically we will ask. Anna to help us to create this trial account, right? And for doing this, Anna will need some information, like the name of the person and his email. And maybe something else. So, Irina will send you two, three persons. Irina will send you over e-mail the information that we need from your site to create trial accounts.
+Спикер 2:
+Okay. Before create any account, let me talk to my boss regarding this meeting. If he tell me to create this trial account, then I will notify you through e-mail, then you create that account. Meantime, we, whatever we talk in this meeting, send me on this brief explanation on what email so that I can show my boss in the morning.
+Спикер 3:
+Okay. We will send you a brief about the system so that you could show it to your boss in the morning. Rick, what do you think if we could schedule another meeting with your boss where we could discuss a little bit about the system, and maybe also show him a platform? Because in this way, it seems that if he could understand the platform better, and could understand the value of this platform to his team and could really allow you to start testing.
+Спикер 2:
+Yeah. So send me that request as well on email. I will discuss all that with the boss. If he has time tomorrow or day after tomorrow, I will schedule your meeting with him as well.
+Спикер 3:
+Would be great. Thanks a lot for your help here.
+Спикер 2:
+He's a busy man, actually. So I need to discuss with him.
+Спикер 3:
+Yes, Mr. Girish. By the way, Rekha, when it comes to new partners in software or in some other ideas, how much time does it take usually to select a new partner or to select or purchase any vendor? So how much time does it take from Mr.
+Girish to decide on new solutions and buy them? What day it takes him, months or days or weeks, in case you realize that, yes, you like it?
+Спикер 2:
+Days days right he is not the person who takes so much time if he understand everything he thinks is workable for him it takes only days to decide should he buy or not and she's the main decision maker right sorry and he's the main decision maker right yeah he's the boss he is the main decision maker I am the I'm here on behalf of him.
+So I will explain everything tomorrow regarding this meeting, regarding the software. Basically, the software for the great forwarder, right?
+Спикер 3:
+Yes.
+Спикер 2:
+For consignee and stripper as well.
+Спикер 3:
+Yes, and for clients. Yes. All in one roof. Under one roof. Great.
+Спикер 2:
+Yes. It's a great software. I really appreciate you guys. This is a nice thing.
+Спикер 3:
+Yeah. Thanks a lot, Rick. We also appreciate a lot the time you spent with us. You're really, we're very sure you're a beautiful and smart lady. And the fact that you are doing a lot of things right now on your company proves how great your company is and how competitive you are right now in the market.
+So, as we agreed, we will follow up on our meeting, and providing information about our platform, requesting and suggesting a trial, and requesting another meeting with your boss, just to show him from the high level how it works, just to help him understand the very value, right?
+Спикер 2:
+If you already understand regarding the software, he is very well-known about this software. I guess someone from your team has already seen him. So he told me that you have to use this software, then you need to understand firstly that you can use this software or not. Then I will take a decision that should I buy or not.
+Because, yeah, yeah. Because for him, his team is more important. See, he can buy anything, right? Because he is a boss. But the thing has to use by colleagues. By the employees yes so understand level is depend on their capability if we can understand if we can use that software then he will be buy so as a whatever I have seen we can use the software I will tell him positively everything positive will reply to regarding this software.
+So let him decide what he said, and I'm sure that we will take another meeting as well, because I'm looking some part in import, and the serious part is most important. The documentation part, the PDF creation part, and HBL creation part, MBL creation part, that another team will handle.
+I'm not handling this part of, But I know very well how to handle this kind of thing. That's why I'm here to connect with you.
+Спикер 3:
+Super. Then, as long as we go, we are ready to create trial accounts to your colleagues and provide personal training to each of you from the day one of your trial and to show how each department of your company can work with our system, so that you could understand how to deal with the platform within your trial period. If your boss already told you that you should work with this system but before you should understand whether you are able to work with it.
+So we just need to agree on how we can help you here, Reka, and what kind of thing we should give you so that we could understand the platform better. As you could see, it's just within one click. One click for document generation, one click for document management, one click to update your client on the status of the cargo. Instead of doing all the things between Excel or
+2026-01-29 17.07.35.MOV
+Спикер 5:
+Is done inside this ERP. So this is the step where we start by you joining us. So if you don't mind, Irina and Anna, I would ask Rekha three more questions, and we could go further with the demonstration of the product. Rekha, that's great that you're having this ERP already in your team, because it means that you already know how this automation process works, right?
+You can upload documentation. Your team can communicate inside this ERP, download and upload documents, information, chats, and so on. When it comes to the functionality of this ERP, what are the main features that you can use there? Maybe you can generate new invoices, maybe you can chat and comment some information, maybe you can create new orders.
+What you can do inside this platform right now.
+Спикер 3:
+From ERP?
+Спикер 5:
+Yes.
+Спикер 3:
+Okay, so mostly we are doing generating invoice and for accounting purpose. Mm-hmm. But yet we are not using that software for pricing or sending quotation purpose.
+Спикер 5:
+Uh-huh. How do you work with this part? You have any other platform or you do it manually via email, messengers?
+Спикер 3:
+Yeah, I calculate all the things in Excel, Microsoft Excel, and then I put directly on the Outlook, that quotation. Or someone asks me, I create a. PDF and then I send that. So right now we are not using that software for calculation purpose or sales purpose.
+Спикер 5:
+So sales and communication with your customers is still going over email, right?
+Спикер 3:
+In emails, yeah.
+Спикер 5:
+Do you use any messengers as well? Whatsapp, telegram?
+Спикер 3:
+Whatsapp.
+Спикер 5:
+Okay, so basically communication between your company and your partner's clients is distributed across different platforms at the moment. ERP for documentation, right?
+Спикер 3:
+For invoice purpose and accounting purpose.
+Спикер 5:
+Accounting purpose, right? Messenger for communication and email for sending information on invoices, right? And Excel for sure. You're using it for generating or quotations. Okay. I see. So right now, the process is quite complex, I must say, right? So you need to use different channels, right? And from time to time, you distribute your focus as well, right?
+Sometimes it's really hard to get to stay focused.
+Спикер 3:
+Yeah, well, most of the time we get the inquiry via WhatsApp and clients want me the quotation on WhatsApp, only on the WhatsApp. How could I maintain that? What I talk with consignee? How could I maintain that? What the rate should I send in because I got to get the quotation in US dollar, I got the quotation in euro, I got the quotation in GBP.
+So I have to send all the quotation in INR only because we are Indian, I have to send the whole quotation in INR along with the origin charges, along with the destination charges, along with the cost rate. So, I have to calculate whole thing in the Excel, then I convert it in INR everything by putting exchange rate and then I send that.
+For example, if auction fee is 1000, I have to calculate by through the exchange rate and then I take the origin charges and x works charges and then destination charges. Everything I have to calculate and then I have to put in the Excel and then I have to send the Excel format. So it takes so much time.
+Спикер 5:
+You are doing so much work. Your company really is lucky to have you right now. I should pay you more. We will tell them to pay you more. We promise. We will tell them. By the way, with so many tasks right now, so many tasks on your side, what's the average monthly volume of shipments your company is currently processing?
+How many shipments or requests you can get?
+Спикер 3:
+We have so many shipments from various countries. So what are you exactly asking me? Country-wise or total monthly volume? Any country?
+Спикер 5:
+It would be nice if you could give a bit more for each part, country and volume, but what do you remember? At least what you remember.
+Спикер 3:
+Look, exact data I don't remember because everything is calculated by the operation site. Because I only have the data that which goes by me but other person is also handling some more data so they have other shipment but example I can tell you that we have 100 containers, 1,200 containers monthly.
+Спикер 5:
+100 containers so how.
+Спикер 3:
+Many one country mostly we have China mostly with import from China so most. Mostly volume is from China.
+Спикер 5:
+And the volume of containers, I've lost you, Rekha. Apologies. The voice was quite loud.
+Спикер 3:
+8,200 containers, 80.
+Спикер 5:
+1,800 containers, right? Yeah, yeah. And maybe I'm asking a very wrong question, but just to clarify it, as far as I remember, at the moment, your company, Forest Logistics, it's involved into different ways and types of freight management including air, including sea right now, and so on. When you're talking about this 800 containers, it's over sea, it's by air, by what means of transportation?
+What type of-.
+Спикер 3:
+I'm telling about import and export. Container, when I said container, it means 20GP or 40 high group mix, as well as for 40 flat rate, 20 reefer as well as OT containers everything I mixed because we don't have any specific
+container we don't have any specific handling experience we are handling everything we are handling a dry container reefer container OT containers as well as flexi bag container flat-rack containers so we are handling everything so I just mix to give you.
+Спикер 5:
+Example I see so does it mean that basically you are as a manager as an account executive who is responsible for requests you're working with all the types of freight management by sea ocean I mean by air and so on you can do everything right now and you can form any kind of requests right you do not have this separation in your team for C, A, F, and D?
+Спикер 3:
+No, I am the person regarding, if you're talking about regarding only import. So I am the person who is import handling by A, by C. So I'm handling everything in import.
+Спикер 5:
+Import, okay. So import is by C and A, and what about export?
+Спикер 3:
+Export person is some another guy who is handling. Yeah. So his role is just like me. He's handling export dry container, export reefer, export everything, and air. So he has to handle everything in export, I have to handle everything in import.
+Спикер 5:
+Now it's clear. Thanks a lot for this clarification. It's very valuable. Right now, we already know how it's better to show you platform today. Our platform, so that you could see how functionality which you can achieve just clicking one button can help you to reduce this time of communicating with your agents, clients, via messengers, sending invoices, documentation, and so on. So that's clear, absolutely. And by the way, when it comes to ERP, this is my last question before we go to the presentation.
+Rekha, if it's not a secret, I'm sure it's not, what's the name of the ERP that you are using right now? There are a lot of them.
+Спикер 3:
+I don't have their name because that software is not hanging by me. That software is handled by only a serious person. So, I couldn't regard that name as my name right now.
+Спикер 5:
+Okay, it's not a problem anyway. Maybe later on once we go further.
+Спикер 3:
+Yeah, no issue. I will send you the name by email tomorrow.
+Спикер 5:
+Would be nice to know it. If you could share the name of the current software, I mean ERP you're using, because in this way we could understand how it's better to integrate it with our platform.
+Спикер 3:
+Okay, I will send you by email that name, because I don't remember right now.
+Спикер 5:
+Thank you. Rekha, if you don't mind then, I am over with my questions, preliminary ones, right? Right now, Anna and Irina, ladies, know well how your process works at the moment on your team, and it help us to, it will help us to focus only on necessary features within our demonstration. So Anna, Irina, the floor is yours. Please feel free to show the demonstration.
+If I have any questions within the session, I'll definitely clarify them.
+Спикер 4:
+Yes. Okay. Thank you. I have to ask Irina to show demo because I'm now from my phone, but I want to add some information for Eka and everybody. I want you to know that we are currently in an active development stage of our product. So now our goal is not only to show you the cargo integrator, but to understand if it can be really useful for your company.
+So please feel free to share your thoughts through the demo. And today we want to show you just maybe several main functions, yes, around communication, chats, issue debit notes, financial instruments, and I think that our automatic document generation.
+And later we will ask you, at the end we will ask you to share your thoughts and to tell your opinion about our cargo integrator all right so if you don't mind we can start I will add any I will add some information if it will needed Irina please.
+Спикер 2:
+Let's start. Thank you Anna and Renata. Hello again everyone. Thank you again for your time and now I show you our platform Cargo Integrator so you can understand our IT product better. You can use our platform in any browser that has internet access.
+When you are ready to work on the platform, our team member will give you a login and the password and you will sing into our system.
+Спикер 3:
+I think it's hard to disturb you. Actually, this is English or some another language because I am not able to understand this thing. In blue box and in red box, I am not understand this what is written here.
+Спикер 5:
+Basically, the platform, Rekha, this is a very good question. The platform currently has an opportunity to be localized and translated into different languages, At the moment, we are demonstrating the platform in both in Russian and in English. Just to show that different languages can be put to the system, meaning that even, I've forgotten the language of India. I do very apologize.
+This is my mistake. But you are speaking English and you're also speaking, what's the name of your language in your country? Hindi. Hindi. Hindi. Thank you very much. Thank you very much. This is the moment of madness on my side. So we can even translate it as long as we go in our product development, right? The system can be translated into different languages by request.
+At the moment, we are demonstrating it into languages just to show the flexibility that this product can give to a freight manager.
+Спикер 3:
+So whenever you are explaining me anything about, put your mouse, the particular box and tell me in English what is that, because I am just only understanding Vikram and Sanghai road. This thing is in English, I can understand, but before that, after that, I am not able to understand.
+Спикер 5:
+No worries. Okay. We'll do it this way. No worries. Deal. Question.
+Спикер 2:
+Yes, thanks Renata. Well, I will start again. Well, this you see some information is customer, is agent, is route, order number and progress and current left. I start not with the product, but with the situation we most often see in international logistic companies.
+Information about shipments and clients live in different places. It's email, WhatsApp, Telegram, WeChat, Excel, Multiplay, internal system. As a result, management has no single point of truth to understand what is actually happening in the business right now.
+This is a management control point and operation screen for each managers, for employees. When information is fragmented, the business starts depending on people, not on system. Management has to manually check order status, clarify whether payments were made or not, and keep to many operation details if they are heard.
+Here you see full history without calls or constant clarifications about documents in system.
+One of the biggest pains in logistics in documents, they live in emails, chat and personal faults for employees, and which version is latest, who sent it, who is responsible for it, and a mistake in a document is not just an inconvenience, it's a financial and legal
+risk.
+Спикер 5:
+Irina, apologies to interrupt you and apologies for interrupting you, just a short note to Rekha because it was important in our preliminary discussion. Rekha, as you can see on the screen, Irina highlights that basically in the system you can easily upload engineering documents including quotations right in the platform by one click. All this documentation will be stored in the system and moreover, what's important.
+You can share this information with your agents and with your clients through the system. So you can give access to your clients and to your partners and agents to our system. And in this way, in one platform, communicate, exchange information and documents without these risks of losing anything. As you can see, you do not need to lose your focus switching from the messengers, e-mails, and so on, right? You can do everything right here.
+Documentation upload, quotation generation, documentation storage, and what's important, imagine you went on a sick leave. It happens. You're a human, right? You don't need to take time on sending information to your colleague, who will be in charge of your deals, right? Your colleague just opens the documents and see all the information and statuses of different freights and different transportation orders.
+Irina, could you please show us cargo history and information regarding the deals and clients» cargos that we generated in the platform as an example.
+Спикер 1:
+Yes, one moment. I'll show you the screen.
+Спикер 5:
+Just a second, Irina will demonstrate basically the history of our cargo deliveries, comments on each of cargo information regarding the status of this cargo, participants, and so on, which is really important because in this way, you do not need to check everything via email and messengers, right? So it simplifies a lot for you as a manager, and for your big boss, for your managing director who can ask you to give report or to give any information, right?
+So Irina will show the dashboard in a couple of seconds, what it looks like.
+Спикер 3:
+Meantime, what I understand or what Irina show me, let me explain in my language, that if I'm wrong, please correct me. So that further information get in my head correctly. So before go ahead. I want to.
+Tell you something So what I understand yet that the software when we use software we don't need to communicate via email or whatsapp, right?
+Спикер 5:
+Yes.
+Спикер 3:
+Okay, so directly I. When I use this software, I can directly take rate from agents. Is that so? How to take rates from various countries? Through your software or I need to communicate via email?
+

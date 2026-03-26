@@ -1,0 +1,1514 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.040
+Renata: Emotional.
+
+2
+00:00:06.930 --> 00:00:08.070
+Renata: Malalia.
+
+3
+00:00:09.230 --> 00:00:10.520
+Ирина Баксанова: That should be out of the…
+
+4
+00:00:39.230 --> 00:00:40.160
+Ирина Баксанова: That's wrong.
+
+5
+00:00:48.850 --> 00:00:51.530
+Ирина Баксанова: nichtem.
+
+6
+00:00:51.530 --> 00:01:03.310
+Renata: freelance company.
+
+7
+00:01:08.310 --> 00:01:09.959
+Ирина Баксанова: We gotta go freelance.
+
+8
+00:01:23.640 --> 00:01:24.719
+Ирина Баксанова: I'll have a picture.
+
+9
+00:01:24.720 --> 00:01:25.940
+Renata: Right, then you nada?
+
+10
+00:01:26.890 --> 00:01:28.010
+Ирина Баксанова: No, yeah, but I'm sorry.
+
+11
+00:01:28.010 --> 00:01:30.150
+Renata: It's not short of that of Shoprazlo.
+
+12
+00:01:30.350 --> 00:01:31.140
+Ирина Баксанова: Duh.
+
+13
+00:01:35.200 --> 00:01:36.130
+Renata: Okay.
+
+14
+00:03:28.490 --> 00:03:30.050
+Adem Güler: Hi, hello.
+
+15
+00:03:30.970 --> 00:03:31.770
+Ирина Баксанова: Hello!
+
+16
+00:03:32.040 --> 00:03:33.150
+Renata: Hi, Adam.
+
+17
+00:03:33.290 --> 00:03:34.890
+Renata: Nice to meet you.
+
+18
+00:03:35.150 --> 00:03:38.500
+Renata: Thanks for joining. Share the lead for your colleagues.
+
+19
+00:03:39.170 --> 00:03:42.060
+Adem Güler: Yes, yes, coming. Only just one minute, please.
+
+20
+00:03:42.240 --> 00:03:47.419
+Renata: Okay, let's wait then, and then we can kick off our introduction and the entire session.
+
+21
+00:03:48.040 --> 00:03:48.830
+Adem Güler: Okay.
+
+22
+00:03:49.030 --> 00:03:49.540
+Renata: Okay.
+
+23
+00:04:53.460 --> 00:04:54.480
+o.lytvynenko: networks.
+
+24
+00:04:56.760 --> 00:04:59.260
+Adem Güler: Yes, now we are ready.
+
+25
+00:04:59.260 --> 00:04:59.940
+o.lytvynenko: Football.
+
+26
+00:04:59.940 --> 00:05:00.950
+Renata: Nice.
+
+27
+00:05:00.950 --> 00:05:24.149
+Renata: Thanks a lot, all, to all of you for joining. Maybe we may start from a very short introduction, and then, Mr. Adam, you could also introduce your team, if it's not a problem for you. As you may remember from our previous meetings with us is Irina. Irina is our implementation product expert on the integrator side.
+
+28
+00:05:24.290 --> 00:05:49.169
+Renata: My name is Rinata. If it's easier, you can call me Nata. I'm a business development manager. I'm here to assist you with the business questions, just to swap updates, to let you know more about our latest news, and understand our potential next steps to move forward, or mutual interest we can consider after this discussion. I see a lot of people have joined this meeting.
+
+29
+00:05:49.170 --> 00:05:55.010
+Renata: So, Mr. Adamov, it's not a problem, could you please introduce your colleagues and their responsibilities?
+
+30
+00:05:56.760 --> 00:06:13.139
+Adem Güler: Okay, thank you very much. Also, as you know me, Mrs. Elena, our assistant, my assistant, already, also, she can speak, Russian language very well,
+
+31
+00:06:13.460 --> 00:06:18.110
+Adem Güler: Mr. Kavanch, our chief of our IT department.
+
+32
+00:06:18.280 --> 00:06:30.549
+Adem Güler: And, Mr. John, Mr. John, uses your programs, also, he, responsibility from freelance business, fully.
+
+33
+00:06:31.490 --> 00:06:33.830
+Adem Güler: Okay? This is our site.
+
+34
+00:06:34.590 --> 00:06:45.260
+Renata: Thank you a lot for this introduction. The first question of ours in this case, shall we fully lead this discussion in English, or some colleagues of yours require translation to Russian?
+
+35
+00:06:48.950 --> 00:06:52.670
+Adem Güler: All people can speak English, can understand English, no problem.
+
+36
+00:06:52.670 --> 00:07:08.379
+Renata: Okay, okay. Thanks a lot, Dan, for this introduction. So, within the session, which was set as a one-hour slot, we are trying and we're basically planning to get involved into your recent updates, on the Gizaid site.
+
+37
+00:07:08.380 --> 00:07:16.730
+Renata: And also discuss our latest updates to the platform, because those that we presented within the recent months
+
+38
+00:07:16.730 --> 00:07:30.169
+Renata: were crucial for Gizarre Group, on the side of your operations. Thus, if you don't mind, we will build the agenda, starting from the business questions. We'll also appreciate your questions in exchange.
+
+39
+00:07:30.170 --> 00:07:40.069
+Renata: And then we can already come to the demo part, where Irina will demonstrate the latest updates to the document management part that we discussed before.
+
+40
+00:07:40.510 --> 00:07:44.310
+Renata: Maybe you have any other questions to get, to add to our agenda?
+
+41
+00:07:45.500 --> 00:07:51.230
+Adem Güler: My people, do you have any questions now?
+
+42
+00:07:53.720 --> 00:07:57.119
+Adem Güler: After demo, maybe better for us.
+
+43
+00:07:57.550 --> 00:08:00.120
+Adem Güler: Sorry, Kwan, do you have any questions?
+
+44
+00:08:00.580 --> 00:08:02.529
+Kıvanç Üngör Gezairi Transport: No, no, waiting for the demo.
+
+45
+00:08:03.030 --> 00:08:04.189
+Adem Güler: Okay, very good.
+
+46
+00:08:04.670 --> 00:08:10.489
+Adem Güler: Okay. Yeah, we can ask some questions after, demo, okay?
+
+47
+00:08:10.490 --> 00:08:35.370
+Renata: Okay, super, super. If you don't mind, the demo part will be the second part of the meeting. Moreover, in case you have any questions, we will be able to talk them within this meeting. Plus, you will have some time to get back to us after the session, and roll out all your questions through the list. We'll be glad to approach them, because probably you'll need to discuss the results of the meeting internally. First, before we start, we should
+
+48
+00:08:35.370 --> 00:08:59.819
+Renata: really congratulate Gizair Group with your success, ongoing success that you're achieving. This year, if you're not mistaken, please correct us, the company will be celebrating over 80 years in the industry, and we admire the success, so please pass on our warm congratulations to the company, our sea suit, Anna and Vitaly, who are planning to join, but unfortunately they
+
+49
+00:08:59.820 --> 00:09:09.530
+Renata: wouldn't to do, to manage this. They are also passing their, warm congratulations and hello to your colleagues and friends and families. So, yep.
+
+50
+00:09:09.680 --> 00:09:11.010
+Renata: Please, awesome.
+
+51
+00:09:11.670 --> 00:09:15.439
+Adem Güler: Thank you, thank you very much for this issue, John. Thank you.
+
+52
+00:09:15.740 --> 00:09:35.069
+Renata: When we were preparing for the meeting, basically, we investigated a lot of information on the internet related to the strategies of Gizarre related to the technologies and partnerships, a lot is on the paper, yet would be interesting to understand what's next. The year began.
+
+53
+00:09:35.070 --> 00:09:58.319
+Renata: I'm sure that being located in over 20 countries as of now, and having almost half a thousand people, you're having great ambitions for this year and onwards. Before we begin, and we dive deeper into the technical part, Mr. Adam or maybe your colleagues could introduce your ambitions and goals for this year, especially related to
+
+54
+00:09:58.320 --> 00:10:06.909
+Renata: Entering new markets, or maybe introducing new technologies, because it will definitely impact the further discussion between us.
+
+55
+00:10:12.460 --> 00:10:22.299
+Adem Güler: Only this team looking at these programs for, how we can, follow up, and how we can,
+
+56
+00:10:23.400 --> 00:10:40.650
+Adem Güler: better… can come better for us, also for our network, we are looking. Then after, we have the four different, general managers in our company, in Turkey point only. Then after, we will,
+
+57
+00:10:41.420 --> 00:10:56.070
+Adem Güler: inform this program to them. After that, they will, attend some second, meeting to us. Dan.
+
+58
+00:10:56.210 --> 00:11:06.100
+Adem Güler: we can say some things to you better, actually. But, first of all, John, already using this, your programs.
+
+59
+00:11:06.140 --> 00:11:20.239
+Adem Güler: Okay? And we are looking how we can use this program with others' points, for example, others MUCC business, and our shipping agency business, and our freight forwarder business.
+
+60
+00:11:20.500 --> 00:11:30.929
+Adem Güler: Then, transit department and depot warehouse point, some things, how we can, we will discuss with you then after.
+
+61
+00:11:31.870 --> 00:11:55.080
+Renata: Wow, thanks a lot, Mr. Adam, for those details, though it wasn't the very, meaning for the question, but you approached the second question of mine related to the processes of decision-making. On your side, we understand that the company is big, and you will have a detailed procedure involving different departments. Thanks a lot.
+
+62
+00:11:55.080 --> 00:11:58.800
+Renata: Whether we should expect any specific procurement done.
+
+63
+00:11:58.870 --> 00:12:10.000
+Renata: within your team when it comes to selecting new platforms and integrating them. Any procurement procedures on your side are implied when boarding new vendors.
+
+64
+00:12:13.640 --> 00:12:23.159
+Adem Güler: Now, for example, we are using our, as before, our own programs.
+
+65
+00:12:23.390 --> 00:12:27.930
+Adem Güler: add on… this is under the SAP.
+
+66
+00:12:27.930 --> 00:12:29.570
+Kıvanç Üngör Gezairi Transport: I'll see you.
+
+67
+00:12:30.940 --> 00:12:38.979
+Kıvanç Üngör Gezairi Transport: SAP add-on, a program written for SAP platform that we were using.
+
+68
+00:12:38.980 --> 00:12:58.530
+Adem Güler: But, but already we are started, we are agreed also software, some software company, and we changed our SOP program to do… under the software, because our SOP program, we're writing at our head office, head office at the Beirut already.
+
+69
+00:12:58.530 --> 00:13:07.830
+Adem Güler: But Turkey, going, up,
+
+70
+00:13:08.020 --> 00:13:24.110
+Adem Güler: better than from other countries, actually, Beirut and others country, actually, Lebanon and Jordan and others country. And our… our… all systems now, all tax systems, all other custom systems under electronic
+
+71
+00:13:24.110 --> 00:13:28.290
+Adem Güler: systems, why we are taking now soft program.
+
+72
+00:13:28.290 --> 00:13:36.299
+Adem Güler: software program, and, started all, department, different department, under the software program, but
+
+73
+00:13:36.370 --> 00:13:42.349
+Adem Güler: I am… follow up your program, because cargo interest also.
+
+74
+00:13:42.680 --> 00:13:47.360
+Adem Güler: How we can, enter these systems.
+
+75
+00:13:48.800 --> 00:13:50.369
+Adem Güler: Our program stuff.
+
+76
+00:13:50.390 --> 00:14:06.369
+Adem Güler: Then after maybe our software IT, people can attend our meeting, and then, you can talk with them, better, language, actually, this is IT language.
+
+77
+00:14:06.370 --> 00:14:11.739
+Adem Güler: Because I cannot… I don't know this, only I am, looking.
+
+78
+00:14:11.740 --> 00:14:18.250
+Adem Güler: How we can use these programs in, Jazari side already.
+
+79
+00:14:19.400 --> 00:14:26.910
+Adem Güler: Okay, I am following up also this program, okay, with our network people.
+
+80
+00:14:27.190 --> 00:14:33.600
+Adem Güler: We… we can use this program in network people, the better communication.
+
+81
+00:14:33.870 --> 00:14:38.710
+Adem Güler: And, safe communication and fast communication, actually.
+
+82
+00:14:39.740 --> 00:14:51.150
+Adem Güler: I am looking at this point in your programs. Then after, how we can, enter, or… Talk…
+
+83
+00:14:52.290 --> 00:15:12.000
+Adem Güler: both program, because we are using now on our system, for example, we are doing, all bill of lading in our systems, or cargo manifests in our systems, but we don't add the system some, commercial invoice
+
+84
+00:15:12.010 --> 00:15:15.000
+Adem Güler: Of the cargo, for example.
+
+85
+00:15:15.020 --> 00:15:26.520
+Adem Güler: But, coming some part from our side, some logistics part, our side, CRM, CMR, plus,
+
+86
+00:15:26.540 --> 00:15:35.610
+Adem Güler: bill of lading from our part, also cargo manifest from our park, and to do your programs. And we can send
+
+87
+00:15:36.170 --> 00:15:45.580
+Adem Güler: This, documentation in your program to do… into network to do, our network agent or client, maybe?
+
+88
+00:15:47.250 --> 00:16:05.199
+Adem Güler: I am looking at this part, how we can, combine both programs, okay? From… this is for Jazari point. Second point, I am taking some notes I'm giving to yours. How,
+
+89
+00:16:05.570 --> 00:16:11.450
+Adem Güler: Grow up these programs, in… all logistics people.
+
+90
+00:16:11.670 --> 00:16:13.689
+Adem Güler: For all logistics people.
+
+91
+00:16:17.680 --> 00:16:18.760
+Renata: Okay.
+
+92
+00:16:19.990 --> 00:16:38.419
+Adem Güler: When ready your programs, when ready, totally, I say to you, also, we will, send the presentation to our GM, general manager. They will, inform some idea to us. Then.
+
+93
+00:16:38.500 --> 00:16:42.850
+Adem Güler: our IT side, software side, They will talk.
+
+94
+00:16:43.300 --> 00:16:48.529
+Adem Güler: Then, how we can use these programs totally, we will talk with you.
+
+95
+00:16:49.140 --> 00:17:14.010
+Renata: Super. Thanks a lot. Thanks a lot. We appreciate the chance to get involved into the process of how you select vendors, and we see that it's really careful and polite towards your vendors, considering all the aspects of program, technical part, and so on. Basically, everything you described, Mr. Adam, related to users, your operations, managers, right, invoice management.
+
+96
+00:17:14.010 --> 00:17:38.939
+Renata: and everything, it may… it might be covered with Cargo Integrator Platform. And what's important here, we can be integrated to your existing systems so that you could comply with local requirements, governance, without creating this kind of… without destroying your current processes. We're just giving you ready-made features that you are connecting to
+
+97
+00:17:38.940 --> 00:17:49.690
+Renata: your existing infrastructure, and this is the easiest approach to everyone, right? You receive what you need, and your team members can start working with these features right from the day one.
+
+98
+00:17:49.830 --> 00:18:13.009
+Renata: We are providing training, we are providing technical assistance, with assistance, we are providing instructions, manuals, we are providing regular support, and SLA. So, everything that concerns the technical part of collaboration is fully agreeable, flexible towards the enterprise and big companies' requirements, and we are open to
+
+99
+00:18:13.010 --> 00:18:23.370
+Renata: next sessions related to technical involvement and so on, to comply with your procurement procedures. It's not the first time for us. Here we have this experience.
+
+100
+00:18:23.370 --> 00:18:25.910
+Renata: Okay, that's great. Thanks a lot.
+
+101
+00:18:26.260 --> 00:18:37.460
+Renata: Thanks a lot. Maybe some other colleagues of yours, Mr. Adam, would like to add something to this part, or maybe have any questions at the moment to us.
+
+102
+00:18:37.670 --> 00:18:45.480
+Kıvanç Üngör Gezairi Transport: For Mr. Adam's point, the need is, we need to do documentation on your program.
+
+103
+00:18:46.320 --> 00:18:51.739
+Kıvanç Üngör Gezairi Transport: And we needed some kind of integration with the software we already use.
+
+104
+00:18:51.860 --> 00:19:01.519
+Kıvanç Üngör Gezairi Transport: If we can do the documentation from your program, we can follow up our customers and others, and the loads from your cargo from your program.
+
+105
+00:19:01.800 --> 00:19:16.270
+Kıvanç Üngör Gezairi Transport: Right now, we make some cargo from your program, but we already need to enter the data and make the documentation from other programs, so we do the same progress two times.
+
+106
+00:19:17.560 --> 00:19:20.720
+Kıvanç Üngör Gezairi Transport: We need to solve this. The point is this.
+
+107
+00:19:22.070 --> 00:19:24.829
+Renata: I see, Mr. Kivanch, right?
+
+108
+00:19:24.940 --> 00:19:25.560
+Kıvanç Üngör Gezairi Transport: Yes.
+
+109
+00:19:25.560 --> 00:19:37.390
+Renata: Thanks a lot for those details. Maybe you could let us know how many people, I mean, operations, are working with your existing platform on your team at the moment.
+
+110
+00:19:38.460 --> 00:19:49.230
+Kıvanç Üngör Gezairi Transport: We have several departments, several companies, and all the companies, for example, land freight, air freight,
+
+111
+00:19:49.500 --> 00:20:00.510
+Kıvanç Üngör Gezairi Transport: MVOCC, Parcel, 4… we have different departments and different people working on it. So, first of all, we need to see
+
+112
+00:20:00.740 --> 00:20:04.550
+Kıvanç Üngör Gezairi Transport: In what type of freight we can use your program.
+
+113
+00:20:05.220 --> 00:20:24.349
+Kıvanç Üngör Gezairi Transport: Okay. We need to see the demo, and we need to see if the documentation is up. We have talked this before with Bill, so we can involve other vendors, other partners to meetings, so we can discuss. This is the approach that Mr. Adam is going, I think.
+
+114
+00:20:24.880 --> 00:20:42.689
+Adem Güler: Also, also, can I suggest, Kavanchbe, maybe, now, already, we are working freelance, as you know, we, we, you can add some things, people, for example, from Altier department, because some cargo coming from, by Altier cargo.
+
+115
+00:20:42.690 --> 00:20:45.350
+Adem Güler: Yes. LT and Plus.
+
+116
+00:20:45.350 --> 00:21:01.670
+Adem Güler: plus, some Javo people, some documentation and operation people. You can talk with Mr. Artach, then after, you can add some people in this program. They can check, and they can use these programs.
+
+117
+00:21:01.670 --> 00:21:06.760
+Adem Güler: better for us, and better for them.
+
+118
+00:21:06.860 --> 00:21:07.470
+Adem Güler: Potter.
+
+119
+00:21:07.470 --> 00:21:18.199
+Kıvanç Üngör Gezairi Transport: We can, after the meeting, we can talk with Mr. John, and we can decide who can else use the program. And also, we can discuss with Mr. Ertach.
+
+120
+00:21:18.360 --> 00:21:26.649
+Kıvanç Üngör Gezairi Transport: We can implant the users to the program, and we can arrange a meeting again to include those people to the meeting.
+
+121
+00:21:27.210 --> 00:21:44.049
+Renata: That would be a great idea, Mr. Kivanch, basically, because indeed, those people who will be using this system probably may have questions, right? And we should approach them, I mean, these questions, and show them how this or that, functions work.
+
+122
+00:21:44.050 --> 00:21:55.890
+Renata: Basically, when it comes to implementation, big companies, they require integrations, right? Connection of different systems, right, to have it under one roof.
+
+123
+00:21:55.890 --> 00:22:00.329
+Kıvanç Üngör Gezairi Transport: SOFT we are using. The name of the, program is SOFT.
+
+124
+00:22:00.450 --> 00:22:05.399
+Kıvanç Üngör Gezairi Transport: The best part is, I'm a… I'm an also programmer and know some…
+
+125
+00:22:05.850 --> 00:22:22.930
+Kıvanç Üngör Gezairi Transport: web program. It's a kind of web program, so your program, and it can talk on, web servers, web services. Probably, you can do an integration on web servers, and it won't be very difficult, I think.
+
+126
+00:22:23.240 --> 00:22:26.259
+Renata: Absolutely, you are, you are right, indeed, when we have…
+
+127
+00:22:26.260 --> 00:22:28.960
+Kıvanç Üngör Gezairi Transport: We don't… we don't know exactly what is
+
+128
+00:22:29.370 --> 00:22:32.290
+Kıvanç Üngör Gezairi Transport: What they use, and other stuff about the program.
+
+129
+00:22:32.290 --> 00:22:32.760
+Renata: Yes.
+
+130
+00:22:32.760 --> 00:22:38.320
+Kıvanç Üngör Gezairi Transport: their programs are different. So, if we come to that point, we need to
+
+131
+00:22:38.420 --> 00:22:42.680
+Kıvanç Üngör Gezairi Transport: Meet you with them to talk in your language.
+
+132
+00:22:43.030 --> 00:22:46.870
+Kıvanç Üngör Gezairi Transport: The programs can talk, can integrate, what they can do.
+
+133
+00:22:46.980 --> 00:22:58.130
+Kıvanç Üngör Gezairi Transport: you need to talk with them. So, after we have some way, some distance, we can make a meeting with Tan, also, for you.
+
+134
+00:22:58.270 --> 00:23:01.210
+Renata: Super. That sounds like a good plan.
+
+135
+00:23:01.350 --> 00:23:14.320
+Renata: Then, Mr. Adam, Mr. Kivanch, what do you think if today, on a very high level, we will show you the overview of the system, the main core features you named?
+
+136
+00:23:14.350 --> 00:23:23.690
+Renata: see, dock management and invoice management, especially for different departments, ASC, railway, and so on.
+
+137
+00:23:23.690 --> 00:23:38.730
+Renata: Also, we will show you user management, and hierarchy of creation users, and access management, because you have a lot of people on board, and you need to give them different access to different documentation, functionality inside the system. This is important.
+
+138
+00:23:38.740 --> 00:23:49.379
+Renata: And the last part, we will also show the overall idea of the system and how it may be integrated to your existing platform, without any technical details, because it will be the next
+
+139
+00:23:49.480 --> 00:23:57.870
+Renata: part of our communication process. So, if you don't mind, we may show you co-features that you named.
+
+140
+00:23:58.130 --> 00:23:58.470
+Kıvanç Üngör Gezairi Transport: Yes.
+
+141
+00:23:58.470 --> 00:24:00.240
+Renata: Right now. Please, thank you.
+
+142
+00:24:00.490 --> 00:24:12.030
+Renata: Thank you a lot. Irina, could you please do this very high-level dive into the platform, demonstrating main ideas, user management.
+
+143
+00:24:12.030 --> 00:24:21.650
+Renata: documentation management and invoice generation, and some other functionalities that we may show in connection with those mentions.
+
+144
+00:24:22.780 --> 00:24:27.589
+Ирина Баксанова: Yes, okay, one moment I prepare.
+
+145
+00:24:28.340 --> 00:24:30.160
+Ирина Баксанова: for platform.
+
+146
+00:24:43.690 --> 00:25:02.690
+Renata: Valerina is sharing the screen, Mr. Adam, Mr. Kivanch, maybe you know, or maybe some of your colleagues who are at the session right now, maybe you know, how is the communication process going at the moment on your team between agents, between clients, whether you have any specific CRM system, right?
+
+147
+00:25:03.130 --> 00:25:04.149
+Renata: Or maybe you're…
+
+148
+00:25:04.150 --> 00:25:11.840
+Kıvanç Üngör Gezairi Transport: can answer this question better, I think. He is on the operation, because operation sites.
+
+149
+00:25:13.750 --> 00:25:18.739
+Kıvanç Üngör Gezairi Transport: Okay, thank you, I'm ready, you are ready?
+
+150
+00:25:18.740 --> 00:25:25.410
+Renata: Irina, just, just a second. Mr. Kivanch, a question. Mr. Jan is, on this meeting?
+
+151
+00:25:25.410 --> 00:25:27.900
+Kıvanç Üngör Gezairi Transport: Yes, que vo, Dennis Jelick, Mr. John.
+
+152
+00:25:31.370 --> 00:25:37.660
+Renata: Mr. Jan, may we ask you one question? So… or I may switch to Russian if it's easier?
+
+153
+00:25:45.050 --> 00:26:04.790
+Renata: Shipments.
+
+154
+00:26:04.800 --> 00:26:29.720
+Renata: Freight Management.
+
+155
+00:26:32.080 --> 00:26:38.690
+GEVO DENİZCİLİK: systema.
+
+156
+00:26:39.530 --> 00:27:12.340
+GEVO DENİZCİLİK: zapros, Departmente.
+
+157
+00:27:12.790 --> 00:27:38.200
+GEVO DENİZCİLİK: operacionnea della, eterneto.
+
+158
+00:27:38.500 --> 00:27:59.830
+GEVO DENİZCİLİK: clientele Pastavska, Epstein.
+
+159
+00:28:27.210 --> 00:28:28.240
+Renata: Agruzice.
+
+160
+00:28:28.820 --> 00:28:31.110
+Renata: Thank you, thank you, thank you, Mr.
+
+161
+00:28:31.110 --> 00:29:16.640
+GEVO DENİZCİLİK: Guruznaklade, documente, cannasamente… amiga.
+
+162
+00:29:18.230 --> 00:29:21.949
+Renata: The governor is okay, Irina will do.
+
+163
+00:29:22.110 --> 00:29:34.400
+Renata: a dive into documentation management within our meeting without any technical details, right? Just to show the functionality and the value. Okay, thanks a lot, Mr. John, for your answers.
+
+164
+00:29:34.510 --> 00:29:42.010
+Renata: Irina, thanks a lot for sharing this screen. A question to everyone at this meeting, whether you see the screen shared by Irina?
+
+165
+00:29:43.910 --> 00:29:46.799
+Kıvanç Üngör Gezairi Transport: Yes, we can see. Bye, Cassie.
+
+166
+00:29:46.800 --> 00:29:51.250
+Renata: Oh, it's super. Okay, Irina, please go ahead with the demonstration.
+
+167
+00:29:51.690 --> 00:30:00.719
+Ирина Баксанова: Okay, hello everyone again. Thank you again for your time. Now I will show you
+
+168
+00:30:01.300 --> 00:30:09.840
+Ирина Баксанова: our platform, Cargo Integrator, so you can, understand your IT product, better.
+
+169
+00:30:11.090 --> 00:30:17.369
+Ирина Баксанова: You, can use, our platform in our browser.
+
+170
+00:30:17.470 --> 00:30:34.229
+Ирина Баксанова: that has interested access. When you are ready to work on the platform, our team member will give you a login and the password, and you will sync into our system.
+
+171
+00:30:35.020 --> 00:30:47.270
+Renata: It means that, basically, to access the platform, you just need the internet connection, the browser, and the platform is web-based, which is simple and convenient for big companies.
+
+172
+00:30:47.890 --> 00:30:48.650
+Ирина Баксанова: Yes.
+
+173
+00:30:49.000 --> 00:31:00.149
+Ирина Баксанова: I'll start, not with the product, but with the situation we most often see in international logistics company.
+
+174
+00:31:00.210 --> 00:31:15.560
+Ирина Баксанова: information about, shipments, and, clients, live in, different places. Email, WhatsApp, Telegram, WeChat, Excel, multiple internal
+
+175
+00:31:15.560 --> 00:31:23.109
+Ирина Баксанова: Systems, as a result, management has no single point of truth.
+
+176
+00:31:23.140 --> 00:31:28.689
+Ирина Баксанова: To understand what is actually happening in the…
+
+177
+00:31:28.880 --> 00:31:43.609
+Ирина Баксанова: business right now. This is a management control point, not an operations screen for managers, and… but your employees, can work in our platform.
+
+178
+00:31:44.510 --> 00:31:56.669
+Ирина Баксанова: When information is, fragrated, the business, start, deepening, and, people not of the system.
+
+179
+00:31:56.970 --> 00:32:11.510
+Ирина Баксанова: Management has to manually check order status, clarify whether payments were made or not, and keep to many operation details in their head.
+
+180
+00:32:12.030 --> 00:32:22.479
+Ирина Баксанова: Here you see is, full, history without, calls or, constant, proliferation.
+
+181
+00:32:23.950 --> 00:32:43.020
+Renata: With the screen, Arena highlights that basically everything from clients' orders to shipments, billings, and invoices will be stored inside one system. And the privilege of Cargo Integrator, it has API in order to get integrated with your current platform.
+
+182
+00:32:43.180 --> 00:32:46.700
+Renata: And have these processes under one roof in one system.
+
+183
+00:32:47.670 --> 00:32:48.350
+Ирина Баксанова: Yes.
+
+184
+00:32:48.760 --> 00:33:12.069
+Ирина Баксанова: One of the biggest pains in logistics is documents. They live in emails, chat, and personal folds of employees. It's unclear which person is the latest, who sent it, who is responsible for it.
+
+185
+00:33:12.130 --> 00:33:14.739
+Ирина Баксанова: And, mistake in,
+
+186
+00:33:15.030 --> 00:33:24.360
+Ирина Баксанова: Document is not, just, an incoversus, it's, financial and, legal risk.
+
+187
+00:33:24.970 --> 00:33:32.839
+Ирина Баксанова: Order, I show you your, order card, document, sections.
+
+188
+00:33:32.960 --> 00:33:40.269
+Ирина Баксанова: In Cargo Integrator documents as part of the deal, not email attachments.
+
+189
+00:33:40.590 --> 00:33:51.420
+Ирина Баксанова: They, also link it, to a particular order, and, is able to all, participants of the process.
+
+190
+00:33:52.460 --> 00:34:03.889
+Ирина Баксанова: In a single window, all partners forward, together the client, the agent, the operation team, management.
+
+191
+00:34:04.260 --> 00:34:11.609
+Ирина Баксанова: This is a single window for the inter-deal, not just for one department.
+
+192
+00:34:12.880 --> 00:34:27.950
+Renata: Here, Irina highlights that, basically, bearing in mind that, Ghazari, group is big, you have to comply with a lot of, requirements. You are a member of different associations, right?
+
+193
+00:34:27.949 --> 00:34:43.849
+Renata: And it implies, different, regulations and rules, with the fact that documentation, users, important information about financial part of your business is stored, inside the program.
+
+194
+00:34:43.920 --> 00:34:54.839
+Renata: And the program can be used on protected cloud to comply with regulations and requirements locally in every country you are having your operations.
+
+195
+00:34:54.840 --> 00:35:09.879
+Renata: And here we see that, basically, inside the system, per each customer, per each order, you can store photos, documents, invoices. Irina, could you please share here how to generate a new document, and how, basically, document
+
+196
+00:35:09.940 --> 00:35:15.380
+Renata: Management works in cargo integrated, because this is the very important part.
+
+197
+00:35:15.540 --> 00:35:17.179
+Renata: For the team.
+
+198
+00:35:17.280 --> 00:35:21.829
+Renata: Maybe shortly highlighting what types of documents we can generate.
+
+199
+00:35:30.190 --> 00:35:33.539
+Ирина Баксанова: Yes, we have, some, documents.
+
+200
+00:35:33.880 --> 00:35:35.380
+Ирина Баксанова: Is this in the voice?
+
+201
+00:35:35.630 --> 00:35:45.389
+Ирина Баксанова: You can put, smear, commercial invoice, export declaration, parking list,
+
+202
+00:35:45.700 --> 00:35:51.170
+Ирина Баксанова: Transit declaration, or billing of loading, or smear.
+
+203
+00:35:54.250 --> 00:35:59.450
+Ирина Баксанова: It's, next part, about communication.
+
+204
+00:35:59.580 --> 00:36:02.470
+Ирина Баксанова: We have this function.
+
+205
+00:36:02.990 --> 00:36:13.390
+Ирина Баксанова: On the, one of the biggest, challenges, in communication with, with, agents, with clients.
+
+206
+00:36:13.440 --> 00:36:23.889
+Ирина Баксанова: agents don't want to log into new systems, especially in China, took care, Russia, India, or…
+
+207
+00:36:24.590 --> 00:36:39.099
+Ирина Баксанова: Some countries are so interested, for forcing agents to change, their habits. We collect, all communication in one place.
+
+208
+00:36:39.970 --> 00:36:52.560
+Renata: Here, Irina highlights that, basically, at the moment, you have a lot of departments. Each department has their own system for communication. With Cargo Integrator, we can create this space.
+
+209
+00:36:52.580 --> 00:36:57.240
+Renata: Where each department can communicate in one space with each other.
+
+210
+00:36:57.240 --> 00:37:13.619
+Renata: leave comments, and create this process, long processes of, communication, confirmation, development, delivery, and shipment really smooths. Because the crucial part of any business, especially big businesses, is operational costs.
+
+211
+00:37:13.910 --> 00:37:30.430
+Renata: And the success of any big business is not about expanding your team, right? But with the resources you're having, increasing your margin of your business. And margin increasement is possible when you can reduce operational costs using the right tools.
+
+212
+00:37:32.280 --> 00:37:48.050
+Renata: So, with this smooth… with this smooth communication, we can really use our people, teams, resources more efficiently, helping them, having everything under one roof. Someone has questions, Mr. Kivanch.
+
+213
+00:37:48.050 --> 00:38:00.209
+Kıvanç Üngör Gezairi Transport: Can you show us a bill of reading that generated from the system? There was some damage. Can you open the file so we can see the bill of reading?
+
+214
+00:38:00.560 --> 00:38:01.810
+Kıvanç Üngör Gezairi Transport: Goodbye!
+
+215
+00:38:01.810 --> 00:38:05.129
+Renata: Irina, could we open the file, the bill, the bill of.
+
+216
+00:38:05.130 --> 00:38:07.560
+Kıvanç Üngör Gezairi Transport: The system-generated philosophy.
+
+217
+00:38:07.560 --> 00:38:10.919
+Renata: The system-generated document. Could you please?
+
+218
+00:38:11.180 --> 00:38:13.039
+Ирина Баксанова: Okay, one moment.
+
+219
+00:38:24.880 --> 00:38:26.000
+Renata: Very nice.
+
+220
+00:38:26.230 --> 00:38:29.970
+Renata: Launching the generation for document part.
+
+221
+00:38:30.130 --> 00:38:39.550
+Renata: While we are doing this, if anyone else has any questions, please feel free to interject, to interrupt us, and ask your questions. Today's meeting is a good chance.
+
+222
+00:38:39.550 --> 00:38:45.709
+Kıvanç Üngör Gezairi Transport: Two points, two points. First of all, for the documents, we can't give our templates to you, right?
+
+223
+00:38:45.860 --> 00:38:50.920
+Renata: Yes, we can discuss the templates management, and your template is affordable, yep.
+
+224
+00:38:50.920 --> 00:39:03.320
+Kıvanç Üngör Gezairi Transport: Second question, if we separate to the vendors, for example, freelance is coming to us, their cargo is coming to us. For other vendors, if we make them use this platform.
+
+225
+00:39:03.770 --> 00:39:04.200
+Renata: Yes, sir.
+
+226
+00:39:04.440 --> 00:39:08.250
+Kıvanç Üngör Gezairi Transport: They… they should only see their cargo.
+
+227
+00:39:08.590 --> 00:39:14.059
+Kıvanç Üngör Gezairi Transport: depend on the bundle.
+
+228
+00:39:14.230 --> 00:39:14.810
+Renata: Yes.
+
+229
+00:39:14.810 --> 00:39:16.269
+Kıvanç Üngör Gezairi Transport: This is possible, right?
+
+230
+00:39:16.270 --> 00:39:30.160
+Renata: Yes, the view of information inside the system depends on permissions, and we can set different permissions for different users, meaning each vendor, each partner of yours will see only their orders and shipments.
+
+231
+00:39:32.100 --> 00:39:35.339
+Renata: whether I answered your question, Mr. Kivanch.
+
+232
+00:39:36.080 --> 00:39:38.770
+Kıvanç Üngör Gezairi Transport: Yes, thank you, this part is important, thank you.
+
+233
+00:39:38.770 --> 00:39:45.170
+Renata: You are very welcome, and thanks a lot for asking this question, it's important. So, Irina, go ahead, please.
+
+234
+00:39:45.170 --> 00:39:46.219
+Ирина Баксанова: Okay.
+
+235
+00:39:46.420 --> 00:39:58.179
+Ирина Баксанова: We have, developed, new features, for automatic creation of, transport documents in… it, can be, smear.
+
+236
+00:39:58.290 --> 00:40:03.110
+Ирина Баксанова: Bill of loading, or per error of well bill.
+
+237
+00:40:03.450 --> 00:40:07.840
+Ирина Баксанова: Now, I will show you how simple it works.
+
+238
+00:40:08.150 --> 00:40:19.150
+Ирина Баксанова: As you remember, it's our platform, each shipment has… it's our order card, with, all shipments information.
+
+239
+00:40:20.080 --> 00:40:25.709
+Ирина Баксанова: Now we open the truck, delivery leg.
+
+240
+00:40:27.270 --> 00:40:28.980
+Ирина Баксанова: in our order.
+
+241
+00:40:29.590 --> 00:40:44.319
+Ирина Баксанова: Next, here you can see the button, create, somewhere. First, we need to fill in the required, fields in the order card.
+
+242
+00:40:44.380 --> 00:40:53.850
+Ирина Баксанова: After that, we just, click, create, somewhere, and the document is, generated, automatically.
+
+243
+00:40:54.410 --> 00:40:56.050
+Ирина Баксанова: report.
+
+244
+00:40:56.330 --> 00:41:02.640
+Ирина Баксанова: And, now we can, created a document.
+
+245
+00:41:05.330 --> 00:41:15.560
+Ирина Баксанова: And, we can, download, this document to the computer. You can, edit, can,
+
+246
+00:41:15.820 --> 00:41:18.830
+Ирина Баксанова: One moment… Huh?
+
+247
+00:41:23.210 --> 00:41:32.889
+Ирина Баксанова: You can edit it directly in the document field, or you can go back to the order card.
+
+248
+00:41:33.290 --> 00:41:34.760
+Ирина Баксанова: Yes?
+
+249
+00:41:34.870 --> 00:41:50.949
+Ирина Баксанова: and change the fields there, and create the document again. So, this is how we can automatically create a transport document if you, the…
+
+250
+00:41:51.350 --> 00:42:04.110
+Ирина Баксанова: priority document is a bill of loading, or a well bill. We will need information, from your side about the technical details.
+
+251
+00:42:04.270 --> 00:42:18.000
+Ирина Баксанова: Which fields, you usually use and, fill in. And, by that, on this, we can create, actorically this document inside our system.
+
+252
+00:42:18.450 --> 00:42:28.189
+Ирина Баксанова: for your company, and of course, Cargo Integrator is not only about documents, it's a platform.
+
+253
+00:42:28.490 --> 00:42:33.749
+Ирина Баксанова: For full control of, shipment, and all stage.
+
+254
+00:42:33.960 --> 00:42:37.310
+Ирина Баксанова: For your business and, for your team.
+
+255
+00:42:37.560 --> 00:42:48.840
+Ирина Баксанова: One more, important point, we, are now actively implementing, Artifical intellect.
+
+256
+00:42:48.930 --> 00:42:53.019
+Ирина Баксанова: It will be ready very soon.
+
+257
+00:42:53.090 --> 00:43:05.559
+Ирина Баксанова: All, will help, reduce manual work, improve several quid, have great, documents, all, bill of clothing, or whale bill.
+
+258
+00:43:05.610 --> 00:43:14.320
+Ирина Баксанова: Find, needed information and support this, tax, that are important for your business.
+
+259
+00:43:15.250 --> 00:43:31.650
+Renata: Yes, basically what Irina highlights here, Irina, thanks a lot, that yes, we can create documents inside the system, as you could see. There are buttons to create document. Afterwards, the document is generated, it is stored right inside this platform, you can download this document.
+
+260
+00:43:31.720 --> 00:43:37.929
+Renata: You can change the fields and the information right inside the document after you downloaded it.
+
+261
+00:43:38.080 --> 00:43:45.380
+Renata: Or, you can go back to the system UX UI, and change the fields right there.
+
+262
+00:43:45.560 --> 00:44:05.329
+Renata: It is important for you because you have different templates, right? So, different departments may generate different documents. And the last point, AI is soon be integrated inside Cargo Integrator, meaning you just communicate with AI, AI generates documents for you.
+
+263
+00:44:05.440 --> 00:44:15.410
+Renata: And in this way, we reduce operational cost much, because AI does a huge part of dog generation for your team.
+
+264
+00:44:15.410 --> 00:44:27.570
+Renata: In this case, team can save some resources and invest these resources and time into some more complex tasks, rather than this routine work of doc generation. The team just checking what was generated.
+
+265
+00:44:27.570 --> 00:44:30.570
+Renata: Rather than creating it from scratch.
+
+266
+00:44:31.010 --> 00:44:36.629
+Renata: Mr. Kivanch, whether we answered your question regarding dock management, or maybe you have.
+
+267
+00:44:36.630 --> 00:44:37.529
+Kıvanç Üngör Gezairi Transport: big question.
+
+268
+00:44:37.530 --> 00:44:38.070
+Renata: Yes.
+
+269
+00:44:38.070 --> 00:44:42.049
+Kıvanç Üngör Gezairi Transport: It was important to Mr. Raden to see the documents. Thank you.
+
+270
+00:44:42.280 --> 00:44:47.080
+Renata: Super. Mr. Adam, maybe you have any questions or any clarifications I needed?
+
+271
+00:44:47.500 --> 00:45:03.579
+Adem Güler: Yes, if, I don't, misunderstanding, understanding now, we can create some CMR, or below flooding, air bill, house BL, or others BL, we can create in the systems.
+
+272
+00:45:03.580 --> 00:45:04.010
+Renata: Yes.
+
+273
+00:45:04.010 --> 00:45:06.980
+Adem Güler: Or, we can download directly.
+
+274
+00:45:07.490 --> 00:45:10.159
+Adem Güler: this, documentation.
+
+275
+00:45:10.270 --> 00:45:11.750
+Adem Güler: to the systems.
+
+276
+00:45:12.680 --> 00:45:13.840
+Adem Güler: Correct.
+
+277
+00:45:14.380 --> 00:45:25.339
+Adem Güler: And also, I understand to your side, the system's EI, reading some documentation, and…
+
+278
+00:45:25.350 --> 00:45:34.750
+Adem Güler: create some, CMR or BLO of Lading easily. For example, if download any
+
+279
+00:45:34.750 --> 00:45:46.509
+Adem Güler: invoice, commercial invoice. After the commercial invoice, the systems, EI systems, can read the commercial invoice and put some things
+
+280
+00:45:46.570 --> 00:45:56.330
+Adem Güler: Fill, into CMR, for example, shipper, consignee, and cargo.
+
+281
+00:45:57.710 --> 00:45:58.290
+Adem Güler: I'm good.
+
+282
+00:45:59.500 --> 00:46:01.050
+Adem Güler: Okay, okay.
+
+283
+00:46:01.540 --> 00:46:14.329
+Renata: It would be nice that we could discuss the AI part with your technical team, right? Because in this way, we could explain how that works, right? Answer their questions, and explain how integration may be done.
+
+284
+00:46:14.730 --> 00:46:16.570
+Renata: Okay.
+
+285
+00:46:16.780 --> 00:46:31.629
+Adem Güler: very clear for us. Also, now I'm understanding, okay, we can use these systems fully, freelance and some others, our LCL, business, console business, if we create
+
+286
+00:46:31.710 --> 00:46:39.690
+Adem Güler: bill of lading, and also, we can use this system, maybe air cargo department. Kumanch, please take note.
+
+287
+00:46:41.390 --> 00:46:43.429
+Renata: Imagine, you're creating a document.
+
+288
+00:46:43.430 --> 00:46:46.310
+Kıvanç Üngör Gezairi Transport: contact with Mr. Abdullah.
+
+289
+00:46:47.680 --> 00:47:02.349
+Renata: Imagine you're creating a document from Turkey or from Jordan, a person from another office of yours across the ocean can see this document online, right away. And you don't spend time on sending anything and so on.
+
+290
+00:47:02.350 --> 00:47:12.490
+Renata: We're just reducing access to the system so that different departments, different partners, vendors could see all the information that is connected with them.
+
+291
+00:47:12.800 --> 00:47:16.560
+Renata: Not with any other partners. In this way, you're controlling.
+
+292
+00:47:16.640 --> 00:47:28.590
+Renata: who can see what inside the platform, which is important. And another important point, across 20… across over 20 offices, you may utilize different languages.
+
+293
+00:47:28.600 --> 00:47:47.760
+Renata: The system can be translated, it's called localization, into different languages as well. Right now, in the system, you can see both English, Russian. For the purpose of demonstration, we made both languages, right? Meaning, Arabic, right to left languages, any other can be easily
+
+294
+00:47:47.760 --> 00:47:57.209
+Renata: Inputted into the system, so the different teams from different countries could use the system with their mother language.
+
+295
+00:47:59.540 --> 00:48:00.360
+Renata: Okay.
+
+296
+00:48:01.040 --> 00:48:02.070
+Adem Güler: Very good.
+
+297
+00:48:02.320 --> 00:48:16.730
+Renata: Super. So, 15 minutes left to the end of our, meeting. At this point of time, maybe any other team members has any questions to Irina regarding the features demonstrated.
+
+298
+00:48:20.470 --> 00:48:24.999
+Kıvanç Üngör Gezairi Transport: I got my old answers. I am okay, thank you.
+
+299
+00:48:27.170 --> 00:48:31.219
+Renata: Okay, Mr. Jan, maybe…
+
+300
+00:48:31.220 --> 00:48:33.990
+GEVO DENİZCİLİK: Espassover.
+
+301
+00:48:35.390 --> 00:48:44.799
+Renata: Okay, and a question to a beautiful lady, which is a rose in our garden today on the Gizarre parta. Maybe she has any questions to us.
+
+302
+00:48:44.800 --> 00:48:50.510
+o.lytvynenko: Thank you very much for your nice presentation of, Cargo Integrator.
+
+303
+00:48:50.520 --> 00:49:06.450
+o.lytvynenko: For now, it's clear about your program, and we will be happy to help you test this program. As far as I understand, this program is just in the beginning. You have a pilot project.
+
+304
+00:49:06.560 --> 00:49:21.529
+o.lytvynenko: And, our company, as a Gizarre, will help you to make additions and update your cargo integrator, and we will be help you… we will be really happy to assist you with everything, what you need from our side.
+
+305
+00:49:21.710 --> 00:49:35.869
+Renata: Thanks a lot, would appreciate the openness and the fact of potential partnership, which might be really fruitful, communicable, and really, say, agreeable, right? Where both sides can contribute to the further ongoing development.
+
+306
+00:49:35.870 --> 00:49:53.350
+Renata: So, I suppose at this point, we have no more questions because… because the company is big. There are a lot of departments, a lot of people who are involved, and it's… it will be more efficient if all our questions related to users, processes, should be addressed
+
+307
+00:49:53.350 --> 00:50:08.990
+Renata: specifically to the, say, process owners, right? Not to the big bosses. From this point, Mr. Adam, Mr. Kivanch, we would expect the following next steps. Please correct us if we should
+
+308
+00:50:08.990 --> 00:50:11.630
+Renata: change the steps. We suggest
+
+309
+00:50:11.630 --> 00:50:25.070
+Renata: to make another meeting already with your operations people in charge from different departments, so that we could do a deeper dive, technical dive into the system. Within this session.
+
+310
+00:50:25.070 --> 00:50:38.809
+Renata: we are expecting to answer our questions. It will be kind of a discovery, a technical discovery workshop. Maybe not technical, but a discovery workshop through which we are understanding your business processes better.
+
+311
+00:50:38.990 --> 00:50:56.770
+Renata: which systems you're working with, and so on and so forth. Having this understanding right from the people who are inside your operations will help us to explain to you potential implementation risks and how to avoid them with our system.
+
+312
+00:50:56.770 --> 00:51:02.970
+Renata: What functionality will be better to integrate, and what additional value we could give you.
+
+313
+00:51:02.970 --> 00:51:10.679
+Renata: And as we've got, the next step after this business part could be a technical meeting with your technical people.
+
+314
+00:51:10.910 --> 00:51:14.870
+Renata: So, whether we got your process correctly.
+
+315
+00:51:16.420 --> 00:51:28.729
+Adem Güler: Yes, 100% correctly, Renata. Also, Mrs. Elena will send to you new, username and details, okay?
+
+316
+00:51:28.730 --> 00:51:38.589
+Adem Güler: please open, for these people. I… we will give some brief with Kavanch and me, some brief with, this user.
+
+317
+00:51:38.590 --> 00:51:44.760
+Adem Güler: Some things for, use, simple use, these programs.
+
+318
+00:51:44.780 --> 00:51:56.409
+Adem Güler: Then, after, we can meet again, maybe end of February or beginning of March, okay? With yours.
+
+319
+00:51:57.620 --> 00:52:09.240
+Adem Güler: Then after, we will give to our GM, General Manager, some of these programs. They will check after, some user, they will check these programs.
+
+320
+00:52:09.780 --> 00:52:25.769
+Adem Güler: Then, how we can use some department? We can choose one department, for example, our LCL department or LTL department, we can choose, and they will use this program 100%.
+
+321
+00:52:27.400 --> 00:52:35.770
+Adem Güler: Then, how we can development this program together, maybe Turkish language, maybe we will
+
+322
+00:52:36.840 --> 00:52:44.789
+Adem Güler: we want from your side, Turkish language also, this part, better for us.
+
+323
+00:52:45.430 --> 00:52:57.290
+Adem Güler: then I am thinking we… we can open some… our regular client decisions, and we can, try the systems with them together.
+
+324
+00:52:58.960 --> 00:53:02.439
+Renata: Okay. Super, yes, understood. So…
+
+325
+00:53:02.440 --> 00:53:04.020
+Adem Güler: This is our site.
+
+326
+00:53:04.020 --> 00:53:08.930
+Renata: Miss, Miss, Ms. Elena will be the first who will test.
+
+327
+00:53:09.170 --> 00:53:10.800
+Renata: The platform, correct?
+
+328
+00:53:12.160 --> 00:53:31.990
+Adem Güler: Elena and also some team. Elena will send to you this, member, member details, for example, LTR department, for example, Mr. Hassan, or, any other people, and from the… our, consolidation business, Mr. Artach,
+
+329
+00:53:32.010 --> 00:53:33.910
+Adem Güler: We'll inform to Elena.
+
+330
+00:53:33.990 --> 00:53:38.120
+Adem Güler: or Kuwanz Vision Infanto Elana, some username…
+
+331
+00:53:38.480 --> 00:53:41.600
+Adem Güler: Elena will inform to you. Also.
+
+332
+00:53:42.340 --> 00:53:52.299
+Adem Güler: Elena can, use the systems with these people, maybe, better communication with your side.
+
+333
+00:53:52.550 --> 00:54:02.640
+o.lytvynenko: team and your side, better communication together. This is better from us, also. Vinata, just let me explain to you, I'm not from operations, I'm.
+
+334
+00:54:03.150 --> 00:54:07.950
+o.lytvynenko: I mean, like, assistant of Mr. Adam, and we have a lot of departments.
+
+335
+00:54:07.960 --> 00:54:27.689
+o.lytvynenko: like, the one department is responsible for, partial loading, another is LTL business, so, Mr. Adam means that we can give you the mail address, and you can create logging of the people who will be testing the program as an operation.
+
+336
+00:54:27.690 --> 00:54:32.019
+o.lytvynenko: And we will make a team who will start to,
+
+337
+00:54:32.340 --> 00:54:40.640
+o.lytvynenko: Upload the documents, try the program, so we can… we can make the team who will test their operation.
+
+338
+00:54:40.820 --> 00:54:59.909
+Renata: We got it. Thanks a lot for this additional explanation. Now, it's way more… it's way clearer. So, in this way, we will be expecting your email address to exchange this information. We will be grateful, and we will note this in our follow-up email, to let us know not only emails of people for whom we should open trial accounts.
+
+339
+00:54:59.910 --> 00:55:12.739
+Renata: but also their responsibilities, right? What they're responsible for which part, documents, invoices, and so on. For each user for whom we'll be opening the trial, we'll give a brief,
+
+340
+00:55:12.830 --> 00:55:17.770
+Renata: step-by-step manual, what to do after entering. Plus, we will also suggest
+
+341
+00:55:18.250 --> 00:55:34.190
+Renata: a mutual demo for them, right? Where each of them will be able to meet up with us and ask their questions. We may do even kind of real-time testing. They open in the trial account in front of us online. We are navigating them.
+
+342
+00:55:34.380 --> 00:55:43.580
+Renata: Because sometimes, when you're meeting the platform first time, it's challenging to start testing even with instructions. That sounds like a good plan.
+
+343
+00:55:43.790 --> 00:55:50.059
+o.lytvynenko: I have a question. How many accounts, trial accounts, we can open for our operation team?
+
+344
+00:55:50.060 --> 00:56:08.250
+Renata: Basically, usually, one account is enough, to be honest with you, because we give you the entire access to the system, right? And they are having the same credentials, they can open it, but we need to consult with our technical team what will be more efficient, bear in mind that you will have.
+
+345
+00:56:08.250 --> 00:56:13.850
+Renata: Different departments, and each of them may have different, needs.
+
+346
+00:56:13.850 --> 00:56:27.759
+Renata: inside trial, not to, just not to interfere the testing of each other. So we will… we will consult. But potentially, how many people, I mean, in terms of volume and number, might be involved from your side? 2, 3, 5?
+
+347
+00:56:28.830 --> 00:56:37.389
+o.lytvynenko: Just we, as far as I understand from Mr. Adam's conversation, we can try with, GEVO team, and,
+
+348
+00:56:37.820 --> 00:56:41.259
+o.lytvynenko: our Airtrade team, so this is, like.
+
+349
+00:56:41.260 --> 00:56:41.580
+Renata: So…
+
+350
+00:56:41.580 --> 00:56:43.020
+o.lytvynenko: Yeah, two teams.
+
+351
+00:56:43.020 --> 00:56:46.090
+Renata: to teams, to trail accounts INF, I suppose, indeed.
+
+352
+00:56:46.090 --> 00:56:48.110
+Adem Güler: Sorry, sorry, 3 people.
+
+353
+00:56:49.440 --> 00:56:50.749
+Adem Güler: Three people will, yes.
+
+354
+00:56:50.750 --> 00:56:59.150
+Renata: Okay, do, okay. Got it. Okay. Super. Sounds like a good, transparent next step. We will do it step by step.
+
+355
+00:56:59.190 --> 00:57:16.790
+Renata: not to mix everything. The processes are huge, so we should comply with them here. Okay, and Mr. Adam, shall we further keep in touch with Ms. Elena on the next processes, or maybe you will also add someone else from your site to our email communication?
+
+356
+00:57:17.320 --> 00:57:19.649
+Renata: Besides those who'll be trialing.
+
+357
+00:57:20.370 --> 00:57:30.899
+Adem Güler: Yes, correct. Yes, correct. Also, dear Renata and Dirina, thank you very much, actually. About 3 months ago.
+
+358
+00:57:31.340 --> 00:57:40.069
+Adem Güler: when I show some, demo. Now, the… actually, your demo, going very good.
+
+359
+00:57:40.070 --> 00:57:53.330
+Adem Güler: Because you added already below flooding create, and, some CMR created as before nothing, we would see. Now we are talking EI, how read, and then put some things.
+
+360
+00:57:53.330 --> 00:58:10.980
+Adem Güler: feel correct, point. This is actually very nice, very good, thank you very much. I believe these programs, maybe end of this year, can usable,
+
+361
+00:58:11.930 --> 00:58:14.799
+Adem Güler: Too many people in the network, actually.
+
+362
+00:58:15.450 --> 00:58:16.050
+Renata: Yep.
+
+363
+00:58:16.600 --> 00:58:32.410
+Renata: Thanks a lot for your comments. We do also hope for this good plan that will be implemented within this hard-working year for both of us, you and us, and we are ready for this hard work to make it step-by-step, and to give you value to your business.
+
+364
+00:58:32.540 --> 00:58:35.850
+Renata: That might be afterwards measurable in goodroy.
+
+365
+00:58:38.190 --> 00:58:40.390
+Adem Güler: Yeah, thank you very much. Thank you very much.
+
+366
+00:58:40.390 --> 00:58:41.630
+Kıvanç Üngör Gezairi Transport: Thank you.
+
+367
+00:58:42.220 --> 00:59:07.209
+o.lytvynenko: Rinata, Irina, thank you very much for the presentation, for demo, and today meeting, and as Mr. Adams said before, you can keep in touch with me via email and my telephone, and I will keep you updated about the members, team members, who will be also involved in the process of testing your program and operation team. So, we will keep in touch, and your question regarding
+
+368
+00:59:07.210 --> 00:59:22.819
+o.lytvynenko: adding another member of the team. I will let you know who will be the other member of the team. Mr. Kwanch is our IT manager, so he will be responsible for all the IT processes, and maybe he will have questions about the operation of IT.
+
+369
+00:59:23.230 --> 00:59:30.930
+Renata: Deal. Thanks a lot. Sounds like a good plan. We keep in touch. Enjoy your, almost end of the week.
+
+370
+00:59:32.820 --> 00:59:34.189
+Kıvanç Üngör Gezairi Transport: Thank you, you too.
+
+371
+00:59:34.190 --> 00:59:35.440
+Adem Güler: Thank you, thank you.
+
+372
+00:59:35.440 --> 00:59:36.040
+Renata: Thank you.
+
+373
+00:59:36.040 --> 00:59:38.770
+Adem Güler: Thank you, Renata. Thank you, Rana. See you next time.
+
+374
+00:59:38.770 --> 00:59:39.680
+Renata: See you next time.
+
+375
+00:59:39.680 --> 00:59:40.160
+Adem Güler: What?
+
+376
+00:59:40.160 --> 00:59:40.570
+o.lytvynenko: Bye.
+
+377
+00:59:40.570 --> 00:59:41.040
+Adem Güler: Bye-bye.
+
+378
+00:59:41.040 --> 00:59:41.740
+Renata: Bye-bye.
+

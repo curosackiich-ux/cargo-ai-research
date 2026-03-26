@@ -1,0 +1,207 @@
+INTERVIEW SUMMARY
+
+Company
+
+Логистическая компания и агент судоходных линий из Индонезии с собственными активами в операционном контуре. В интервью говорится: "Then, 3 years ago, we took over as the agent Transit Line LLC, the shipping line of the Russia." Также собеседник описывает полноту инфраструктуры: "we have a depot in Indonesia, we have a depot, we have the trucking, we have warehouse, so, I mean, the platform, our ecosystem in Indonesia is complete A to Z".
+
+Role
+
+Точная должность в интервью не названа. В интервью не найдено подтверждение. При этом из описания функций видно, что собеседник вовлечен в развитие бизнеса, агентскую сеть и операционные процессы: "I'm fully focused in the country like Russia, Belarus, like BRICS country, something like that, for the exports and the import. And again, finally, the result is, gross profit. That's it."
+
+Industry
+
+Международная логистика, freight forwarding, shipping line agency, складская и транспортная инфраструктура. Основание: "today, in the business, in the ecosystem, logistics, forwarding, supply chain, something like that, you A to Z".
+
+Short summary.
+
+Интервью показывает компанию, которая строит полный логистический контур A-to-Z и фокусируется на торговом коридоре Индонезия-Россия/Беларусь/BRICS. Основная операционная реальность состоит из множества входящих запросов, низкой конверсии в сделки, низкой маржи, ручной коммуникации через email и WhatsApp и фрагментированной видимости статусов. Собеседник явно формулирует запрос на единую систему видимости и координации: "we want to see everything, one click, everybody knows about the source" и "we want to cut bureaucracy with the email".
+
+---
+
+AJTBD ANALYSIS
+
+Aspiration Job
+
+Бизнес-цель компании — наращивать торговлю между Индонезией и Россией/Беларусью/странами BRICS, усиливать экспортный поток и зарабатывать на валовой прибыли. Это прямо сформулировано так: "we want to enlarge about the trading with your country, between Indonesia and Russia" и "I'm fully focused in the country like Russia, Belarus, like BRICS country, something like that, for the exports and the import. And again, finally, the result is, gross profit. That's it." Дополнительно виден стратегический вектор на более прямую логистику без лишнего транзита: "we don't want to transit anymore in Singapore anymore".
+
+Core Job
+
+Основная работа собеседника — собирать и координировать международную перевозку и сервис A-to-Z через собственную инфраструктуру, партнеров и агентскую сеть, чтобы провести груз от отправителя до получателя и закрыть сделку. Основание: "today, in the business, in the ecosystem, logistics, forwarding, supply chain, something like that, you A to Z" и "you handle from the, from the factory production, finish." Также важна упаковка сервиса в единый клиентский опыт: "the customer that they want doing, and only one invoice."
+
+Personal Job
+
+Личная мотивация собеседника связана с развитием выбранного международного направления и достижением коммерческого результата через собственную экспертизу и сеть контактов. Это видно из фразы: "I'm fully focused in the country like Russia, Belarus, like BRICS country" и из ориентации на финансовый результат: "finally, the result is, gross profit. That's it." В части личной профессиональной опоры собеседник подчеркивает опыт: "I concern almost 26-year industry".
+
+Success Criteria
+
+Успешный результат в интервью описан через несколько критериев, и каждый подтвержден текстом:
+
+1. Сделка должна конвертироваться в реальный бизнес, потому что текущая проблема в низком conversion-to-business: "Closing the deal becomes the business, only 5%."
+
+2. Бизнес должен давать валовую прибыль: "finally, the result is, gross profit. That's it."
+
+3. Клиент должен получать полный интегрированный сервис, а не разрозненные услуги: "they would rather have the full spectrum" и "the customer that they want doing, and only one invoice."
+
+4. Участники должны видеть статус и данные быстро и централизованно: "we want to see everything, one click, everybody knows about the source."
+
+Micro Jobs
+
+Составные задачи, из которых состоит core job:
+
+1. Искать и обрабатывать входящие запросы на перевозки. Основание: "every day I have many inquiries from Europe" и "the inquiry is so many".
+
+2. Закрывать сделки в бизнес, несмотря на низкую конверсию. Основание: "Closing the deal becomes the business, only 5%."
+
+3. Организовывать сервис A-to-Z через собственные мощности и партнеров. Основание: "we have a depot in Indonesia... we have the trucking, we have warehouse" и "our ecosystem in Indonesia is complete A to Z".
+
+4. Давать клиенту единый коммерческий контур. Основание: "the customer that they want doing, and only one invoice."
+
+5. Отслеживать контейнеры и статусы перевозки по порталам и платформам. Основание: "we track information, because the port now, today, you can easily track" и "to see on the tracking port".
+
+6. Вручную передавать клиентам обновления по грузу. Основание задается в уточняющем вопросе интервьюера и принимается собеседником: "you provide it to the customer. You do it manually, right? So it could be, like, email or WhatsApp" и далее собеседник подтверждает текущую коммуникацию: "I'm still using WhatsApp, something like that, and email, that's it."
+
+7. Подбирать и подключать агентскую сеть для новых направлений. Основание: "We are using by our network" и "we can set the exclusive agent."
+
+8. Передавать данные из продаж в финансы для расчета результата. Основание: "the info is from the sales, they will put the… the booking, the result, the profit, and the containers, and then finance will be resolved."
+
+Constraints
+
+1. Геополитика и изменения рынка влияют на объемы. Основание: "today is after geopolitics, something happened in Ukraine" и далее собеседник сравнивает прошлый и текущий market size.
+
+2. Логистическая экономика остается сложной из-за низкой маржи. Основание: "margin... only $50 per box".
+
+3. Компания зависит от внешних участников и их фактического исполнения. Основание: "Sometimes, you realize everything on the ports and the portal platform is okay, but the reality... in the field, it's not to happen."
+
+4. Стоимость логистики в Индонезии высока. Основание: "Our logistic cost is still high".
+
+5. Каждая страна и каждый учетный контур имеют свои особенности. Основание содержится в обсуждении сложности международных систем: "every country has its own rules, and it's accounting, it's always problematic."
+
+Current Solutions
+
+1. Для freight forwarding используется CargoWise: "we... on the forwarding side business, we are using CargoWise."
+
+2. Для работы с rates использовалась внешняя платформа: "last time I also enjoyed C-Rates by ADP World, platform".
+
+3. Для части операций есть собственная система депо: в интервью есть указание на внутренний софт, но в доступных подтверждениях из текущего чтения явная цитата с названием системы не найдена. В интервью не найдено подтверждение в точной формулировке названия.
+
+4. Для трекинга используются портовые и линейные платформы: "we can go to to see on the tracking port" и "a tracking system on their own platform".
+
+5. Для внутреннего финансового контура используется finance system: "currently, we are doing with the finance system".
+
+6. Для повседневной коммуникации используются email и WhatsApp: "I'm still using WhatsApp, something like that, and email, that's it."
+
+7. Для выхода в новые направления и поиска партнеров используется сеть контактов и ассоциации: "We are using by our network" и "we have many associations".
+
+Pains
+
+1. Очень низкая конверсия из запросов в сделки. Это один из самых сильных болевых сигналов интервью: "to get crossing the business, I think, let's say only 5%" и "Closing the deal becomes the business, only 5%."
+
+2. Маржа слишком низкая, чтобы комфортно масштабировать бизнес только за счет ставки перевозки: "margin... only $50 per box".
+
+3. Клиенты и грузополучатели стали гораздо более требовательными к прозрачности и статусам. Основание: "today, Anton's customer is very demanding" и "the consignee also at destination is demanding, where's my cargo".
+
+4. Статусы в системах не всегда совпадают с реальностью на земле. Основание: "the portal platform is okay, but the reality... in the field, it's not to happen."
+
+5. Коммуникация перегружена email-бюрократией. Основание: "we want to cut bureaucracy with the email".
+
+6. Высокая стоимость логистики ухудшает экономику процесса. Основание: "Our logistic cost is still high".
+
+Workarounds
+
+1. Вместо единой среды команда вручную отправляет обновления клиентам через мессенджеры и email. Основание: "you provide it to the customer. You do it manually, right? So it could be, like, email or WhatsApp" и "I'm still using WhatsApp, something like that, and email, that's it."
+
+2. Вместо единого источника данных приходится проверять статус через разные внешние платформы. Основание: "we can go to to see on the tracking port" и "a tracking system on their own platform".
+
+3. Для расширения сервиса компания компенсирует отсутствие собственной представленности везде через сеть агентов и ассоциации. Основание: "We are using by our network" и "we can set the exclusive agent" и "we have many associations".
+
+4. Для покрытия полного сервиса компания комбинирует собственные активы и партнерский контур. Основание: "we have a depot... we have the trucking, we have warehouse" вместе с "we can set the exclusive agent."
+
+---
+
+JOB MAP
+
+Step 1 Request
+
+Процесс начинается с входящего запроса от клиента или партнера на перевозку/сервис. Сигнал есть в высокой плотности обращений: "the inquiry is so many" и "every day I have many inquiries from Europe".
+
+Step 2 Information gathering
+
+Далее собирается информация о маршруте, статусах, условиях и исполнителях через платформы, порталы и сеть контактов. Основание: "we track information" и "we can go to to see on the tracking port" и "We are using by our network".
+
+Step 3 Evaluation
+
+На этом этапе оценивается возможность закрыть сделку, маржинальность и пригодность решения под клиента. Основание: "Closing the deal becomes the business, only 5%" и "margin... only $50 per box".
+
+Step 4 Execution
+
+После принятия решения запускается исполнение перевозки и связанных услуг по цепочке A-to-Z, включая depot, trucking, warehouse и агентские операции. Основание: "our ecosystem in Indonesia is complete A to Z" и "you handle from the, from the factory production, finish."
+
+Step 5 Monitoring
+
+Во время исполнения команда отслеживает движение контейнеров и вручную передает обновления клиентам. Основание: "we track information" и "you provide it to the customer... manually... email or WhatsApp".
+
+Step 6 Completion
+
+Завершение означает доставленный сервис, единый коммерческий результат для клиента и фиксацию финансового результата внутри компании. Основание: "the customer that they want doing, and only one invoice" и "the info is from the sales... the booking, the result, the profit, and the containers, and then finance will be resolved."
+
+---
+
+TOP BOTTLENECKS
+
+1. Низкая конверсия входящих запросов в реальные сделки. Это напрямую подтверждено фразами "the inquiry is so many" и "Closing the deal becomes the business, only 5%."
+
+2. Разрозненная и частично недостоверная видимость статусов, из-за чего команда вынуждена вручную коммуницировать с клиентом. Основание: "the portal platform is okay, but the reality... in the field, it's not to happen" и "we want to cut bureaucracy with the email".
+
+3. Слабая экономика сделки из-за зависимости от рынка и низкой маржи. Основание: "margin... only $50 per box" и "Our logistic cost is still high".
+
+---
+
+PRODUCT OPPORTUNITIES
+
+1. Единая платформа видимости для всех участников цепочки. Возможность следует из прямого запроса: "we want to see everything, one click, everybody knows about the source."
+
+2. Сокращение email-бюрократии и перенос статусов/подтверждений в self-service контур. Основание: "we want to cut bureaucracy with the email".
+
+3. Клиентский трекинг для обеих сторон маршрута, а не только для российского сегмента. Основание: "I want going to inside your website... I want to see where's the container".
+
+4. AI-слой поверх разрозненных данных для быстрого доступа к цифрам, клиентской истории и операционным параметрам. Основание: "AI co-pilot... and you can see everything, boom, the numbers".
+
+5. Инструменты повышения конверсии из inquiry в deal, поскольку текущий процесс дает только "only 5%". В интервью не найдено подтверждение точного механизма решения, но боль подтверждена.
+
+---
+
+KEY QUOTES
+
+1. "we have a depot in Indonesia, we have a depot, we have the trucking, we have warehouse, so, I mean, the platform, our ecosystem in Indonesia is complete A to Z"
+
+2. "the customer that they want doing, and only one invoice."
+
+3. "to get crossing the business, I think, let's say only 5%."
+
+4. "Closing the deal becomes the business, only 5%."
+
+5. "today, margin, how much margin for the foot forwarding, something like that, only $50 per box"
+
+6. "Sometimes, you realize everything on the ports and the portal platform is okay, but the reality... in the field, it's not to happen"
+
+7. "today, Anton's customer is very demanding"
+
+8. "we want to cut bureaucracy with the email"
+
+9. "I'm fully focused in the country like Russia, Belarus, like BRICS country, something like that, for the exports and the import. And again, finally, the result is, gross profit. That's it."
+
+10. "we want to see everything, one click, everybody knows about the source."
+
+---
+
+FOLLOW-UP QUESTIONS
+
+1. Какие именно причины чаще всего мешают перевести inquiry в сделку, если сейчас "Closing the deal becomes the business, only 5%"?
+
+2. Какие статусы и события по грузу критичнее всего видеть в едином интерфейсе, если сейчас "the reality... in the field, it's not to happen" по сравнению с данными платформ?
+
+3. Какие типы email-коммуникации вы хотите убрать в первую очередь, если цель — "cut bureaucracy with the email"?
+
+4. Какие данные должны входить в сценарий "one click, everybody knows about the source", чтобы это действительно снимало нагрузку с customer service?
+
+5. Какие показатели, кроме "gross profit", вы используете для оценки успешности направления и качества сервиса? В интервью не найдено подтверждение.
